@@ -4,7 +4,7 @@ Erstübernahme: 2026-10-24; Stilllegungsabgleich: 2026-10-31. Bestätigtes Namen
 
 ## Herkunft und Pflege
 
-Übernommen aus dem eigenen MIT-lizenzierten Repository `pengusto/you-got-this` (Originalverlauf: `history/you-got-this`), lokaler HEAD `d8ce9d530d74852ead13fac2f6994714808caff5`. Der gelesene installierte Skill-Text stimmt mit der lokalen Repository-Datei überein. Die ursprüngliche MIT-Datei mit Copyright Enis Uysal bleibt unverändert. Für künftige Änderungen ist `skills/you-got-this/` die gepflegte Cookbook-Quelle; das frühere Repo wird nicht zur Laufzeit oder beim Build geladen.
+Übernommen aus dem eigenen MIT-lizenzierten Repository `pengusto/you-got-this` (Originalverlauf als Vorfahre von `main`), lokaler HEAD `d8ce9d530d74852ead13fac2f6994714808caff5`. Der gelesene installierte Skill-Text stimmt mit der lokalen Repository-Datei überein. Die ursprüngliche MIT-Datei mit Copyright Enis Uysal bleibt unverändert. Für künftige Änderungen ist `skills/you-got-this/` die gepflegte Cookbook-Quelle; das frühere Repo wird nicht zur Laufzeit oder beim Build geladen.
 
 | Übernommene Datei | SHA-256 der gelesenen Originaldatei |
 |---|---|
@@ -30,7 +30,7 @@ Cookbook ist die einzige gepflegte Quelle: [Workflow](../skills/you-got-this/SKI
 
 ### Bestand und Übernahme
 
-- Original-Remote: `main` bei `a97e1a19b9c5800c1e37575b2ebaa684c9e6456b`, zusätzlicher Branch `improve-project-discovery` bei `cbd03627e38f80bd939bbb4f1bac523a6af7f001`; keine Tags oder Releases/Assets. `history/you-got-this` und `history/you-got-this-discovery` erhalten beide Verläufe einschließlich Merge-Ancestry. Der Discovery-Branch entspricht im Inhalt dem bereits gemergten Stand.
+- Original-Remote: `main` bei `a97e1a19b9c5800c1e37575b2ebaa684c9e6456b`, zusätzlicher Branch `improve-project-discovery` bei `cbd03627e38f80bd939bbb4f1bac523a6af7f001`; keine Tags oder Releases/Assets. Beide Verläufe sind als Vorfahren von `main` erhalten. Der Discovery-Branch entspricht im Inhalt dem bereits gemergten Stand.
 - Der lokale Stand bei `d8ce9d5` enthält Änderungen an README, Bildprovenienz und Website-Test sowie unversionierte Banner, Prompts und Vorschauen. Der ausführbare Skill, MIT-Lizenz, Host-Metadaten und Beispiele enthalten keine noch fehlenden Änderungen. Cookbook hat darüber hinaus bereits den Modus `usertest`; dieser bleibt erhalten.
 - Die ausgewählten Licht-/Dunkelbanner und exakten Prompts sind unter [design/you-got-this-retirement](../design/you-got-this-retirement/README.md) mit Hashes und Rechtevorbehalten erhalten. Die vollständigen Vorschauen und Originale bleiben gesichert; alte Website und Test-Skripte werden nicht als zweite Pflegequelle kopiert.
 - Der lokale Test für HTML-Bilder und `srcset` ergänzt nun die vorhandene Cookbook-README-Linkprüfung. Die beiden Themenpfade und Alternativtexte werden damit geprüft. Die bestehenden Cookbook-Banner und das Buchdesign bleiben bestehen.

@@ -20,19 +20,19 @@ skills/ ist ab jetzt die einzige gepflegte Quelle. Beide Namenswelten ersetzen n
 
 ## Vollständige Historie erhalten
 
-Alle folgenden Spitzen sind als history/*-Branches und als Vorfahren von main erhalten. Kein Squash und kein Rebase. Der spätere private GitHub-Abgleich wurde separat autorisiert. Originalrepos sind unveränderte Archive. Aktuelle uncommittete Quell-Dateien wurden vor der Umstellung gegen die bisherigen Paket-Hashes geprüft; sie waren bereits als Cookbook-Snapshots erfasst.
+Alle folgenden Spitzen sind als Vorfahren von main erhalten. Die früheren history/*-Branches wurden am 2026-11-29 entfernt, nachdem die Historie am 2026-11-28 umgeschrieben worden war. Kein Squash und kein Rebase. Der spätere private GitHub-Abgleich wurde separat autorisiert. Originalrepos sind unveränderte Archive. Aktuelle uncommittete Quell-Dateien wurden vor der Umstellung gegen die bisherigen Paket-Hashes geprüft; sie waren bereits als Cookbook-Snapshots erfasst.
 
-| Historischer Branch | Erhaltene Spitze |
+| Frühere Quelle | Erhaltene Spitze |
 |---|---|
-| `history/start-it-right` | `cb7d6153e5be27f486f35c7822310b1acc90e069` |
-| `history/are-we-cooking` | `f32f94c0c58e7d1f6a36676daf4ac80a31129819` |
-| `history/did-i-leak` | `f3bd587b35c4fa9f8ad3e741e107cde0b12c44fc` |
-| `history/will-they-sue-me` | `9c2fac2ba85f3624322ce48b7d18560ddd155222` |
-| `history/let-them-see-it` | `908abc50d43aba0f9e3f85cc25f30dd47d8ab47e` |
-| `history/what-did-we-change` | `1432a3311628553146eeda84915532aaefe6b9ae` |
-| `history/kill-the-todos` | `c309e60b17be484005c0004d127f5508c41a9576` |
+| `start-it-right` | `cb7d6153e5be27f486f35c7822310b1acc90e069` |
+| `are-we-cooking` | `f32f94c0c58e7d1f6a36676daf4ac80a31129819` |
+| `did-i-leak` | `346ed4f469cbc7f33f38ec256b48a1c7614a0b16` |
+| `will-they-sue-me` | `9c2fac2ba85f3624322ce48b7d18560ddd155222` |
+| `let-them-see-it` | `cfe20d76ddca2a931b8ab89c40d830bb527b861c` |
+| `what-did-we-change` | `1432a3311628553146eeda84915532aaefe6b9ae` |
+| `kill-the-todos` | `c309e60b17be484005c0004d127f5508c41a9576` |
 
-Vergangene Dateien lassen sich beispielsweise mit `git show history/did-i-leak:SKILL.md` lesen. Die alten Einzelrepos werden nicht gelöscht oder auf GitHub archiviert. Eine frühere Cookbook-Bundle-Sicherung und private Migrationsnachweise liegen ignoriert unter .scratch/consolidation. Die vorherige generierte Website bleibt dort unter website-before-0.2.0 erhalten. Alte dist-Ausgaben bleiben erhalten, damit bestehende 0.1.x-Installationen nicht durch den Build unterbrochen werden.
+Vergangene Dateien lassen sich beispielsweise mit `git show 346ed4f:SKILL.md` lesen. Die alten Einzelrepos werden nicht gelöscht oder auf GitHub archiviert. Eine frühere Cookbook-Bundle-Sicherung und private Migrationsnachweise liegen ignoriert unter .scratch/consolidation. Die vorherige generierte Website bleibt dort unter website-before-0.2.0 erhalten. Alte dist-Ausgaben bleiben erhalten, damit bestehende 0.1.x-Installationen nicht durch den Build unterbrochen werden.
 
 ## Lokale Installation und Prüfung
 
@@ -52,4 +52,4 @@ Geprüft für 0.2.0:
 
 Die aktive 0.1.4-Installation wurde nicht automatisch verändert. Sichtbare Desktop-Abnahme und vollständige Workflow-Ausführung der neuen Variante bleiben offen. Öffentliche Ziele, Rechtsseiten, Store-Zugang, zusätzliche Scannerabdeckung und ausdrückliche Veröffentlichungsfreigabe bleiben offen. Nur das private GitHub-Repo pengusto/cookbook ist für den Abgleich zwischen eigenen Macs autorisiert. Keine öffentliche Veröffentlichung, kein Deployment und keine gelöschten Originale.
 
-English: One maintained repository with seven canonical sources renders two alternative naming installations. All seven full Git histories are preserved as history/* branches and main ancestry; old repositories and output archives remain unchanged. Generated names and invocation IDs vary while workflow content, helpers and licenses share one source. Existing host installations are not silently switched. Private GitHub sync is authorized separately; no public publication.
+English: One maintained repository with seven canonical sources renders two alternative naming installations. All seven full Git histories are preserved in main ancestry; old repositories and output archives remain unchanged. Generated names and invocation IDs vary while workflow content, helpers and licenses share one source. Existing host installations are not silently switched. Private GitHub sync is authorized separately; no public publication.

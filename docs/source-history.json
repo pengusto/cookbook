@@ -1,6 +1,5 @@
 {
   "start-it-right": {
-    "ref": "history/start-it-right",
     "commit": "cb7d6153e5be27f486f35c7822310b1acc90e069",
     "uncommitted": "M SKILL.md\n M agents/openai.yaml",
     "files": {
@@ -13,7 +12,6 @@
     }
   },
   "are-we-cooking": {
-    "ref": "history/are-we-cooking",
     "commit": "f32f94c0c58e7d1f6a36676daf4ac80a31129819",
     "uncommitted": "",
     "files": {
@@ -23,8 +21,7 @@
     }
   },
   "did-i-leak": {
-    "ref": "history/did-i-leak",
-    "commit": "f3bd587b35c4fa9f8ad3e741e107cde0b12c44fc",
+    "commit": "346ed4f469cbc7f33f38ec256b48a1c7614a0b16",
     "uncommitted": "M SKILL.md\n?? agents/",
     "files": {
       "SKILL.md": "5acb6207c4b63bd8a643513ca2f1a86f1a3c833381bc0a9ea2ae390c3c806dd8",
@@ -35,7 +32,6 @@
     }
   },
   "will-they-sue-me": {
-    "ref": "history/will-they-sue-me",
     "commit": "9c2fac2ba85f3624322ce48b7d18560ddd155222",
     "uncommitted": "M SKILL.md\n M agents/openai.yaml",
     "files": {
@@ -47,8 +43,7 @@
     }
   },
   "let-them-see-it": {
-    "ref": "history/let-them-see-it",
-    "commit": "908abc50d43aba0f9e3f85cc25f30dd47d8ab47e",
+    "commit": "cfe20d76ddca2a931b8ab89c40d830bb527b861c",
     "uncommitted": "M SKILL.md\n M agents/openai.yaml",
     "files": {
       "SKILL.md": "7ae1066aac731c7e09e3677a4a5b549fdfeab8202cc9976cccd8541749c8a9fd",
@@ -57,7 +52,6 @@
     }
   },
   "what-did-we-change": {
-    "ref": "history/what-did-we-change",
     "commit": "1432a3311628553146eeda84915532aaefe6b9ae",
     "uncommitted": "",
     "files": {
@@ -67,7 +61,6 @@
     }
   },
   "kill-the-todos": {
-    "ref": "history/kill-the-todos",
     "commit": "c309e60b17be484005c0004d127f5508c41a9576",
     "uncommitted": "",
     "files": {

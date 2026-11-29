@@ -18,7 +18,7 @@ site/ und dist/ sind generierte ignorierte Ausgaben; niemals manuell pflegen. .s
 
 Beide Namenswelten nutzen dieselbe Plugin-/Marketplace-Identität. Für einen Wechsel das bisherige Paket sichern und nativ wechseln; ein identisches Versionscache darf nicht als Nachweis der anderen Variante gelten. Einzelinstaller verweigert parallele Varianten desselben Workflows. Kein automatischer Host-Wechsel beim Build.
 
-Die sieben vollständigen Git-Historien sind als history/* und über einen Merge ohne Squash als Vorfahren von main erhalten. Keine history/*-Branches entfernen. Die vier alten GitHub-Repos wurden am 2026-10-18 auf Nutzerwunsch gelöscht; die sieben importierten Historien bleiben erhalten. Der achte Skill what-was-i-cooking wurde aus einer nicht versionierten, selbst verfassten Quelle integriert; Herkunft und Lizenz stehen in docs/skill-naming.md. Vor einer späteren Veröffentlichung die gesamte importierte Historie einschließlich privater Ursprünge prüfen; nichts pushen oder veröffentlichen ohne ausdrückliche Freigabe.
+Die sieben vollständigen Git-Historien sind über einen Merge ohne Squash als Vorfahren von main erhalten. Die Spitzen stehen in docs/consolidation.md. Die vier alten GitHub-Repos wurden am 2026-10-18 auf Nutzerwunsch gelöscht; die sieben importierten Historien bleiben erhalten. Der achte Skill what-was-i-cooking wurde aus einer nicht versionierten, selbst verfassten Quelle integriert; Herkunft und Lizenz stehen in docs/skill-naming.md. Vor einer späteren Veröffentlichung die gesamte importierte Historie einschließlich privater Ursprünge prüfen; nichts pushen oder veröffentlichen ohne ausdrückliche Freigabe.
 
 ## You Got This · lokale Übernahme 0.6.0
 
