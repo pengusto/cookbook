@@ -1,0 +1,4 @@
+interface:
+  display_name: "{{TITLE}}"
+  short_description: "Update your work after its upstream project changes"
+  default_prompt: "Use ${{ID}} to check what changed upstream since my last version and what that means for my changes."

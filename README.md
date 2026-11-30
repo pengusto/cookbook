@@ -14,11 +14,11 @@ Project: **Cookbook by Pengusto** · GitHub repository: [`pengusto/cookbook`](ht
 
 **A recipe for the next step in your coding chat.**
 
-Cookbook gives developers using Codex or Claude Code 27 focused workflows: plan a project, check progress, recover context after a break, review before sharing, and close with a useful handoff. Pick a recipe when you need it; your host and model carry out the work.
+Cookbook gives developers using Codex or Claude Code 28 focused workflows: plan a project, check progress, recover context after a break, review before sharing, and close with a useful handoff. Pick a recipe when you need it; your host and model carry out the work.
 
 Choose **Plain questions** or **Kitchen names**. Both are built from the same maintained instructions; install one naming style per host.
 
-**Experimental public beta · 0.9.0.** [Browse the recipes](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**Experimental public beta · 0.10.0.** [Browse the recipes](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## Quickstart: choose one naming style
 
@@ -56,7 +56,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 54 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 56 individual ZIPs + `SHA256SUMS`.
 
 ## Build and verify
 
@@ -101,6 +101,7 @@ Every dish with its ingredients is listed in [RECIPES.md](RECIPES.md).
 | Draft My PR | Plate the Dish | Prepares the patch and a local PR draft using the project template, tests, screenshots and a privacy check. | Maintainers get a contribution that is easy to review. |
 | Handle My PR Feedback | Touch Up the Dish | Picks up an open PR, sorts review comments and CI, and makes requested fixes. | Review rounds go faster and nothing is overlooked. |
 | Clean Up After My PR | Wash Up After Cooking | Checks what landed upstream and removes leftover branches, builds and, with approval, the fork. | Your machine and GitHub stay tidy after a contribution. |
+| Catch Up With Upstream | Keep the Recipe Fresh | Checks what changed in a project your work builds on and sorts your own changes into upstreamed, still needed, needs adapting or broken. | Patches, forks, plugins and translations keep working after upstream updates. |
 
 Additional modes: `$prep-the-kitchen explain <flow>` explains existing code; `$prep-the-kitchen choose <decision>` compares suitable options; `$ready-to-serve verify-live <target>` checks actual delivery; `$close-the-kitchen handoff <destination>` prepares a targeted handoff. Plain uses `$how-do-i-start`, `$am-i-ready-to-share` and `$can-we-finish` with the same arguments. Explanation, comparison and verification alone do not authorize changes; a prepared handoff is not a completed transfer.
 

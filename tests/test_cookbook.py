@@ -292,6 +292,7 @@ class NewWorkflowInstallationContracts(unittest.TestCase):
             'draft-my-pr': 'plate-the-dish',
             'handle-my-pr-feedback': 'touch-up-the-dish',
             'reproduce-this-bug': 'make-it-happen-again',
+            'catch-up-with-upstream': 'keep-the-recipe-fresh',
             'clean-up-after-my-pr': 'wash-up-after-cooking',
             'catch-me-up': 'back-to-the-kitchen',
             'finish-my-prompt': 'finish-my-order',
