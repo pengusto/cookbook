@@ -72,37 +72,37 @@ python3 scripts/launch_check.py
 
 ## 레시피 메뉴
 
-[RECIPES.md](../../RECIPES.md)
+모든 요리와 재료는 다음에 정리되어 있습니다: [RECIPES.md](../../RECIPES.md)
 
-| Plain | Kitchen |
-|---|---|
-| How Would You Handle This? | Ask the Chef |
-| Find Our Work | Find the Recipe |
-| Where Does This Chat Belong? | Find the Kitchen |
-| Sort and Triage | Sort the Ingredients |
-| Catch Me Up | Back to the Kitchen |
-| Where Were We? | What Was I Cooking? |
-| Untangle This Chat | Split the Menu |
-| Help Me Focus | One Dish at a Time |
-| How Do I Start? | Prep the Kitchen |
-| Finish My Prompt | Finish My Order |
-| Which Name Wins? | Name That Dish |
-| You Got This | You’re the Chef |
-| Am I Making Progress? | Are We Cooking? |
-| Why Is It Broken? | Find the Bad Ingredient |
-| Reproduce This Bug | Make It Happen Again |
-| Can We Simplify? | Trim the Recipe |
-| Review My Changes | Taste Before Serving |
-| Did I Leak? | Keep the Recipe Secret |
-| Will They Sue Me? | Can I Serve This? |
-| Am I Ready to Share? | Ready to Serve |
-| What Did We Change? | What’s New on the Menu? |
-| Can We Finish? | Close the Kitchen |
-| Here We Go Again | Why Did It Burn? |
-| Should I Contribute? | Can I Cook This? |
-| Draft My PR | Plate the Dish |
-| Handle My PR Feedback | Touch Up the Dish |
-| Clean Up After My PR | Wash Up After Cooking |
+| Plain | Kitchen | 하는 일 | 도움이 되는 때 |
+|---|---|---|---|
+| How Would You Handle This? | Ask the Chef | 조언, 알맞은 스킬, Cookbook 소개 | 시작할 때나 막혔을 때 |
+| Find Our Work | Find the Recipe | 이전의 올바른 채팅, 저장소 또는 결과물을 찾습니다 | 이전 작업의 위치나 올바른 버전을 모를 때 사용합니다 |
+| Where Does This Chat Belong? | Find the Kitchen | 채팅을 적절한 프로젝트에 배정합니다 | 채팅에 프로젝트가 필요할 때 |
+| Sort and Triage | Sort the Ingredients | 이메일 등 받은 항목을 정리합니다 | 받은 편지함이나 모음을 정리할 때 |
+| Catch Me Up | Back to the Kitchen | 긴 휴식 후 프로젝트로 돌아옵니다 | 목표와 결정, 현재 상태를 다시 알아야 할 때 |
+| Where Were We? | What Was I Cooking? | 목표, 결정과 현재 상태를 되찾기 | 휴식 후 맥락이 필요할 때 |
+| Untangle This Chat | Split the Menu | 대화를 정리하고 별도 대화에 적합한 주제를 찾습니다 | 대화가 복잡해져 따라가기 어려울 때 |
+| Help Me Focus | One Dish at a Time | 답변을 집중하고 실행하기 쉽게 만듭니다 | 집중하기 쉬운 형식이나 ADHD 친화적 형식을 요청할 때 |
+| How Do I Start? | Prep the Kitchen | 아이디어에서 검증 가능한 첫걸음으로 | 아이디어에 구체적인 시작이 필요할 때 |
+| Finish My Prompt | Finish My Order | 문맥에 맞게 작성 중인 프롬프트를 완성합니다 | 자동 완성이 없거나 생각이 미완성일 때 |
+| Which Name Wins? | Name That Dish | Plain과 Kitchen 이름을 함께 찾습니다 | 제품이나 스킬에 어울리는 이름이 필요할 때 |
+| You Got This | You’re the Chef | 목표를 맡아 구현과 검증을 마친 결과까지 완성하기 | 프로젝트 목표와 구현을 맡기고 싶을 때 |
+| Am I Making Progress? | Are We Cooking? | 현재 방식이 목표로 향하는지 확인 | 작업이 진전되는지 알고 싶을 때 |
+| Why Is It Broken? | Find the Bad Ingredient | 현재 오류를 재현하고 필요한 수정을 검증합니다 | 지금 발생하는 구체적인 오류이며 과거 작업 회고와는 다릅니다 |
+| Reproduce This Bug | Make It Happen Again | 버그 재현 | 증상은 알려졌지만 재현 절차가 불확실할 때 |
+| Can We Simplify? | Trim the Recipe | 선택한 흐름의 동작을 유지하며 단순화합니다 | 선택한 영역의 불필요한 복잡성을 다루며 전체 재작성은 아닙니다 |
+| Review My Changes | Taste Before Serving | 변경에서 구체적인 결함과 회귀를 찾습니다 | 자동 수정 없는 기술적 차이 검토입니다 |
+| Did I Leak? | Keep the Recipe Secret | 공유 전 민감한 내용을 검토 | 파일이나 저장소를 공유하려 할 때 |
+| Will They Sue Me? | Can I Serve This? | 법적 질문과 사용 장벽을 구체화 | 공개 전 또는 구체적인 질문이 있을 때 |
+| Am I Ready to Share? | Ready to Serve | 프로젝트의 공개 준비를 검토 | 다른 사람이 프로젝트를 쓰기 전에 |
+| What Did We Change? | What’s New on the Menu? | 확인된 변경으로 릴리스 노트 작성 | 버전이나 작업 단계가 끝났을 때 |
+| Can We Finish? | Close the Kitchen | 작업을 마무리하거나 인계 | 작업을 끝내거나 넘겨야 할 때 |
+| Here We Go Again | Why Did It Burn? | 이전 시도에서 배웁니다 | 실패나 미완료 권고가 반복될 때 |
+| Should I Contribute? | Can I Cook This? | 업스트림 기여 검토 | 도구를 쓰다가 문제나 개선점을 발견했을 때 |
+| Draft My PR | Plate the Dish | 로컬 PR 초안 준비 | 기여를 검토받을 준비를 할 때 |
+| Handle My PR Feedback | Touch Up the Dish | PR 피드백 처리 | 열린 PR에 새 피드백이 도착했을 때 |
+| Clean Up After My PR | Wash Up After Cooking | PR 이후 정리 | PR이 병합되거나 닫히거나 대체됐을 때 |
 
 추가 모드: `$prep-the-kitchen explain <flow>`는 기존 코드를 설명하고 `$prep-the-kitchen choose <decision>`은 대안을 비교합니다. `$ready-to-serve verify-live <target>`은 실제 배포를 확인하고 `$close-the-kitchen handoff <destination>`은 인계를 준비합니다. Plain은 같은 인수로 `$how-do-i-start`, `$am-i-ready-to-share`, `$can-we-finish`를 사용합니다. 이 요청만으로 변경이 허용되지 않으며 인계 준비가 전송 완료를 뜻하지 않습니다.
 
