@@ -590,7 +590,7 @@
     "repository": null,
     "files": {
       "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
-      "SKILL.md": "6cd949ad2072f960bb5fec0824c3a01ffc0a0c966d07824b1f7cd6bc748302e2",
+      "SKILL.md": "9348f265adf467ff52f76ac56d0089050483d079cf155dec0bd8cdd1bb83bdfb",
       "agents/openai.yaml": "ffd32d863dc091b3f7c2e6e0fb5e3c0f90350d6e0606be90d75270990d181623",
       "references/handoff.md": "59a6124c75d399d631cc8c4aa24805375981a0c29bf61ac0234fbf9600e543d4"
     },
