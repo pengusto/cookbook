@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ask the Chef"
+  short_description: "Get advice or choose your next Cookbook workflow"
+  default_prompt: "Use $ask-the-chef to advise me on what to do next in this situation."

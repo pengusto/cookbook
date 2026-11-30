@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wash Up After Cooking"
+  short_description: "Verify integration and clean up a contribution"
+  default_prompt: "Use $wash-up-after-cooking to verify what landed upstream and safely tidy this contribution."

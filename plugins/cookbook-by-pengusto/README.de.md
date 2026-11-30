@@ -1,12 +1,12 @@
 # Cookbook by Pengusto
 
-Version 0.7.5 · Codex · kitchen
+Version 0.9.0 · Codex · kitchen
 
-22 Workflows für Projektplanung, Fortschrittschecks, Chat-Rückblicke, Sicherheits- und Rechtsfragen, Release-Vorbereitung, Änderungsnotizen und einen bewussten Chat-Abschluss. Nach der Installation eine neue Host-Sitzung öffnen und einen Workflow zusammen mit dem eigenen Anliegen aufrufen.
+27 Workflows für Projektplanung, Fortschrittschecks, Chat-Rückblicke, Sicherheits- und Rechtsfragen, Release-Vorbereitung, Änderungsnotizen und einen bewussten Chat-Abschluss. Nach der Installation eine neue Host-Sitzung öffnen und einen Workflow zusammen mit dem eigenen Anliegen aufrufen.
 
 | Workflow | Aufruf |
 |---|---|
-| Show Me the Kitchen | `$show-me-the-kitchen` |
+| Ask the Chef | `$ask-the-chef` |
 | Find the Recipe | `$find-the-recipe` |
 | Find the Kitchen | `$find-the-kitchen` |
 | Sort the Ingredients | `$sort-the-ingredients` |
@@ -20,6 +20,7 @@ Version 0.7.5 · Codex · kitchen
 | You’re the Chef | `$youre-the-chef` |
 | Are We Cooking? | `$are-we-cooking` |
 | Find the Bad Ingredient | `$find-the-bad-ingredient` |
+| Make It Happen Again | `$make-it-happen-again` |
 | Trim the Recipe | `$trim-the-recipe` |
 | Taste Before Serving | `$taste-before-serving` |
 | Keep the Recipe Secret | `$keep-the-recipe-secret` |
@@ -28,6 +29,10 @@ Version 0.7.5 · Codex · kitchen
 | What’s New on the Menu? | `$whats-new-on-the-menu` |
 | Close the Kitchen | `$close-the-kitchen` |
 | Why Did It Burn? | `$why-did-it-burn` |
+| Can I Cook This? | `$can-i-cook-this` |
+| Plate the Dish | `$plate-the-dish` |
+| Touch Up the Dish | `$touch-up-the-dish` |
+| Wash Up After Cooking | `$wash-up-after-cooking` |
 
 Klein anfangen: den Planungsworkflow um einen Portfolio-Plan mit drei Projekten bitten oder den Release-Workflow das aktuelle Repository ohne Veröffentlichung prüfen lassen. Reviews benennen Befunde und Grenzen; sie sind keine Sicherheits- oder Rechtsfreigabe.
 

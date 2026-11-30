@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plate the Dish"
+  short_description: "Prepare a verified pull request draft"
+  default_prompt: "Use $plate-the-dish to prepare a local PR draft using the upstream template."

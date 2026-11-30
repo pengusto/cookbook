@@ -1,0 +1,4 @@
+interface:
+  display_name: "Touch Up the Dish"
+  short_description: "Triage PR feedback and verify requested fixes"
+  default_prompt: "Use $touch-up-the-dish to review outstanding feedback and checks on this PR and tell me what needs action."

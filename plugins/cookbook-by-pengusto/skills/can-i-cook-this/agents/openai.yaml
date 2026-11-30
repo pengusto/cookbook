@@ -1,0 +1,4 @@
+interface:
+  display_name: "Can I Cook This?"
+  short_description: "Evaluate a possible upstream contribution"
+  default_prompt: "Use $can-i-cook-this to assess whether my observation is worth an upstream contribution."

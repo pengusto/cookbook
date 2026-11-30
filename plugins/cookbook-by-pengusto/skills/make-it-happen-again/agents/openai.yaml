@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make It Happen Again"
+  short_description: "Turn a bug report into verified reproduction steps"
+  default_prompt: "Use $make-it-happen-again to reproduce the issue in this report and write down what still needs testing."
