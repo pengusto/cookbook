@@ -70,36 +70,38 @@ python3 scripts/launch_check.py
 
 ## The recipe menu
 
-| Plain | Kitchen |
-|---|---|
-| Explain the Cookbook | Show Me the Kitchen |
-| How Would You Handle This? | Ask the Chef |
-| Find Our Work | Find the Recipe |
-| Where Does This Chat Belong? | Find the Kitchen |
-| Sort and Triage | Sort the Ingredients |
-| Catch Me Up | Back to the Kitchen |
-| Where Were We? | What Was I Cooking? |
-| Untangle This Chat | Split the Menu |
-| Help Me Focus | One Dish at a Time |
-| How Do I Start? | Prep the Kitchen |
-| Finish My Prompt | Finish My Order |
-| Which Name Wins? | Name That Dish |
-| You Got This | You’re the Chef |
-| Am I Making Progress? | Are We Cooking? |
-| Why Is It Broken? | Find the Bad Ingredient |
-| Reproduce This Bug | Make It Happen Again |
-| Can We Simplify? | Trim the Recipe |
-| Review My Changes | Taste Before Serving |
-| Did I Leak? | Keep the Recipe Secret |
-| Will They Sue Me? | Can I Serve This? |
-| Am I Ready to Share? | Ready to Serve |
-| What Did We Change? | What’s New on the Menu? |
-| Can We Finish? | Close the Kitchen |
-| Here We Go Again | Why Did It Burn? |
-| Should I Contribute? | Can I Cook This? |
-| Draft My PR | Plate the Dish |
-| Handle My PR Feedback | Touch Up the Dish |
-| Clean Up After My PR | Wash Up After Cooking |
+Every dish with its ingredients is listed in [RECIPES.md](RECIPES.md).
+
+| Plain | Kitchen | What it does | Why it helps |
+|---|---|---|---|
+| Explain the Cookbook | Show Me the Kitchen | Explains what Cookbook offers and which skill fits your question. | You find the right recipe without reading every skill. |
+| How Would You Handle This? | Ask the Chef | Gives advice on your current situation and, if useful, an order of skills to use. | You get unstuck mid-task with a concrete next step. |
+| Find Our Work | Find the Recipe | Finds an earlier chat, repository or file when you no longer know where it is. | Lost work turns up with a verified source. |
+| Where Does This Chat Belong? | Find the Kitchen | Suggests which project a chat belongs to and moves it on request. | Your chats stay organized by project. |
+| Sort and Triage | Sort the Ingredients | Sorts a pile of emails, files, tasks or links by relevance and next action. | You see what matters first. |
+| Catch Me Up | Back to the Kitchen | Brings you back into a project after a break and compares the last state with today. | You know where to restart without rereading everything. |
+| Where Were We? | What Was I Cooking? | Recovers what you originally asked for in this chat and what has drifted. | You can tell whether the work still matches your goal. |
+| Untangle This Chat | Split the Menu | Summarizes an overloaded chat and splits independent topics into separate chats. | Long chats become manageable again. |
+| Help Me Focus | One Dish at a Time | Switches replies to a short, action-first style. | Answers are easier to read and to start on. |
+| How Do I Start? | Prep the Kitchen | Turns an idea into a small first plan, explains existing code or compares options. | Projects start with a clear, small first step. |
+| Finish My Prompt | Finish My Order | Completes a half-written prompt as an editable draft. | You get a well-formed request without writing it all yourself. |
+| Which Name Wins? | Name That Dish | Suggests names for a product, project or skill, including paired Cookbook names. | You get comparable name options with reasons. |
+| You Got This | You’re the Chef | Carries out a project goal on its own and checks the actual result. | You can hand over a bigger goal and get a verified outcome. |
+| Am I Making Progress? | Are We Cooking? | Checks whether the current task is really moving forward. | Stalled work and side quests get noticed early. |
+| Why Is It Broken? | Find the Bad Ingredient | Diagnoses a current bug or failing check and fixes it when asked. | You find the cause instead of guessing. |
+| Reproduce This Bug | Make It Happen Again | Turns a vague bug report into minimal, verified reproduction steps or a test handoff. | A bug becomes something others can check and fix. |
+| Can We Simplify? | Trim the Recipe | Finds unnecessary complexity in a change and proposes smaller alternatives. | Code stays easier to read and maintain. |
+| Review My Changes | Taste Before Serving | Reviews a diff or pull request for real defects and regressions. | Problems surface before you share the change. |
+| Did I Leak? | Keep the Recipe Secret | Scans a repository and its Git history for secrets and private data. | You avoid publishing credentials or personal data. |
+| Will They Sue Me? | Can I Serve This? | Checks an app or website for privacy, consumer-rights, accessibility and licensing gaps. | Launch risks become concrete, scoped tasks. |
+| Am I Ready to Share? | Ready to Serve | Prepares a repository and README for sharing and checks that a release is actually live. | Others can understand and use what you share. |
+| What Did We Change? | What’s New on the Menu? | Writes user-facing release notes from verified changes. | Release notes match what really changed. |
+| Can We Finish? | Close the Kitchen | Wraps up a chat by checking promises, finishing authorized work and preparing a handoff. | Nothing agreed gets lost at the end. |
+| Here We Go Again | Why Did It Burn? | Looks back at past work for recurring failures and their causes. | The same mistakes stop repeating. |
+| Should I Contribute? | Can I Cook This? | Checks whether a bug or idea in an existing tool is worth an upstream contribution and testable for you. | You only start a PR when it has a real chance. |
+| Draft My PR | Plate the Dish | Prepares the patch and a local PR draft using the project template, tests, screenshots and a privacy check. | Maintainers get a contribution that is easy to review. |
+| Handle My PR Feedback | Touch Up the Dish | Picks up an open PR, sorts review comments and CI, and makes requested fixes. | Review rounds go faster and nothing is overlooked. |
+| Clean Up After My PR | Wash Up After Cooking | Checks what landed upstream and removes leftover branches, builds and, with approval, the fork. | Your machine and GitHub stay tidy after a contribution. |
 
 Additional modes: `$prep-the-kitchen explain <flow>` explains existing code; `$prep-the-kitchen choose <decision>` compares suitable options; `$ready-to-serve verify-live <target>` checks actual delivery; `$close-the-kitchen handoff <destination>` prepares a targeted handoff. Plain uses `$how-do-i-start`, `$am-i-ready-to-share` and `$can-we-finish` with the same arguments. Explanation, comparison and verification alone do not authorize changes; a prepared handoff is not a completed transfer.
 

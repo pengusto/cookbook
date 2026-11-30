@@ -72,6 +72,8 @@ python3 scripts/launch_check.py
 
 ## レシピメニュー
 
+[RECIPES.md](../../RECIPES.md)
+
 | Plain | Kitchen |
 |---|---|
 | Explain the Cookbook | Show Me the Kitchen |

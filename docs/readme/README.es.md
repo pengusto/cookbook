@@ -72,6 +72,8 @@ python3 scripts/launch_check.py
 
 ## La carta de recetas
 
+[RECIPES.md](../../RECIPES.md)
+
 | Plain | Kitchen |
 |---|---|
 | Explain the Cookbook | Show Me the Kitchen |

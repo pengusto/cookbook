@@ -395,3 +395,16 @@ class RemoteMarketplaceContracts(unittest.TestCase):
             self.assertEqual({n.removeprefix('plugins/cookbook-by-pengusto/'): v for n,v in files.items() if n.startswith('plugins/')}, expected)
             self.assertIn(f'--ref {variant}', files['README.md'].decode())
             self.assertNotIn('.mcp.json', files)
+
+class RecipeListContracts(unittest.TestCase):
+    def test_recipe_list_and_readme_cover_every_skill_and_dish(self):
+        import json
+        recipes = (app.ROOT / 'RECIPES.md').read_text()
+        readme = (app.ROOT / 'README.md').read_text()
+        food = {row['id']: row for row in json.loads((app.ROOT / 'assets/cookbook/food/SOURCES.json').read_text())}
+        for row in app.catalog():
+            with self.subTest(skill=row['id']):
+                self.assertIn('$' + row['install_ids']['kitchen'], recipes)
+                self.assertIn('$' + row['install_ids']['plain'], recipes)
+                self.assertIn(food[row['id']]['dishNames']['en'][1:], recipes)
+                self.assertIn(f"| {row['title']} | {row['cooking_title']} |", readme)
