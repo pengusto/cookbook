@@ -16,11 +16,11 @@
 
 **코딩 대화의 다음 단계를 위한 레시피.**
 
-Cookbook은 Codex 또는 Claude Code를 사용하는 개발자에게 22개의 집중된 워크플로를 제공합니다. 프로젝트 계획, 진행 상황 점검, 휴식 후 맥락 복구, 공유 전 검토, 유용한 인계 정리에 활용하세요. 필요할 때 레시피를 선택하면 호스트와 모델이 작업을 수행합니다.
+Cookbook은 Codex 또는 Claude Code를 사용하는 개발자에게 27개의 집중된 워크플로를 제공합니다. 프로젝트 계획, 진행 상황 점검, 휴식 후 맥락 복구, 공유 전 검토, 유용한 인계 정리에 활용하세요. 필요할 때 레시피를 선택하면 호스트와 모델이 작업을 수행합니다.
 
 **쉬운 질문** 또는 **요리 이름**을 선택하세요. 두 스타일은 같은 관리 지침에서 생성되며, 호스트마다 하나의 이름 체계를 설치합니다.
 
-**실험적 공개 베타 · 0.7.5.** [레시피 둘러보기](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**실험적 공개 베타 · 0.9.0.** [레시피 둘러보기](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## 빠른 시작: 이름 체계 선택
 
@@ -36,10 +36,10 @@ codex plugin add cookbook-by-pengusto@cookbook-by-pengusto-local
 설치 후 새 Codex 세션을 열고 다음을 입력하세요:
 
 ```text
-$show-me-the-kitchen Cookbook을 설명하고 오랜 휴식 후 프로젝트에 복귀할 때 사용할 워크플로를 추천해 주세요.
+$ask-the-chef Cookbook을 설명하고 오랜 휴식 후 프로젝트에 복귀할 때 사용할 워크플로를 추천해 주세요.
 ```
 
-가이드는 설명하고 추천하며 추천한 워크플로를 실행하지 않습니다. Plain은 설치 시 `--ref plain`, 대화에서는 `$explain-the-cookbook`을 사용하세요.
+가이드는 설명하고 추천하며 추천한 워크플로를 실행하지 않습니다. Plain은 설치 시 `--ref plain`, 대화에서는 `$how-would-you-handle-this`을 사용하세요.
 
 Claude Code — 먼저 아래의 빌드 및 검증 명령을 실행하세요:
 
@@ -58,7 +58,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 44 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 54 individual ZIPs + `SHA256SUMS`.
 
 ## 빌드 및 검증
 
@@ -72,9 +72,11 @@ python3 scripts/launch_check.py
 
 ## 레시피 메뉴
 
+[RECIPES.md](../../RECIPES.md)
+
 | Plain | Kitchen |
 |---|---|
-| Explain the Cookbook | Show Me the Kitchen |
+| How Would You Handle This? | Ask the Chef |
 | Find Our Work | Find the Recipe |
 | Where Does This Chat Belong? | Find the Kitchen |
 | Sort and Triage | Sort the Ingredients |
@@ -88,6 +90,7 @@ python3 scripts/launch_check.py
 | You Got This | You’re the Chef |
 | Am I Making Progress? | Are We Cooking? |
 | Why Is It Broken? | Find the Bad Ingredient |
+| Reproduce This Bug | Make It Happen Again |
 | Can We Simplify? | Trim the Recipe |
 | Review My Changes | Taste Before Serving |
 | Did I Leak? | Keep the Recipe Secret |
@@ -96,6 +99,10 @@ python3 scripts/launch_check.py
 | What Did We Change? | What’s New on the Menu? |
 | Can We Finish? | Close the Kitchen |
 | Here We Go Again | Why Did It Burn? |
+| Should I Contribute? | Can I Cook This? |
+| Draft My PR | Plate the Dish |
+| Handle My PR Feedback | Touch Up the Dish |
+| Clean Up After My PR | Wash Up After Cooking |
 
 추가 모드: `$prep-the-kitchen explain <flow>`는 기존 코드를 설명하고 `$prep-the-kitchen choose <decision>`은 대안을 비교합니다. `$ready-to-serve verify-live <target>`은 실제 배포를 확인하고 `$close-the-kitchen handoff <destination>`은 인계를 준비합니다. Plain은 같은 인수로 `$how-do-i-start`, `$am-i-ready-to-share`, `$can-we-finish`를 사용합니다. 이 요청만으로 변경이 허용되지 않으며 인계 준비가 전송 완료를 뜻하지 않습니다.
 

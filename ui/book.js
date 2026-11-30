@@ -233,7 +233,7 @@ function syncPublicInstall(){
  $('codex-install-command').textContent='codex plugin marketplace add pengusto/cookbook --ref '+naming+'\ncodex plugin add cookbook-by-pengusto@cookbook-by-pengusto-local';
  document.querySelector('[data-install-overview]').href=(naming==='kitchen'?'install':'install-plain')+(document.body.dataset.publicLanguage==='de'?'':'-en')+'.html';
  document.querySelectorAll('[data-download-host]').forEach(a=>a.href='downloads/cookbook-by-pengusto-'+naming+'-'+a.dataset.downloadHost+'.zip');
- const guide=recipes.find(recipe=>recipe.installIds.plain==='explain-the-cookbook').installIds[naming];
+ const guide=recipes.find(recipe=>recipe.installIds.plain==='how-would-you-handle-this').installIds[naming];
  const first=$('first-invocation');
  if(!first.dataset.prompt)first.dataset.prompt=first.textContent.slice(first.textContent.indexOf(' ')+1);
  first.textContent=skillInvocation(guide)+' '+first.dataset.prompt;

@@ -16,11 +16,11 @@ Proyecto: **Cookbook by Pengusto** · Repositorio de GitHub: [`pengusto/cookbook
 
 **Una receta para el siguiente paso de tu conversación de código.**
 
-Cookbook ofrece a quienes desarrollan con Codex o Claude Code 22 flujos concretos: planificar un proyecto, comprobar el progreso, retomar el contexto tras una pausa, revisar antes de compartir y cerrar con un traspaso útil. Elige una receta cuando la necesites; tu entorno y modelo realizan el trabajo.
+Cookbook ofrece a quienes desarrollan con Codex o Claude Code 27 flujos concretos: planificar un proyecto, comprobar el progreso, retomar el contexto tras una pausa, revisar antes de compartir y cerrar con un traspaso útil. Elige una receta cuando la necesites; tu entorno y modelo realizan el trabajo.
 
 Elige **preguntas sencillas** o **nombres de cocina**. Ambos estilos se generan desde las mismas instrucciones mantenidas; instala un estilo por entorno.
 
-**Beta pública experimental · 0.7.5.** [Explorar las recetas](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**Beta pública experimental · 0.9.0.** [Explorar las recetas](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## Inicio rápido: elige un estilo
 
@@ -36,10 +36,10 @@ codex plugin add cookbook-by-pengusto@cookbook-by-pengusto-local
 Tras instalar, abre una sesión nueva de Codex y prueba:
 
 ```text
-$show-me-the-kitchen Explica Cookbook y recomienda un flujo para retomar un proyecto tras una pausa larga.
+$ask-the-chef Explica Cookbook y recomienda un flujo para retomar un proyecto tras una pausa larga.
 ```
 
-La guía explica y recomienda; no ejecuta el flujo recomendado. Para Plain, usa `--ref plain` al instalar y `$explain-the-cookbook` en la conversación.
+La guía explica y recomienda; no ejecuta el flujo recomendado. Para Plain, usa `--ref plain` al instalar y `$how-would-you-handle-this` en la conversación.
 
 Claude Code — ejecuta primero los comandos de compilación y verificación que aparecen abajo:
 
@@ -58,7 +58,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 44 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 54 individual ZIPs + `SHA256SUMS`.
 
 ## Compilar y verificar
 
@@ -72,9 +72,11 @@ python3 scripts/launch_check.py
 
 ## La carta de recetas
 
+[RECIPES.md](../../RECIPES.md)
+
 | Plain | Kitchen |
 |---|---|
-| Explain the Cookbook | Show Me the Kitchen |
+| How Would You Handle This? | Ask the Chef |
 | Find Our Work | Find the Recipe |
 | Where Does This Chat Belong? | Find the Kitchen |
 | Sort and Triage | Sort the Ingredients |
@@ -88,6 +90,7 @@ python3 scripts/launch_check.py
 | You Got This | You’re the Chef |
 | Am I Making Progress? | Are We Cooking? |
 | Why Is It Broken? | Find the Bad Ingredient |
+| Reproduce This Bug | Make It Happen Again |
 | Can We Simplify? | Trim the Recipe |
 | Review My Changes | Taste Before Serving |
 | Did I Leak? | Keep the Recipe Secret |
@@ -96,6 +99,10 @@ python3 scripts/launch_check.py
 | What Did We Change? | What’s New on the Menu? |
 | Can We Finish? | Close the Kitchen |
 | Here We Go Again | Why Did It Burn? |
+| Should I Contribute? | Can I Cook This? |
+| Draft My PR | Plate the Dish |
+| Handle My PR Feedback | Touch Up the Dish |
+| Clean Up After My PR | Wash Up After Cooking |
 
 Otros modos: `$prep-the-kitchen explain <flujo>` explica el código; `$prep-the-kitchen choose <decisión>` compara opciones; `$ready-to-serve verify-live <destino>` verifica la entrega; `$close-the-kitchen handoff <destino>` prepara el relevo. Plain usa `$how-do-i-start`, `$am-i-ready-to-share` y `$can-we-finish` con los mismos argumentos. Estas solicitudes solas no autorizan cambios; preparar un relevo no completa una transferencia.
 

@@ -16,11 +16,11 @@
 
 **コーディングの会話で、次の一歩に合うレシピを。**
 
-Cookbook は Codex や Claude Code を使う開発者向けに、22 のワークフローを提供します。プロジェクトの計画、進捗確認、休止後の状況把握、共有前のレビュー、引き継ぎの整理に使えます。必要なときにレシピを選び、ホストとモデルが作業を行います。
+Cookbook は Codex や Claude Code を使う開発者向けに、27 のワークフローを提供します。プロジェクトの計画、進捗確認、休止後の状況把握、共有前のレビュー、引き継ぎの整理に使えます。必要なときにレシピを選び、ホストとモデルが作業を行います。
 
 **わかりやすい質問**か**料理の名前**を選んでください。両方とも同じ管理された指示から生成されます。ホストごとに一方の命名スタイルをインストールします。
 
-**実験的な公開ベータ · 0.7.5.** [レシピを見る](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**実験的な公開ベータ · 0.9.0.** [レシピを見る](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## クイックスタート：命名スタイルを選ぶ
 
@@ -36,10 +36,10 @@ codex plugin add cookbook-by-pengusto@cookbook-by-pengusto-local
 インストール後、新しい Codex セッションで試してください：
 
 ```text
-$show-me-the-kitchen Cookbook を説明し、長い休止の後でプロジェクトに戻るためのワークフローを勧めてください。
+$ask-the-chef Cookbook を説明し、長い休止の後でプロジェクトに戻るためのワークフローを勧めてください。
 ```
 
-ガイドは説明と推薦を行い、推薦したワークフローを実行しません。Plain ではインストール時に `--ref plain`、会話では `$explain-the-cookbook` を使います。
+ガイドは説明と推薦を行い、推薦したワークフローを実行しません。Plain ではインストール時に `--ref plain`、会話では `$how-would-you-handle-this` を使います。
 
 Claude Code — 先に下記のビルドと検証コマンドを実行してください：
 
@@ -58,7 +58,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 44 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 54 individual ZIPs + `SHA256SUMS`.
 
 ## ビルドと検証
 
@@ -72,9 +72,11 @@ python3 scripts/launch_check.py
 
 ## レシピメニュー
 
+[RECIPES.md](../../RECIPES.md)
+
 | Plain | Kitchen |
 |---|---|
-| Explain the Cookbook | Show Me the Kitchen |
+| How Would You Handle This? | Ask the Chef |
 | Find Our Work | Find the Recipe |
 | Where Does This Chat Belong? | Find the Kitchen |
 | Sort and Triage | Sort the Ingredients |
@@ -88,6 +90,7 @@ python3 scripts/launch_check.py
 | You Got This | You’re the Chef |
 | Am I Making Progress? | Are We Cooking? |
 | Why Is It Broken? | Find the Bad Ingredient |
+| Reproduce This Bug | Make It Happen Again |
 | Can We Simplify? | Trim the Recipe |
 | Review My Changes | Taste Before Serving |
 | Did I Leak? | Keep the Recipe Secret |
@@ -96,6 +99,10 @@ python3 scripts/launch_check.py
 | What Did We Change? | What’s New on the Menu? |
 | Can We Finish? | Close the Kitchen |
 | Here We Go Again | Why Did It Burn? |
+| Should I Contribute? | Can I Cook This? |
+| Draft My PR | Plate the Dish |
+| Handle My PR Feedback | Touch Up the Dish |
+| Clean Up After My PR | Wash Up After Cooking |
 
 追加モード：`$prep-the-kitchen explain <flow>` は既存コードを説明し、`$prep-the-kitchen choose <decision>` は選択肢を比較します。`$ready-to-serve verify-live <target>` は実際の配信を確認し、`$close-the-kitchen handoff <destination>` は引き継ぎを準備します。Plain では同じ引数で `$how-do-i-start`、`$am-i-ready-to-share`、`$can-we-finish` を使います。これらの依頼だけでは変更を許可せず、引き継ぎの準備は転送の完了ではありません。
 

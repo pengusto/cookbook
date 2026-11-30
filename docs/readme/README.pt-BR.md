@@ -16,11 +16,11 @@ Projeto: **Cookbook by Pengusto** · Repositório no GitHub: [`pengusto/cookbook
 
 **Uma receita para o próximo passo na sua conversa de código.**
 
-Cookbook oferece a quem desenvolve com Codex ou Claude Code 22 fluxos focados: planejar um projeto, verificar o progresso, retomar o contexto após uma pausa, revisar antes de compartilhar e encerrar com uma passagem de trabalho útil. Escolha uma receita quando precisar; seu ambiente e modelo executam o trabalho.
+Cookbook oferece a quem desenvolve com Codex ou Claude Code 27 fluxos focados: planejar um projeto, verificar o progresso, retomar o contexto após uma pausa, revisar antes de compartilhar e encerrar com uma passagem de trabalho útil. Escolha uma receita quando precisar; seu ambiente e modelo executam o trabalho.
 
 Escolha **perguntas simples** ou **nomes de cozinha**. Ambos vêm das mesmas instruções mantidas; instale um estilo por ambiente.
 
-**Beta pública experimental · 0.7.5.** [Explorar as receitas](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**Beta pública experimental · 0.9.0.** [Explorar as receitas](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## Início rápido: escolha um estilo
 
@@ -36,10 +36,10 @@ codex plugin add cookbook-by-pengusto@cookbook-by-pengusto-local
 Após instalar, abra uma nova sessão do Codex e experimente:
 
 ```text
-$show-me-the-kitchen Explique Cookbook e recomende um fluxo para retomar um projeto após uma longa pausa.
+$ask-the-chef Explique Cookbook e recomende um fluxo para retomar um projeto após uma longa pausa.
 ```
 
-O guia explica e recomenda; não executa o fluxo recomendado. Para Plain, use `--ref plain` na instalação e `$explain-the-cookbook` na conversa.
+O guia explica e recomenda; não executa o fluxo recomendado. Para Plain, use `--ref plain` na instalação e `$how-would-you-handle-this` na conversa.
 
 Claude Code — execute primeiro os comandos de compilação e verificação abaixo:
 
@@ -58,7 +58,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 44 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 54 individual ZIPs + `SHA256SUMS`.
 
 ## Gerar e verificar
 
@@ -72,9 +72,11 @@ python3 scripts/launch_check.py
 
 ## O menu de receitas
 
+[RECIPES.md](../../RECIPES.md)
+
 | Plain | Kitchen |
 |---|---|
-| Explain the Cookbook | Show Me the Kitchen |
+| How Would You Handle This? | Ask the Chef |
 | Find Our Work | Find the Recipe |
 | Where Does This Chat Belong? | Find the Kitchen |
 | Sort and Triage | Sort the Ingredients |
@@ -88,6 +90,7 @@ python3 scripts/launch_check.py
 | You Got This | You’re the Chef |
 | Am I Making Progress? | Are We Cooking? |
 | Why Is It Broken? | Find the Bad Ingredient |
+| Reproduce This Bug | Make It Happen Again |
 | Can We Simplify? | Trim the Recipe |
 | Review My Changes | Taste Before Serving |
 | Did I Leak? | Keep the Recipe Secret |
@@ -96,6 +99,10 @@ python3 scripts/launch_check.py
 | What Did We Change? | What’s New on the Menu? |
 | Can We Finish? | Close the Kitchen |
 | Here We Go Again | Why Did It Burn? |
+| Should I Contribute? | Can I Cook This? |
+| Draft My PR | Plate the Dish |
+| Handle My PR Feedback | Touch Up the Dish |
+| Clean Up After My PR | Wash Up After Cooking |
 
 Outros modos: `$prep-the-kitchen explain <fluxo>` explica o código; `$prep-the-kitchen choose <decisão>` compara opções; `$ready-to-serve verify-live <alvo>` verifica a entrega; `$close-the-kitchen handoff <destino>` prepara a passagem. Plain usa `$how-do-i-start`, `$am-i-ready-to-share` e `$can-we-finish` com os mesmos argumentos. Esses pedidos sozinhos não autorizam alterações; preparar uma passagem não conclui a transferência.
 

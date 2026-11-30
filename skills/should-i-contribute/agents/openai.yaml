@@ -1,0 +1,4 @@
+interface:
+  display_name: "{{TITLE}}"
+  short_description: "Evaluate a possible upstream contribution"
+  default_prompt: "Use ${{ID}} to assess whether my observation is worth an upstream contribution."

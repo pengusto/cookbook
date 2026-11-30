@@ -42,7 +42,7 @@ async function check(command,blocked){
  assert.equal(controls['copy-command'].dataset.copied,undefined);
  assert.equal(controls['copy-status'].textContent,locales.en.languageNote);
 }
-(async()=>{for(const command of ['$show-me-the-kitchen','/cookbook-by-pengusto:explain-the-cookbook'])for(const blocked of [false,true])await check(command,blocked);})().catch(error=>{console.error(error);process.exitCode=1;});
+(async()=>{for(const command of ['$ask-the-chef','/cookbook-by-pengusto:how-would-you-handle-this'])for(const blocked of [false,true])await check(command,blocked);})().catch(error=>{console.error(error);process.exitCode=1;});
 '''.replace('HANDLER', handler)
         result = subprocess.run([NODE, '-e', checks], capture_output=True, text=True, timeout=10)
         self.assertEqual(result.returncode, 0, result.stderr)

@@ -129,8 +129,8 @@ class SchemaContracts(unittest.TestCase):
                 self.assertEqual(data['mainEntity'], {
                     '@type': 'ItemList', 'numberOfItems': len(rows), 'itemListElement': expected})
                 chapters = list(dict.fromkeys(row['chapter'] for row in rows))
-                self.assertEqual(len(rows), 22)
-                self.assertEqual(len(chapters), 6)
+                self.assertEqual(len(rows), 27)
+                self.assertEqual(len(chapters), 7)
                 self.assertEqual(data['hasPart'], [
                     {'@type': 'CreativeWork', 'identifier': chapter,
                      'name': locales[language]['chapterTitles'][chapter],
@@ -165,7 +165,7 @@ class SchemaContracts(unittest.TestCase):
 for(language of Object.keys(locales))for(naming of ['plain','kitchen']){
  value=updateBookSchema(JSON.parse(JSON.stringify(value)));
  assert.equal(value.inLanguage,language);
- assert.equal(value.hasPart.length,6);
+ assert.equal(value.hasPart.length,new Set(recipes.map(row=>row.chapter)).size);
  assert.equal(value.mainEntity.numberOfItems,recipes.length);
  const flattened=[];
  for(const chapter of value.hasPart){

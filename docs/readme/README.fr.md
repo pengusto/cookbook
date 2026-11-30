@@ -16,11 +16,11 @@ Projet : **Cookbook by Pengusto** · Dépôt GitHub : [`pengusto/cookbook`](http
 
 **Une recette pour la prochaine étape de votre conversation de code.**
 
-Cookbook propose aux développeurs utilisant Codex ou Claude Code 22 processus ciblés : planifier un projet, vérifier les progrès, reprendre après une pause, vérifier avant de partager et préparer une transmission utile. Choisissez une recette au besoin ; votre environnement et votre modèle effectuent le travail.
+Cookbook propose aux développeurs utilisant Codex ou Claude Code 27 processus ciblés : planifier un projet, vérifier les progrès, reprendre après une pause, vérifier avant de partager et préparer une transmission utile. Choisissez une recette au besoin ; votre environnement et votre modèle effectuent le travail.
 
 Choisissez les **questions simples** ou les **noms de cuisine**. Les deux styles proviennent des mêmes instructions maintenues ; installez un seul style par environnement.
 
-**Bêta publique expérimentale · 0.7.5.** [Parcourir les recettes](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**Bêta publique expérimentale · 0.9.0.** [Parcourir les recettes](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## Démarrage rapide : choisir un style
 
@@ -36,10 +36,10 @@ codex plugin add cookbook-by-pengusto@cookbook-by-pengusto-local
 Après installation, ouvrez une nouvelle session Codex et essayez :
 
 ```text
-$show-me-the-kitchen Explique Cookbook et recommande un processus pour reprendre un projet après une longue pause.
+$ask-the-chef Explique Cookbook et recommande un processus pour reprendre un projet après une longue pause.
 ```
 
-Le guide explique et recommande ; il ne lance pas le processus recommandé. Pour Plain, utilisez `--ref plain` à l’installation et `$explain-the-cookbook` dans la conversation.
+Le guide explique et recommande ; il ne lance pas le processus recommandé. Pour Plain, utilisez `--ref plain` à l’installation et `$how-would-you-handle-this` dans la conversation.
 
 Claude Code — exécutez d’abord les commandes de construction et de vérification ci-dessous :
 
@@ -58,7 +58,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 44 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 54 individual ZIPs + `SHA256SUMS`.
 
 ## Construire et vérifier
 
@@ -72,9 +72,11 @@ python3 scripts/launch_check.py
 
 ## La carte des recettes
 
+[RECIPES.md](../../RECIPES.md)
+
 | Plain | Kitchen |
 |---|---|
-| Explain the Cookbook | Show Me the Kitchen |
+| How Would You Handle This? | Ask the Chef |
 | Find Our Work | Find the Recipe |
 | Where Does This Chat Belong? | Find the Kitchen |
 | Sort and Triage | Sort the Ingredients |
@@ -88,6 +90,7 @@ python3 scripts/launch_check.py
 | You Got This | You’re the Chef |
 | Am I Making Progress? | Are We Cooking? |
 | Why Is It Broken? | Find the Bad Ingredient |
+| Reproduce This Bug | Make It Happen Again |
 | Can We Simplify? | Trim the Recipe |
 | Review My Changes | Taste Before Serving |
 | Did I Leak? | Keep the Recipe Secret |
@@ -96,6 +99,10 @@ python3 scripts/launch_check.py
 | What Did We Change? | What’s New on the Menu? |
 | Can We Finish? | Close the Kitchen |
 | Here We Go Again | Why Did It Burn? |
+| Should I Contribute? | Can I Cook This? |
+| Draft My PR | Plate the Dish |
+| Handle My PR Feedback | Touch Up the Dish |
+| Clean Up After My PR | Wash Up After Cooking |
 
 Autres modes : `$prep-the-kitchen explain <parcours>` explique le code ; `$prep-the-kitchen choose <décision>` compare les options ; `$ready-to-serve verify-live <cible>` vérifie la livraison ; `$close-the-kitchen handoff <destination>` prépare la transmission. Plain utilise `$how-do-i-start`, `$am-i-ready-to-share` et `$can-we-finish` avec les mêmes arguments. Ces demandes seules ne permettent pas de modifier ; une transmission préparée n’est pas un transfert effectué.
 

@@ -104,7 +104,7 @@ class WebsiteContracts(unittest.TestCase):
         import re
         rows = json.loads((ROOT / 'catalog.json').read_text())
         source_ids = {row['id'] for row in rows}
-        expected = {'explain-the-cookbook', 'start-it-right', 'catch-me-up', 'let-them-see-it', 'why-is-it-broken', 'you-got-this'}
+        expected = {'how-would-you-handle-this', 'start-it-right', 'catch-me-up', 'let-them-see-it', 'why-is-it-broken', 'you-got-this'}
         for filename in ('index.html', 'index-en.html', 'cookbook-plain.html'):
             text = (ROOT / 'site' / filename).read_text()
             welcome = text.split('id="welcome"', 1)[1].split('id="install"', 1)[0]

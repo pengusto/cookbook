@@ -287,11 +287,16 @@ class NewWorkflowInstallationContracts(unittest.TestCase):
     def test_confirmed_new_workflows_are_selected_and_rendered_in_both_variants(self):
         expected = {
             'here-we-go-again': 'why-did-it-burn',
+            'how-would-you-handle-this': 'ask-the-chef',
+            'should-i-contribute': 'can-i-cook-this',
+            'draft-my-pr': 'plate-the-dish',
+            'handle-my-pr-feedback': 'touch-up-the-dish',
+            'reproduce-this-bug': 'make-it-happen-again',
+            'clean-up-after-my-pr': 'wash-up-after-cooking',
             'catch-me-up': 'back-to-the-kitchen',
             'finish-my-prompt': 'finish-my-order',
             'which-name-wins': 'name-that-dish',
             'you-got-this': 'youre-the-chef',
-            'explain-the-cookbook': 'show-me-the-kitchen',
             'why-is-it-broken': 'find-the-bad-ingredient',
             'review-my-changes': 'taste-before-serving',
             'can-we-simplify': 'trim-the-recipe',
@@ -389,3 +394,16 @@ class RemoteMarketplaceContracts(unittest.TestCase):
             self.assertEqual({n.removeprefix('plugins/cookbook-by-pengusto/'): v for n,v in files.items() if n.startswith('plugins/')}, expected)
             self.assertIn(f'--ref {variant}', files['README.md'].decode())
             self.assertNotIn('.mcp.json', files)
+
+class RecipeListContracts(unittest.TestCase):
+    def test_recipe_list_and_readme_cover_every_skill_and_dish(self):
+        import json
+        recipes = (app.ROOT / 'RECIPES.md').read_text()
+        readme = (app.ROOT / 'README.md').read_text()
+        food = {row['id']: row for row in json.loads((app.ROOT / 'assets/cookbook/food/SOURCES.json').read_text())}
+        for row in app.catalog():
+            with self.subTest(skill=row['id']):
+                self.assertIn('$' + row['install_ids']['kitchen'], recipes)
+                self.assertIn('$' + row['install_ids']['plain'], recipes)
+                self.assertIn(food[row['id']]['dishNames']['en'][1:], recipes)
+                self.assertIn(f"| {row['title']} | {row['cooking_title']} |", readme)

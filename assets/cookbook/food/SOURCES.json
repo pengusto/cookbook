@@ -1716,149 +1716,6 @@
     "cutout_method": "Alpha-connected silhouettes, translucent fringe and detached crumbs assigned to nearest silhouette; centered with 5% transparent padding on square canvas."
   },
   {
-    "id": "explain-the-cookbook",
-    "file": "explain-the-cookbook.webp",
-    "dish": "a generous Japanese ramen bowl with noodles, soft egg and vegetables",
-    "ingredients": [
-      "a nest of ramen noodles",
-      "shiitake mushrooms",
-      "a halved soft-boiled egg",
-      "baby bok choy"
-    ],
-    "generator": "built-in image_gen",
-    "generated": "2026-10-24",
-    "source_sha256": "66869a9fbd831acf2c44f29fafe489f19ed1591adf06ae26d357fff5baac6875",
-    "sha256": "e0af54a8368a9d8c8c92944c95d95fc1cbf9f2e50f896b3ed3cf20256d6b5c4a",
-    "prompt": "Use case: stylized-concept. ONE production transparent cookbook food sprite sheet, exactly landscape 3:2. Left two-thirds is ONE large appetizing a generous Japanese ramen bowl with noodles, soft egg and vegetables, overhead three-quarter perspective. Right third is four separate raw ingredient illustrations in a 2 by 2 grid: top left a nest of ramen noodles, top right shiitake mushrooms, bottom left a halved soft-boiled egg, bottom right baby bok choy. Dish entirely within x=0..66.6%, ingredients in x=66.6..83.3% and 83.3..100%, y=0..50% and 50..100%. Give every zone generous transparent padding; do not overlap zones. Elegant hand-painted cookbook watercolor and gouache, richly textured recognizable real food, delicate brush edges, wine red and sage accents, warm cream ceramics, natural ingredient colors. True transparent alpha background and clear transparent gaps, no backdrop or glow wash, no page, no scene, no typography or labels, no icons, no people. Keep the plate rim and each ingredient complete inside its own zone.",
-    "dishNames": {
-      "de": "Ramen",
-      "en": "Ramen"
-    },
-    "ingredientNames": {
-      "de": [
-        "Ramennudeln",
-        "Shiitake",
-        "Ei",
-        "Pak Choi"
-      ],
-      "en": [
-        "a nest of ramen noodles",
-        "shiitake mushrooms",
-        "a halved soft-boiled egg",
-        "baby bok choy"
-      ]
-    },
-    "regions": {
-      "dish": [
-        0,
-        0,
-        465,
-        512
-      ],
-      "ingredients": [
-        [
-          465,
-          0,
-          160,
-          260
-        ],
-        [
-          625,
-          0,
-          143,
-          260
-        ],
-        [
-          465,
-          260,
-          160,
-          252
-        ],
-        [
-          625,
-          260,
-          143,
-          252
-        ]
-      ]
-    },
-    "cutouts": {
-      "dish": {
-        "file": "cutouts/explain-the-cookbook-dish.webp",
-        "sha256": "d4a4ff349d83bff4b5bb0719ebacc33926cad28c25c21a02488ed4dda14946b6",
-        "size": [
-          480,
-          480
-        ],
-        "source_bounds": [
-          0,
-          25,
-          467,
-          466
-        ]
-      },
-      "ingredients": [
-        {
-          "file": "cutouts/explain-the-cookbook-ingredient-0.webp",
-          "sha256": "082e1152d8058d359fc656298370a6d9a7301b4ec0f127493f64bf72fff6803e",
-          "size": [
-            192,
-            192
-          ],
-          "source_bounds": [
-            464,
-            71,
-            621,
-            250
-          ]
-        },
-        {
-          "file": "cutouts/explain-the-cookbook-ingredient-1.webp",
-          "sha256": "acb6b80471753c0c2e87f1de586292eecd65ceaed0ea6f95e350a1304d6dcef7",
-          "size": [
-            192,
-            192
-          ],
-          "source_bounds": [
-            631,
-            76,
-            754,
-            250
-          ]
-        },
-        {
-          "file": "cutouts/explain-the-cookbook-ingredient-2.webp",
-          "sha256": "2bab9b4b302417b49a8963b61364f6c71eef4b5bb67ea756ea577f21da8935b1",
-          "size": [
-            192,
-            192
-          ],
-          "source_bounds": [
-            471,
-            291,
-            617,
-            451
-          ]
-        },
-        {
-          "file": "cutouts/explain-the-cookbook-ingredient-3.webp",
-          "sha256": "de9b1a00d4bee2870dcb2b22ef4a75d9dc600a1fb792495fddd2e27903e05a10",
-          "size": [
-            192,
-            192
-          ],
-          "source_bounds": [
-            613,
-            255,
-            760,
-            457
-          ]
-        }
-      ]
-    },
-    "cutout_method": "Alpha-connected silhouettes, translucent fringe and detached crumbs assigned to nearest silhouette; centered with 5% transparent padding on square canvas."
-  },
-  {
     "id": "welcome",
     "file": "welcome.webp",
     "dish": "an inviting Mediterranean mezze platter on a large cream oval ceramic plate",
@@ -3539,5 +3396,863 @@
       ]
     },
     "cutout_method": "Separate generated food silhouettes cropped using alpha component bounds, transparent fringe retained, faint alpha noise below 8 removed, centered with 5% padding on square canvases. Original generated PNG retained separately."
+  },
+  {
+    "id": "how-would-you-handle-this",
+    "file": "how-would-you-handle-this.webp",
+    "dish": "Miso Soup",
+    "ingredients": [
+      "Tofu cube",
+      "Wakame",
+      "Scallions",
+      "Miso paste"
+    ],
+    "generator": "built-in image_gen",
+    "generated": "2026-11-30",
+    "source_sha256": "413b54f1a540d805e360ffc3d98fd9867279d6a4536772f6420517b21bea457b",
+    "sha256": "2aca48839d44445fe5de9089bf44c7b1d8e1e90eb5812135b7040c64eea0ea6d",
+    "prompt": "Transparent watercolor cookbook sprite with Miso Soup and cutouts of Tofu cube, Wakame, Scallions, Miso paste.",
+    "dishNames": {
+      "de": "Misosuppe",
+      "en": "Miso Soup"
+    },
+    "ingredientNames": {
+      "de": [
+        "Tofu",
+        "Wakame",
+        "Frühlingszwiebeln",
+        "Misopaste"
+      ],
+      "en": [
+        "Tofu cube",
+        "Wakame",
+        "Scallions",
+        "Miso paste"
+      ]
+    },
+    "regions": {
+      "dish": [
+        0,
+        0,
+        387,
+        512
+      ],
+      "ingredients": [
+        [
+          387,
+          0,
+          186,
+          256
+        ],
+        [
+          574,
+          0,
+          194,
+          256
+        ],
+        [
+          387,
+          256,
+          186,
+          256
+        ],
+        [
+          574,
+          256,
+          194,
+          256
+        ]
+      ]
+    },
+    "cutouts": {
+      "dish": {
+        "file": "cutouts/how-would-you-handle-this-dish.webp",
+        "sha256": "a5b268bff71fa74c1ff2e3e0d7790d7e034291d3ade6dda6127f198b9bfe7bae",
+        "size": [
+          290,
+          290
+        ],
+        "source_bounds": [
+          21,
+          93,
+          375,
+          432
+        ]
+      },
+      "ingredients": [
+        {
+          "file": "cutouts/how-would-you-handle-this-ingredient-0.webp",
+          "sha256": "d278fa36a629eaceeb65de263a528d1e3833c4481067830eb41c4ba2b957080a",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            432,
+            115,
+            543,
+            232
+          ]
+        },
+        {
+          "file": "cutouts/how-would-you-handle-this-ingredient-1.webp",
+          "sha256": "42f450e1da515d08f726d0d3b86cd2e2ef3eee160acf771a8b1e46fd7d32789e",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            586,
+            98,
+            750,
+            239
+          ]
+        },
+        {
+          "file": "cutouts/how-would-you-handle-this-ingredient-2.webp",
+          "sha256": "7e740fc996c5d713fa139378e27bd6c7bec963a694d819708cc7a592fc770fa7",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            420,
+            296,
+            553,
+            404
+          ]
+        },
+        {
+          "file": "cutouts/how-would-you-handle-this-ingredient-3.webp",
+          "sha256": "09118d558697949486b1bdca603370db8693cddf919e63b2f60484f5de0c72e0",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            587,
+            289,
+            749,
+            409
+          ]
+        }
+      ]
+    },
+    "cutout_method": "Crop each sprite at the transparent gutters, center and pad on a square canvas."
+  },
+  {
+    "id": "should-i-contribute",
+    "file": "should-i-contribute.webp",
+    "dish": "Gazpacho",
+    "ingredients": [
+      "Cucumber",
+      "Tomato",
+      "Garlic",
+      "Red bell pepper"
+    ],
+    "generator": "built-in image_gen",
+    "generated": "2026-11-30",
+    "source_sha256": "b1e153e6dc0113f2282e618b359e674cf9b821b2bf99209f36272804aa11e8a3",
+    "sha256": "ec6aaa941f1000694ddc555173e16b6d5e60cebe1420080dc7f40f07142294b0",
+    "prompt": "Transparent watercolor cookbook sprite with Gazpacho and cutouts of Cucumber, Tomato, Garlic, Red bell pepper.",
+    "dishNames": {
+      "de": "Gazpacho",
+      "en": "Gazpacho"
+    },
+    "ingredientNames": {
+      "de": [
+        "Gurke",
+        "Tomate",
+        "Knoblauch",
+        "Rote Paprika"
+      ],
+      "en": [
+        "Cucumber",
+        "Tomato",
+        "Garlic",
+        "Red bell pepper"
+      ]
+    },
+    "regions": {
+      "dish": [
+        0,
+        0,
+        379,
+        512
+      ],
+      "ingredients": [
+        [
+          379,
+          0,
+          195,
+          256
+        ],
+        [
+          574,
+          0,
+          194,
+          256
+        ],
+        [
+          379,
+          256,
+          195,
+          256
+        ],
+        [
+          574,
+          256,
+          194,
+          256
+        ]
+      ]
+    },
+    "cutouts": {
+      "dish": {
+        "file": "cutouts/should-i-contribute-dish.webp",
+        "sha256": "8f1de7e4a2b61b0f9d2480a02342decde157fe99028b741443de360026a06c15",
+        "size": [
+          290,
+          290
+        ],
+        "source_bounds": [
+          16,
+          103,
+          371,
+          417
+        ]
+      },
+      "ingredients": [
+        {
+          "file": "cutouts/should-i-contribute-ingredient-0.webp",
+          "sha256": "383da1155ff0d6c426d11e99b84dfba115e2938b4ddae5863abb664c61f3bede",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            396,
+            73,
+            569,
+            234
+          ]
+        },
+        {
+          "file": "cutouts/should-i-contribute-ingredient-1.webp",
+          "sha256": "beab5bf836ff92182c376f39e7a410c1b290c12fc478ef842910c61598bc84b7",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            589,
+            57,
+            753,
+            232
+          ]
+        },
+        {
+          "file": "cutouts/should-i-contribute-ingredient-2.webp",
+          "sha256": "2d54e35d8141d7db8a8a1d8621f5588fb6976717f6a8bdfc85f693f5af4c750b",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            383,
+            277,
+            558,
+            450
+          ]
+        },
+        {
+          "file": "cutouts/should-i-contribute-ingredient-3.webp",
+          "sha256": "0969e354b55806cd26754e91a82de4d3f64a6163eee1b79eece52c6d8b91c4ed",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            588,
+            269,
+            747,
+            456
+          ]
+        }
+      ]
+    },
+    "cutout_method": "Crop each sprite at the transparent gutters, center and pad on a square canvas."
+  },
+  {
+    "id": "draft-my-pr",
+    "file": "draft-my-pr.webp",
+    "dish": "Roasted Salmon",
+    "ingredients": [
+      "Salmon fillet",
+      "Lemon",
+      "Dill",
+      "Capers"
+    ],
+    "generator": "built-in image_gen",
+    "generated": "2026-11-30",
+    "source_sha256": "ef3d7e23e3cf43e64a4f73f267101b4e736674be5097122f102fe2487628edde",
+    "sha256": "fc2d11df665102f019b58602d018ee54723529ce02126dbd7d6092570f6f81e5",
+    "prompt": "Transparent watercolor cookbook sprite with Roasted Salmon and cutouts of Salmon fillet, Lemon, Dill, Capers.",
+    "dishNames": {
+      "de": "Ofenlachs",
+      "en": "Roasted Salmon"
+    },
+    "ingredientNames": {
+      "de": [
+        "Lachsfilet",
+        "Zitrone",
+        "Dill",
+        "Kapern"
+      ],
+      "en": [
+        "Salmon fillet",
+        "Lemon",
+        "Dill",
+        "Capers"
+      ]
+    },
+    "regions": {
+      "dish": [
+        0,
+        0,
+        389,
+        512
+      ],
+      "ingredients": [
+        [
+          389,
+          0,
+          183,
+          256
+        ],
+        [
+          572,
+          0,
+          195,
+          256
+        ],
+        [
+          389,
+          256,
+          183,
+          256
+        ],
+        [
+          572,
+          256,
+          195,
+          256
+        ]
+      ]
+    },
+    "cutouts": {
+      "dish": {
+        "file": "cutouts/draft-my-pr-dish.webp",
+        "sha256": "f224c10662f0bbb9c5dc7ac8419b3b766e10a3bb4b282baacd5faec210bbabc6",
+        "size": [
+          290,
+          290
+        ],
+        "source_bounds": [
+          8,
+          76,
+          382,
+          448
+        ]
+      },
+      "ingredients": [
+        {
+          "file": "cutouts/draft-my-pr-ingredient-0.webp",
+          "sha256": "857abf83892d9a8dffe21b8372f513f55b2098aa3365ea8aff8c90f406ac042b",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            401,
+            89,
+            572,
+            245
+          ]
+        },
+        {
+          "file": "cutouts/draft-my-pr-ingredient-1.webp",
+          "sha256": "85437022fc9d0b70c49dfcc302f778b312eb8947d15a06809ce89a1cd27d270e",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            572,
+            74,
+            738,
+            236
+          ]
+        },
+        {
+          "file": "cutouts/draft-my-pr-ingredient-2.webp",
+          "sha256": "633cceee51dc1ff5f7c5cb3a4adaf0c9538f4280a45261a936417ce0d5187db7",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            406,
+            274,
+            569,
+            436
+          ]
+        },
+        {
+          "file": "cutouts/draft-my-pr-ingredient-3.webp",
+          "sha256": "de7d918f380bdd49ba6cd57e102327d345e59735de9965a085b8c6f645b41838",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            592,
+            316,
+            751,
+            415
+          ]
+        }
+      ]
+    },
+    "cutout_method": "Crop each sprite at the transparent gutters, center and pad on a square canvas."
+  },
+  {
+    "id": "clean-up-after-my-pr",
+    "file": "clean-up-after-my-pr.webp",
+    "dish": "Rice Pudding",
+    "ingredients": [
+      "Rice",
+      "Milk",
+      "Cinnamon sticks",
+      "Vanilla pod"
+    ],
+    "generator": "built-in image_gen",
+    "generated": "2026-11-30",
+    "source_sha256": "acd6a1f6d4ebb88c7a8a2f2a59c21140b04df224cc53bb8bf3d414c0bfed5e27",
+    "sha256": "5e714740716aa0829941de0e65cb19d19af4d05a2204ceab611abfa8989df16a",
+    "prompt": "Transparent watercolor cookbook sprite with Rice Pudding and cutouts of Rice, Milk, Cinnamon sticks, Vanilla pod.",
+    "dishNames": {
+      "de": "Milchreis",
+      "en": "Rice Pudding"
+    },
+    "ingredientNames": {
+      "de": [
+        "Reis",
+        "Milch",
+        "Zimtstangen",
+        "Vanilleschote"
+      ],
+      "en": [
+        "Rice",
+        "Milk",
+        "Cinnamon sticks",
+        "Vanilla pod"
+      ]
+    },
+    "regions": {
+      "dish": [
+        0,
+        0,
+        375,
+        512
+      ],
+      "ingredients": [
+        [
+          375,
+          0,
+          199,
+          256
+        ],
+        [
+          574,
+          0,
+          194,
+          256
+        ],
+        [
+          375,
+          256,
+          199,
+          256
+        ],
+        [
+          574,
+          256,
+          194,
+          256
+        ]
+      ]
+    },
+    "cutouts": {
+      "dish": {
+        "file": "cutouts/clean-up-after-my-pr-dish.webp",
+        "sha256": "0488be52364e4b454996461040b67525c3778967f6f3192cd3a7177a070b5ac1",
+        "size": [
+          290,
+          290
+        ],
+        "source_bounds": [
+          13,
+          96,
+          366,
+          423
+        ]
+      },
+      "ingredients": [
+        {
+          "file": "cutouts/clean-up-after-my-pr-ingredient-0.webp",
+          "sha256": "e312dda6c5a9d0e9fc735ccd923ebc2f97496749b72d8de33474f520a0a8c5d6",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            386,
+            110,
+            551,
+            226
+          ]
+        },
+        {
+          "file": "cutouts/clean-up-after-my-pr-ingredient-1.webp",
+          "sha256": "5f270d4c3eaefe3da9d3e30a9b0abb7295e042a6e283100acf859d8583a6e592",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            585,
+            53,
+            753,
+            241
+          ]
+        },
+        {
+          "file": "cutouts/clean-up-after-my-pr-ingredient-2.webp",
+          "sha256": "27716daa0bdce93da8af8575ed288f4d730f97a6e33bb2eaeba19d01e1b8bb8d",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            389,
+            303,
+            547,
+            428
+          ]
+        },
+        {
+          "file": "cutouts/clean-up-after-my-pr-ingredient-3.webp",
+          "sha256": "af6508cb61c0173e7c882cf33e621751fc904b56fb74d9c7aaf51a67a9a44551",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            578,
+            282,
+            747,
+            442
+          ]
+        }
+      ]
+    },
+    "cutout_method": "Crop each sprite at the transparent gutters, center and pad on a square canvas."
+  },
+  {
+    "id": "reproduce-this-bug",
+    "file": "reproduce-this-bug.webp",
+    "dish": "Blueberry Pancakes",
+    "ingredients": [
+      "Blueberries",
+      "Egg",
+      "Flour",
+      "Maple syrup"
+    ],
+    "generator": "built-in image_gen",
+    "generated": "2026-11-30",
+    "source_sha256": "85269b45a9f3bb3dd54cbf390496b1a7e46f18430ddc3667cfb83d39088681fe",
+    "sha256": "a667643da657e886bed34e4f0d62abbaf2cbf9119a8ac7f5a59e1edd9a2ed49a",
+    "prompt": "Transparent watercolor cookbook sprite with Blueberry Pancakes and cutouts of Blueberries, Egg, Flour, Maple syrup.",
+    "dishNames": {
+      "de": "Blaubeer-Pancakes",
+      "en": "Blueberry Pancakes"
+    },
+    "ingredientNames": {
+      "de": [
+        "Blaubeeren",
+        "Ei",
+        "Mehl",
+        "Ahornsirup"
+      ],
+      "en": [
+        "Blueberries",
+        "Egg",
+        "Flour",
+        "Maple syrup"
+      ]
+    },
+    "regions": {
+      "dish": [
+        0,
+        0,
+        380,
+        512
+      ],
+      "ingredients": [
+        [
+          380,
+          0,
+          203,
+          237
+        ],
+        [
+          583,
+          0,
+          185,
+          237
+        ],
+        [
+          380,
+          237,
+          203,
+          275
+        ],
+        [
+          583,
+          237,
+          185,
+          275
+        ]
+      ]
+    },
+    "cutouts": {
+      "dish": {
+        "file": "cutouts/reproduce-this-bug-dish.webp",
+        "sha256": "13217c433b13f81c07d5d2a9385b5db869fd10ab2ee9e1975a132afc512fd60a",
+        "size": [
+          290,
+          290
+        ],
+        "source_bounds": [
+          3,
+          84,
+          375,
+          415
+        ]
+      },
+      "ingredients": [
+        {
+          "file": "cutouts/reproduce-this-bug-ingredient-0.webp",
+          "sha256": "931c0301fa68ee62f2ee7d089fe60e0bfe49582103a9562b7267a348c6ac045e",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            400,
+            84,
+            563,
+            220
+          ]
+        },
+        {
+          "file": "cutouts/reproduce-this-bug-ingredient-1.webp",
+          "sha256": "efbaafecf23f4235a2c5c3594a5e6663ac2f06662a9dcc0b8f034048518d9ca2",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            606,
+            80,
+            726,
+            227
+          ]
+        },
+        {
+          "file": "cutouts/reproduce-this-bug-ingredient-2.webp",
+          "sha256": "6cb173940dd05a5e91dd6ce79047213e41ffd4dcc299d534dd59c8db2468c7ac",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            385,
+            302,
+            566,
+            447
+          ]
+        },
+        {
+          "file": "cutouts/reproduce-this-bug-ingredient-3.webp",
+          "sha256": "da7372d294ccb762b6989abca6f2e44133434a5096a54571dc83e40fb4582eb3",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            600,
+            247,
+            727,
+            455
+          ]
+        }
+      ]
+    },
+    "cutout_method": "Crop each sprite at the widest transparent gutters, center and pad on a square canvas."
+  },
+  {
+    "id": "handle-my-pr-feedback",
+    "file": "handle-my-pr-feedback.webp",
+    "dish": "Roasted Eggplant",
+    "ingredients": [
+      "Eggplant",
+      "Sesame seeds",
+      "Parsley",
+      "Lemon"
+    ],
+    "generator": "built-in image_gen",
+    "generated": "2026-11-30",
+    "source_sha256": "f0e73e385fe20d5de6e41373ba58a0bd60e25f957bd4aceb153cf322b7f14c5c",
+    "sha256": "e2ba54088f0b315ebdcfa5beca01bd31f20beab1241564450748e098d772b08b",
+    "prompt": "Transparent watercolor cookbook sprite with Roasted Eggplant and cutouts of Eggplant, Sesame seeds, Parsley, Lemon.",
+    "dishNames": {
+      "de": "Ofen-Aubergine",
+      "en": "Roasted Eggplant"
+    },
+    "ingredientNames": {
+      "de": [
+        "Aubergine",
+        "Sesam",
+        "Petersilie",
+        "Zitrone"
+      ],
+      "en": [
+        "Eggplant",
+        "Sesame seeds",
+        "Parsley",
+        "Lemon"
+      ]
+    },
+    "regions": {
+      "dish": [
+        0,
+        0,
+        377,
+        512
+      ],
+      "ingredients": [
+        [
+          377,
+          0,
+          198,
+          267
+        ],
+        [
+          575,
+          0,
+          193,
+          267
+        ],
+        [
+          377,
+          267,
+          198,
+          245
+        ],
+        [
+          575,
+          267,
+          193,
+          245
+        ]
+      ]
+    },
+    "cutouts": {
+      "dish": {
+        "file": "cutouts/handle-my-pr-feedback-dish.webp",
+        "sha256": "ccda8fe38f3cd53ff16d7a3ff1549e1c6a36f1c1435e9c7ad4d370cad712c7d0",
+        "size": [
+          290,
+          290
+        ],
+        "source_bounds": [
+          4,
+          80,
+          371,
+          436
+        ]
+      },
+      "ingredients": [
+        {
+          "file": "cutouts/handle-my-pr-feedback-ingredient-0.webp",
+          "sha256": "ba45ea5e9a875c51f7ddbe8e809118add39c37e476cdce5c7efce58d6f5e0816",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            398,
+            15,
+            564,
+            258
+          ]
+        },
+        {
+          "file": "cutouts/handle-my-pr-feedback-ingredient-1.webp",
+          "sha256": "4338b9cee6b7a55f169fadfc56558e84abcbd2a7536ef9478a62d809696d9b8c",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            586,
+            93,
+            750,
+            241
+          ]
+        },
+        {
+          "file": "cutouts/handle-my-pr-feedback-ingredient-2.webp",
+          "sha256": "a5e0d8fb0705bd103dfbc5d4494f36cc6f7ceb690020a43b53515f9babf88f7d",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            382,
+            276,
+            561,
+            471
+          ]
+        },
+        {
+          "file": "cutouts/handle-my-pr-feedback-ingredient-3.webp",
+          "sha256": "b143baef4f84319f48d788edaf8c88f0d5af35589c781e3ba9b7e68d78878f9d",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            591,
+            309,
+            745,
+            448
+          ]
+        }
+      ]
+    },
+    "cutout_method": "Crop each sprite at the widest transparent gutters, center and pad on a square canvas."
   }
 ]

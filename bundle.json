@@ -1,13 +1,13 @@
 {
   "name": "cookbook-by-pengusto",
-  "version": "0.7.5",
-  "description": "Twenty-two focused workflows for coding agents: plan, explain, choose, build, debug, review, simplify, find earlier work, verify delivery and hand off.",
+  "version": "0.9.0",
+  "description": "Twenty-seven workflows for coding agents, with one advisor entry for orientation and next steps.",
   "author": {
     "name": "Pengusto"
   },
   "license": "MIT",
   "skills": [
-    "explain-the-cookbook",
+    "how-would-you-handle-this",
     "find-our-work",
     "find-chat-project",
     "sort-and-triage",
@@ -21,6 +21,7 @@
     "you-got-this",
     "are-we-cooking",
     "why-is-it-broken",
+    "reproduce-this-bug",
     "can-we-simplify",
     "review-my-changes",
     "did-i-leak",
@@ -28,7 +29,11 @@
     "let-them-see-it",
     "what-did-we-change",
     "kill-the-todos",
-    "here-we-go-again"
+    "here-we-go-again",
+    "should-i-contribute",
+    "draft-my-pr",
+    "handle-my-pr-feedback",
+    "clean-up-after-my-pr"
   ],
   "keywords": [
     "developer-tools",
@@ -42,5 +47,5 @@
     "kitchen"
   ],
   "store_variant": "kitchen",
-  "sidebar_version": "0.7.4"
+  "sidebar_version": "0.9.0"
 }
