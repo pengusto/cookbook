@@ -287,6 +287,10 @@ class NewWorkflowInstallationContracts(unittest.TestCase):
     def test_confirmed_new_workflows_are_selected_and_rendered_in_both_variants(self):
         expected = {
             'here-we-go-again': 'why-did-it-burn',
+            'how-would-you-handle-this': 'ask-the-chef',
+            'should-i-contribute': 'can-i-cook-this',
+            'draft-my-pr': 'plate-the-dish',
+            'clean-up-after-my-pr': 'wash-up-after-cooking',
             'catch-me-up': 'back-to-the-kitchen',
             'finish-my-prompt': 'finish-my-order',
             'which-name-wins': 'name-that-dish',

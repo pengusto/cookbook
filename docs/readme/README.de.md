@@ -16,11 +16,11 @@ Projekt: **Cookbook by Pengusto** · GitHub-Repository: [`pengusto/cookbook`](ht
 
 **Ein Rezept für den nächsten Schritt im Coding-Chat.**
 
-Cookbook bietet Entwicklerinnen und Entwicklern mit Codex oder Claude Code 22 gezielte Workflows: Projekte planen, Fortschritt prüfen, nach einer Pause wieder einsteigen, vor dem Teilen prüfen und mit einer brauchbaren Übergabe abschließen. Wähle bei Bedarf ein Rezept; Host und Modell führen die Arbeit aus.
+Cookbook bietet Entwicklerinnen und Entwicklern mit Codex oder Claude Code 26 gezielte Workflows: Projekte planen, Fortschritt prüfen, nach einer Pause wieder einsteigen, vor dem Teilen prüfen und mit einer brauchbaren Übergabe abschließen. Wähle bei Bedarf ein Rezept; Host und Modell führen die Arbeit aus.
 
 Wähle **einfache Fragen** oder **Koch-Namen**. Beide entstehen aus denselben gepflegten Anleitungen; installiere pro Host eine Namenswelt.
 
-**Experimentelle öffentliche Beta · 0.7.5.** [Rezepte ansehen](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**Experimentelle öffentliche Beta · 0.8.0.** [Rezepte ansehen](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## Schnellstart: eine Namenswelt wählen
 
@@ -58,7 +58,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 44 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 52 individual ZIPs + `SHA256SUMS`.
 
 ## Bauen und prüfen
 
@@ -75,6 +75,7 @@ python3 scripts/launch_check.py
 | Plain | Kitchen |
 |---|---|
 | Explain the Cookbook | Show Me the Kitchen |
+| How Would You Handle This? | Ask the Chef |
 | Find Our Work | Find the Recipe |
 | Where Does This Chat Belong? | Find the Kitchen |
 | Sort and Triage | Sort the Ingredients |
@@ -96,12 +97,17 @@ python3 scripts/launch_check.py
 | What Did We Change? | What’s New on the Menu? |
 | Can We Finish? | Close the Kitchen |
 | Here We Go Again | Why Did It Burn? |
+| Should I Contribute? | Can I Cook This? |
+| Draft My PR | Plate the Dish |
+| Clean Up After My PR | Wash Up After Cooking |
 
 Weitere Modi: `$prep-the-kitchen explain <Ablauf>` erklärt vorhandenen Code; `$prep-the-kitchen choose <Entscheidung>` vergleicht passende Optionen; `$ready-to-serve verify-live <Ziel>` prüft die tatsächliche Auslieferung; `$close-the-kitchen handoff <Ziel>` bereitet eine gezielte Übergabe vor. Plain nutzt `$how-do-i-start`, `$am-i-ready-to-share` und `$can-we-finish` mit denselben Argumenten. Erklärung, Vergleich und Prüfung allein erlauben keine Änderungen; eine vorbereitete Übergabe ist kein vollzogener Transfer.
 
 Nach Situation wählen: [Auswahlhilfe](../choosing-workflow.md). Für einen aktuellen Fehler nutze `$find-the-bad-ingredient` (Kitchen) oder `$why-is-it-broken` (Plain). Einen echten Nutzerablauf prüfst du mit `$youre-the-chef usertest <Ablauf>` oder `$you-got-this usertest <Ablauf>`; der Modus meldet Befunde ohne automatische Reparaturen und ist keine Studie mit Menschen.
 
 Mit `$youre-the-chef <Ziel>` (Kitchen) oder `$you-got-this <Ziel>` (Plain) übernimmt der Agent die Umsetzung bis zum geprüften Ergebnis. `gauntlet` ergänzt eine endliche Kritikschleife; `plan` bespricht verbleibende Arbeit und Umfang; `audit` liefert Befunde ohne breite Umsetzung. Die Prompt-Vervollständigung erstellt dagegen nur einen Entwurf. Ein Skill-Aufruf startet keinen Timer: Ein ausdrücklich gewünschtes Codex Goal kann Arbeit über mehrere Turns fortsetzen; ein Zeitplan benötigt eine separate Automation des Hosts.
+
+Hol dir mit `$ask-the-chef` (Kitchen) oder `$how-would-you-handle-this` (Plain) eine zweite Einschätzung. Der Skill gibt Rat, nennt einen verfügbaren Skill oder schlägt eine kurze Abfolge passend zum Arbeitsstand vor. Für Upstream-Beiträge prüft **Can I Cook This?** die Idee, **Plate the Dish** bereitet den lokalen Entwurf nach Projektvorlage vor und **Wash Up After Cooking** prüft die Übernahme und mögliche Aufräumschritte.
 
 ## Aktualisieren
 

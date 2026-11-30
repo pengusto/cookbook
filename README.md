@@ -14,11 +14,11 @@ Project: **Cookbook by Pengusto** · GitHub repository: [`pengusto/cookbook`](ht
 
 **A recipe for the next step in your coding chat.**
 
-Cookbook gives developers using Codex or Claude Code 22 focused workflows: plan a project, check progress, recover context after a break, review before sharing, and close with a useful handoff. Pick a recipe when you need it; your host and model carry out the work.
+Cookbook gives developers using Codex or Claude Code 26 focused workflows: plan a project, check progress, recover context after a break, review before sharing, and close with a useful handoff. Pick a recipe when you need it; your host and model carry out the work.
 
 Choose **Plain questions** or **Kitchen names**. Both are built from the same maintained instructions; install one naming style per host.
 
-**Experimental public beta · 0.7.5.** [Browse the recipes](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**Experimental public beta · 0.8.0.** [Browse the recipes](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## Quickstart: choose one naming style
 
@@ -56,7 +56,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 44 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 52 individual ZIPs + `SHA256SUMS`.
 
 ## Build and verify
 
@@ -73,6 +73,7 @@ python3 scripts/launch_check.py
 | Plain | Kitchen |
 |---|---|
 | Explain the Cookbook | Show Me the Kitchen |
+| How Would You Handle This? | Ask the Chef |
 | Find Our Work | Find the Recipe |
 | Where Does This Chat Belong? | Find the Kitchen |
 | Sort and Triage | Sort the Ingredients |
@@ -94,8 +95,13 @@ python3 scripts/launch_check.py
 | What Did We Change? | What’s New on the Menu? |
 | Can We Finish? | Close the Kitchen |
 | Here We Go Again | Why Did It Burn? |
+| Should I Contribute? | Can I Cook This? |
+| Draft My PR | Plate the Dish |
+| Clean Up After My PR | Wash Up After Cooking |
 
 Additional modes: `$prep-the-kitchen explain <flow>` explains existing code; `$prep-the-kitchen choose <decision>` compares suitable options; `$ready-to-serve verify-live <target>` checks actual delivery; `$close-the-kitchen handoff <destination>` prepares a targeted handoff. Plain uses `$how-do-i-start`, `$am-i-ready-to-share` and `$can-we-finish` with the same arguments. Explanation, comparison and verification alone do not authorize changes; a prepared handoff is not a completed transfer.
+
+Ask for a second opinion with `$ask-the-chef` (Kitchen) or `$how-would-you-handle-this` (Plain). It offers advice, an available skill or a short sequence based on where you are. For upstream work, use **Can I Cook This?** to assess a contribution, **Plate the Dish** to prepare a local draft using the project template, then **Wash Up After Cooking** to verify what landed and assess what can be removed.
 
 Choose by situation: [workflow guide](docs/choosing-workflow.md). For a current failure use `$find-the-bad-ingredient` (Kitchen) or `$why-is-it-broken` (Plain). To exercise a real user journey, use `$youre-the-chef usertest <flow>` or `$you-got-this usertest <flow>`; this reports findings without automatic repairs and is not research with human participants.
 

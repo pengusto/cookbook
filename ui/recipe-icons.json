@@ -108,5 +108,25 @@
     "id": "egg-timer",
     "meaning": "Eieruhr: eine Sache übersichtlich angehen",
     "body": "<path d=\"M10 4h12M11 4v5l4 6-4 7v6m10-24v5l-4 6 4 7v6M9 28h14M12 10h8M12 24h8\"/>"
+  },
+  "how-would-you-handle-this": {
+    "id": "recipe-stand",
+    "meaning": "An open recipe stand for guidance",
+    "body": "<path d=\"M3 23h26M7 23v4m18-4v4M10 20l6-11 6 11M5 7l11 2 11-2v12l-11 2-11-2z\"/>"
+  },
+  "should-i-contribute": {
+    "id": "measuring-scoop",
+    "meaning": "A measuring scoop for sizing a contribution",
+    "body": "<path d=\"M5 13h12v5a6 6 0 0 1-12 0zM17 15h11v4H17M8 16h4m-4 3h2\"/>"
+  },
+  "draft-my-pr": {
+    "id": "serving-platter",
+    "meaning": "An oval serving platter for a review-ready draft",
+    "body": "<path d=\"M2 16h3m22 0h3M5 16c0-5 5-8 11-8s11 3 11 8-5 8-11 8S5 21 5 16zM9 16c0-3 3-5 7-5s7 2 7 5-3 5-7 5-7-2-7-5z\"/>"
+  },
+  "clean-up-after-my-pr": {
+    "id": "dish-rack",
+    "meaning": "A rack of clean dishes for closing out a contribution",
+    "body": "<path d=\"M4 17h24l-2 8H6zM8 25v3m16-3v3M11 17V8a2 2 0 0 1 4 0v9m2 0V5a2 2 0 0 1 4 0v12m2 0v-6a2 2 0 0 1 4 0v6\"/>"
   }
 }

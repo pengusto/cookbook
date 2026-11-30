@@ -12,6 +12,7 @@ verwenden Codex-Syntax; für Claude Code gilt die Syntax im Absatz oben.
 | Your question / Deine Frage | Plain | Kitchen | Result / Ergebnis |
 |---|---|---|---|
 | Which workflow fits? / Welcher Ablauf passt? | Explain the Cookbook | Show Me the Kitchen | One recommendation / Eine Empfehlung |
+| What would you do next? / Was würdest du jetzt tun? | How Would You Handle This? | Ask the Chef | Advice, a skill or a short sequence / Rat, ein Skill oder eine kurze Abfolge |
 | Where did we start? / Wo hatten wir angefangen? | Find Our Work | Find the Recipe | Verified source match / Bestätigte Originalquelle |
 | Where does this chat belong? / Wohin gehört dieser Chat? | Where Does This Chat Belong? | Find the Kitchen | Project recommendation or requested assignment / Projektempfehlung oder beauftragte Zuordnung |
 | What needs attention? / Was ist zu tun? | Sort and Triage | Sort the Ingredients | Scoped triage and requested organization / Einordnung und beauftragte Sortierung |
@@ -39,6 +40,9 @@ verwenden Codex-Syntax; für Claude Code gilt die Syntax im Absatz oben.
 | Is it really delivered? / Ist es wirklich ausgeliefert? | Am I Ready to Share? `verify-live` | Ready to Serve `verify-live` | Delivery evidence and gaps / Auslieferungsnachweise und Lücken |
 | Continue on another machine. / Auf anderem Rechner fortsetzen. | Can We Finish? `handoff` | Close the Kitchen `handoff` | Destination-specific preparation / Zielbezogene Vorbereitung |
 | Why does this keep happening? / Warum passiert das immer wieder? | Here We Go Again | Why Did It Burn? | Patterns and preventive lessons / Muster und Vorbeugung |
+| Is this worth an upstream contribution? / Lohnt sich ein Beitrag? | Should I Contribute? | Can I Cook This? | Upstream fit, feasibility and next step / Passung, Machbarkeit und nächster Schritt |
+| How do I prepare my PR? / Wie bereite ich meinen PR vor? | Draft My PR | Plate the Dish | Local draft using the project template / Lokaler Entwurf nach Projektvorlage |
+| What can I clean up after the PR? / Was kann nach dem PR weg? | Clean Up After My PR | Wash Up After Cooking | Integration check, local cleanup and fork assessment / Übernahmeprüfung, lokales Aufräumen und Fork-Bewertung |
 
 A skill invocation and `gauntlet` do not schedule future turns. For longer
 Codex work, an explicitly requested Goal can continue toward a defined outcome

@@ -1,0 +1,4 @@
+interface:
+  display_name: "{{TITLE}}"
+  short_description: "Verify integration and clean up a contribution"
+  default_prompt: "Use ${{ID}} to verify what landed upstream and safely tidy this contribution."
