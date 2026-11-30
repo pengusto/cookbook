@@ -129,7 +129,7 @@ class SchemaContracts(unittest.TestCase):
                 self.assertEqual(data['mainEntity'], {
                     '@type': 'ItemList', 'numberOfItems': len(rows), 'itemListElement': expected})
                 chapters = list(dict.fromkeys(row['chapter'] for row in rows))
-                self.assertEqual(len(rows), 26)
+                self.assertEqual(len(rows), 28)
                 self.assertEqual(len(chapters), 7)
                 self.assertEqual(data['hasPart'], [
                     {'@type': 'CreativeWork', 'identifier': chapter,

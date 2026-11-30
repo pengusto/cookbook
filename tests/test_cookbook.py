@@ -290,6 +290,8 @@ class NewWorkflowInstallationContracts(unittest.TestCase):
             'how-would-you-handle-this': 'ask-the-chef',
             'should-i-contribute': 'can-i-cook-this',
             'draft-my-pr': 'plate-the-dish',
+            'handle-my-pr-feedback': 'touch-up-the-dish',
+            'reproduce-this-bug': 'make-it-happen-again',
             'clean-up-after-my-pr': 'wash-up-after-cooking',
             'catch-me-up': 'back-to-the-kitchen',
             'finish-my-prompt': 'finish-my-order',

@@ -42,7 +42,9 @@ verwenden Codex-Syntax; für Claude Code gilt die Syntax im Absatz oben.
 | Why does this keep happening? / Warum passiert das immer wieder? | Here We Go Again | Why Did It Burn? | Patterns and preventive lessons / Muster und Vorbeugung |
 | Is this worth an upstream contribution? / Lohnt sich ein Beitrag? | Should I Contribute? | Can I Cook This? | Upstream fit, feasibility and next step / Passung, Machbarkeit und nächster Schritt |
 | How do I prepare my PR? / Wie bereite ich meinen PR vor? | Draft My PR | Plate the Dish | Local draft using the project template / Lokaler Entwurf nach Projektvorlage |
+| What should I address in this review? / Was steht aus dem Review an? | Handle My PR Feedback | Touch Up the Dish | Current threads and CI, verified fixes on request / Aktuelle Threads und CI, geprüfte Fixes auf Auftrag |
 | What can I clean up after the PR? / Was kann nach dem PR weg? | Clean Up After My PR | Wash Up After Cooking | Integration check, local cleanup and fork assessment / Übernahmeprüfung, lokales Aufräumen und Fork-Bewertung |
+| How can I reproduce it? / Wie kann ich den Fehler reproduzieren? | Reproduce This Bug | Make It Happen Again | Minimal steps or a concrete test handoff / Minimale Schritte oder konkreter Testauftrag |
 
 A skill invocation and `gauntlet` do not schedule future turns. For longer
 Codex work, an explicitly requested Goal can continue toward a defined outcome

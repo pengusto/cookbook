@@ -1,7 +1,7 @@
 {
   "de": {
     "name": "Deutsch",
-    "tagline": "Sechsundzwanzig Rezepte für deine Projekte",
+    "tagline": "Achtundzwanzig Rezepte für deine Projekte",
     "recipe": "Rezept",
     "when": "Wann",
     "ingredients": "Zutaten",
@@ -16,12 +16,12 @@
     "previous": "Vorheriges Rezept",
     "next": "Nächstes Rezept",
     "ingredientList": "Eine Idee|Projektkontext|Offene Fragen|Rahmenbedingungen",
-    "summaries": "Cookbook verstehen und den passenden Skill finden.|Rat und nächste Schritte|Den richtigen früheren Chat, das Repo oder Artefakt wiederfinden.|Chat einem passenden Projekt zuordnen.|E-Mails oder andere Eingänge sinnvoll sortieren.|Was ist nach meiner Pause heute noch aktuell?|Was wollte ich in diesem Chat ursprünglich?|Chat ordnen und passende Themen für eigene Chats erkennen.|Antworten leichter erfassbar und handhabbar machen.|Erst einen kleinen Start wählen; explain erklärt, choose vergleicht.|Einen begonnenen Prompt passend vervollständigen.|Klartext- und Kitchen-Namen gemeinsam finden.|Ein Ziel umsetzen oder mit usertest einen Nutzerablauf prüfen.|Kommen wir mit diesem Chat voran?|Einen aktuellen Fehler reproduzieren und gezielt beheben.|Einen ausgewählten Ablauf einfacher machen und Verhalten erhalten.|Eine Änderung auf konkrete Fehler und Regressionen prüfen.|Sensible Inhalte vor dem Teilen prüfen.|Rechtsfragen und Nutzerhürden gezielt eingrenzen.|Teilen vorbereiten oder mit verify-live die Auslieferung prüfen.|Änderungsnotizen aus belegten Änderungen schreiben.|Zusagen abgleichen, Aufräumen prüfen oder mit handoff übergeben.|Warum wiederholen sich unsere Arbeitsprobleme?|Lohnt sich ein Beitrag?|Lokalen PR-Entwurf vorbereiten|Nach einem PR aufräumen",
-    "whenList": "Wenn du neu dabei bist oder die richtige Anleitung suchst.|Wenn du bei der Arbeit Rat brauchst|Du weißt nicht mehr, wo die Arbeit liegt oder welche Fassung passt.|Ein Chat braucht ein Projekt.|Ein Posteingang oder Stapel braucht Überblick.|Nach längerer Projektpause: alte Entscheidungen mit heutigem Stand abgleichen.|Wenn Ziel oder Entscheidungen dieses Chats unklar sind.|Ein Gespräch ist unübersichtlich geworden.|Der Nutzer wünscht einen fokussierten oder ADHD-freundlichen Stil.|Für Projektstart, Verständnis eines bestehenden Ablaufs oder eine konkrete Entscheidung.|Wenn die automatische Ergänzung fehlt oder ein Gedanke unvollständig bleibt.|Wenn ein Produkt oder Skill passende Namen braucht.|Umsetzung beauftragen; usertest meldet Befunde eines echten Ablaufs ohne automatische Fixes.|Bei unklarem Fortschritt oder einer Nebenbaustelle.|Ein konkreter Fehler tritt jetzt auf; keine Analyse vergangener Arbeitsmuster.|Unnötige Komplexität im gewählten Bereich; kein pauschaler Umbau.|Du möchtest ein technisches Diff-Review, keinen automatischen Fix.|Du möchtest Dateien oder ein Repository teilen.|Vor einer Freigabe oder bei einer konkreten Frage.|Für Repository-Präsentation, Dokumentationsabgleich oder eine konkrete ausgelieferte Version.|Eine Version oder ein Arbeitsabschnitt ist fertig.|Ein Arbeitsabschnitt endet oder soll auf einem benannten Ziel weitergehen.|Für Muster aus früheren Versuchen; nicht für einen aktuellen Bug.|Wenn dir beim Benutzen eines Tools etwas auffällt|Wenn du einen Beitrag für den Review vorbereitest|Wenn ein PR gemergt, geschlossen oder ersetzt wurde",
+    "summaries": "Cookbook verstehen und den passenden Skill finden.|Rat und nächste Schritte|Den richtigen früheren Chat, das Repo oder Artefakt wiederfinden.|Chat einem passenden Projekt zuordnen.|E-Mails oder andere Eingänge sinnvoll sortieren.|Was ist nach meiner Pause heute noch aktuell?|Was wollte ich in diesem Chat ursprünglich?|Chat ordnen und passende Themen für eigene Chats erkennen.|Antworten leichter erfassbar und handhabbar machen.|Erst einen kleinen Start wählen; explain erklärt, choose vergleicht.|Einen begonnenen Prompt passend vervollständigen.|Klartext- und Kitchen-Namen gemeinsam finden.|Ein Ziel umsetzen oder mit usertest einen Nutzerablauf prüfen.|Kommen wir mit diesem Chat voran?|Einen aktuellen Fehler reproduzieren und gezielt beheben.|Fehler reproduzieren|Einen ausgewählten Ablauf einfacher machen und Verhalten erhalten.|Eine Änderung auf konkrete Fehler und Regressionen prüfen.|Sensible Inhalte vor dem Teilen prüfen.|Rechtsfragen und Nutzerhürden gezielt eingrenzen.|Teilen vorbereiten oder mit verify-live die Auslieferung prüfen.|Änderungsnotizen aus belegten Änderungen schreiben.|Zusagen abgleichen, Aufräumen prüfen oder mit handoff übergeben.|Warum wiederholen sich unsere Arbeitsprobleme?|Lohnt sich ein Beitrag?|Lokalen PR-Entwurf vorbereiten|PR-Feedback abarbeiten|Nach einem PR aufräumen",
+    "whenList": "Wenn du neu dabei bist oder die richtige Anleitung suchst.|Wenn du bei der Arbeit Rat brauchst|Du weißt nicht mehr, wo die Arbeit liegt oder welche Fassung passt.|Ein Chat braucht ein Projekt.|Ein Posteingang oder Stapel braucht Überblick.|Nach längerer Projektpause: alte Entscheidungen mit heutigem Stand abgleichen.|Wenn Ziel oder Entscheidungen dieses Chats unklar sind.|Ein Gespräch ist unübersichtlich geworden.|Der Nutzer wünscht einen fokussierten oder ADHD-freundlichen Stil.|Für Projektstart, Verständnis eines bestehenden Ablaufs oder eine konkrete Entscheidung.|Wenn die automatische Ergänzung fehlt oder ein Gedanke unvollständig bleibt.|Wenn ein Produkt oder Skill passende Namen braucht.|Umsetzung beauftragen; usertest meldet Befunde eines echten Ablaufs ohne automatische Fixes.|Bei unklarem Fortschritt oder einer Nebenbaustelle.|Ein konkreter Fehler tritt jetzt auf; keine Analyse vergangener Arbeitsmuster.|Wenn der Fehler bekannt ist, aber die Schritte fehlen|Unnötige Komplexität im gewählten Bereich; kein pauschaler Umbau.|Du möchtest ein technisches Diff-Review, keinen automatischen Fix.|Du möchtest Dateien oder ein Repository teilen.|Vor einer Freigabe oder bei einer konkreten Frage.|Für Repository-Präsentation, Dokumentationsabgleich oder eine konkrete ausgelieferte Version.|Eine Version oder ein Arbeitsabschnitt ist fertig.|Ein Arbeitsabschnitt endet oder soll auf einem benannten Ziel weitergehen.|Für Muster aus früheren Versuchen; nicht für einen aktuellen Bug.|Wenn dir beim Benutzen eines Tools etwas auffällt|Wenn du einen Beitrag für den Review vorbereitest|Wenn ein laufender PR neue Rückmeldungen hat|Wenn ein PR gemergt, geschlossen oder ersetzt wurde",
     "limitText": "Nur vorhandene Belege verwenden. Grenzen sichtbar halten; externe Aktionen brauchen Autorisierung.",
     "languageNote": "Skill-Aufrufe bleiben in ihrer installierten Sprache.",
     "footer": "Gut vorbereitet. Besser programmiert.",
-    "intros": "Wir erklären die Sammlung anhand deines Anliegens und zeigen dir einen passenden nächsten Aufruf.|Rat und nächste Schritte|Erst die richtige Quelle finden, danach bei Bedarf zusammenfassen oder weiterarbeiten.|Projekt anhand des Chat-Ziels auswählen.|Handlungsbedarf erkennen und Beauftragtes sortieren.|Was ist nach meiner Pause heute noch aktuell?|Was wollte ich in diesem Chat ursprünglich?|Das Wichtigste sehen und unabhängige Arbeit sinnvoll aufteilen.|Klare Antworten und bei Bedarf ein überschaubarer nächster Schritt.|explain <Ablauf> erklärt den echten Codepfad; choose <Entscheidung> vergleicht passende Optionen. Beide Modi bleiben ohne Umsetzungsauftrag lesend.|Wir ergänzen den begonnenen Auftrag mit dem sichtbaren Kontext. Du erhältst einen Prompt, den du selbst prüfen und absenden kannst.|Wir suchen Namen aus dem Einsatzmoment des Produkts. Klartext und Kitchen werden als zusammengehörige Paare bewertet.|usertest <Ablauf> als erstes Argument prüft den Ablauf und meldet Befunde. Ohne diesen Modus wird das beauftragte Ziel umgesetzt.|Kommen wir mit diesem Chat voran?|Vom beobachteten Symptom über eine prüfbare Erklärung zur kleinsten passenden Korrektur.|Öffentliche Verträge und wichtige Randfälle bleiben erhalten; nur begründete Komplexität wird reduziert.|Der Blick bleibt auf dem ausgewählten Diff und seinen Auswirkungen. Befunde brauchen einen konkreten Auslöser.|Wir untersuchen freigegebene Dateien und Historie, ohne sensible Werte im Bericht offenzulegen.|Wir betrachten die konkrete Nutzerhürde und klären, welche Quellen und rechtlichen Fragen wirklich relevant sind.|verify-live <Ziel> gleicht Quelle, Build, Auslieferung und beobachtetes Verhalten ab. Dokumentationsabgleich prüft Aussagen gegen das tatsächliche Produkt.|Wir nutzen den vereinbarten Vergleichsbereich und trennen bestätigte Änderungen von ungespeicherter Arbeit.|handoff <Ziel> bereitet den nächsten Arbeitsblock mit Zielhost, Projekt und erster Prüfung vor. Ein vorbereiteter Prompt ist noch kein Transfer.|Warum wiederholen sich unsere Arbeitsprobleme?|Lohnt sich ein Beitrag?|Lokalen PR-Entwurf vorbereiten|Nach einem PR aufräumen",
+    "intros": "Wir erklären die Sammlung anhand deines Anliegens und zeigen dir einen passenden nächsten Aufruf.|Rat und nächste Schritte|Erst die richtige Quelle finden, danach bei Bedarf zusammenfassen oder weiterarbeiten.|Projekt anhand des Chat-Ziels auswählen.|Handlungsbedarf erkennen und Beauftragtes sortieren.|Was ist nach meiner Pause heute noch aktuell?|Was wollte ich in diesem Chat ursprünglich?|Das Wichtigste sehen und unabhängige Arbeit sinnvoll aufteilen.|Klare Antworten und bei Bedarf ein überschaubarer nächster Schritt.|explain <Ablauf> erklärt den echten Codepfad; choose <Entscheidung> vergleicht passende Optionen. Beide Modi bleiben ohne Umsetzungsauftrag lesend.|Wir ergänzen den begonnenen Auftrag mit dem sichtbaren Kontext. Du erhältst einen Prompt, den du selbst prüfen und absenden kannst.|Wir suchen Namen aus dem Einsatzmoment des Produkts. Klartext und Kitchen werden als zusammengehörige Paare bewertet.|usertest <Ablauf> als erstes Argument prüft den Ablauf und meldet Befunde. Ohne diesen Modus wird das beauftragte Ziel umgesetzt.|Kommen wir mit diesem Chat voran?|Vom beobachteten Symptom über eine prüfbare Erklärung zur kleinsten passenden Korrektur.|Fehler reproduzieren|Öffentliche Verträge und wichtige Randfälle bleiben erhalten; nur begründete Komplexität wird reduziert.|Der Blick bleibt auf dem ausgewählten Diff und seinen Auswirkungen. Befunde brauchen einen konkreten Auslöser.|Wir untersuchen freigegebene Dateien und Historie, ohne sensible Werte im Bericht offenzulegen.|Wir betrachten die konkrete Nutzerhürde und klären, welche Quellen und rechtlichen Fragen wirklich relevant sind.|verify-live <Ziel> gleicht Quelle, Build, Auslieferung und beobachtetes Verhalten ab. Dokumentationsabgleich prüft Aussagen gegen das tatsächliche Produkt.|Wir nutzen den vereinbarten Vergleichsbereich und trennen bestätigte Änderungen von ungespeicherter Arbeit.|handoff <Ziel> bereitet den nächsten Arbeitsblock mit Zielhost, Projekt und erster Prüfung vor. Ein vorbereiteter Prompt ist noch kein Transfer.|Warum wiederholen sich unsere Arbeitsprobleme?|Lohnt sich ein Beitrag?|Lokalen PR-Entwurf vorbereiten|PR-Feedback abarbeiten|Nach einem PR aufräumen",
     "stepNotes": [
       "Vorhandene Informationen nutzen.",
       "Bestehende Konventionen berücksichtigen.",
@@ -46,6 +46,7 @@
       "Keine pauschale Freigabe für Veröffentlichung oder externe Aktionen; fehlende notwendige Entscheidungen erfragen. usertest prüft den echten Ablauf, ist keine Studie mit Menschen und erlaubt allein keine Reparaturen.",
       "",
       "Nur untersuchen erlaubt keine Änderungen. Keine produktiven oder destruktiven Tests ohne Freigabe.",
+      "Fix und Veröffentlichung nur auf Auftrag.",
       "Ein Prüfauftrag erlaubt keine Änderungen. Weniger Code rechtfertigt keine schwächere Sicherheit oder Fehlerbehandlung.",
       "Review allein erlaubt keine Änderungen oder öffentlichen Kommentare. Keine Befunde bedeutet keine garantierte Fehlerfreiheit.",
       "Keine Sicherheitsgarantie; unvollständige Abdeckung benennen.",
@@ -56,6 +57,7 @@
       "Kein automatisches Anwenden von Regeln oder Fixes.",
       "Recherche erlaubt keine Veröffentlichung.",
       "Push und Upload nur mit Freigabe.",
+      "Push und Antworten nur im freigegebenen Umfang.",
       "Fork nur mit ausdrücklicher Freigabe löschen."
     ],
     "ingredientLists": [
@@ -150,6 +152,12 @@
         "Sicherer Testfall"
       ],
       [
+        "Beobachtung",
+        "Version",
+        "Testdaten",
+        "Testzugang"
+      ],
+      [
         "Gewählter Bereich",
         "Öffentliche Verträge",
         "Bestehende Aufrufer",
@@ -210,6 +218,12 @@
         "Testbelege"
       ],
       [
+        "PR-Link",
+        "Head",
+        "Review-Threads",
+        "CI-Ergebnisse"
+      ],
+      [
         "PR",
         "Zielbranch",
         "Worktrees",
@@ -232,6 +246,7 @@
       "Umgesetzte Ergebnisse und bestandene Prüfungen belegen; offene Grenzen benennen.",
       "Fortschritt und offene Hindernisse sind belegt.",
       "Ursprünglichen Fehlerfall und relevante Nachbarfälle erneut prüfen. Fehlende Abdeckung benennen.",
+      "Bestätigte Schritte und offene Tests sind sichtbar.",
       "Ursprüngliches Verhalten und betroffene Verbraucher nachprüfen; unbekannte Verbraucher sichtbar lassen.",
       "Befunde mit Auslöser, gültiger Fundstelle und Auswirkung; fehlende Abdeckung benennen.",
       "Funde sind redigiert; Scan-Abdeckung und Lücken stehen im Bericht.",
@@ -242,6 +257,7 @@
       "Aus vergangenen Versuchen lernen.",
       "Duplikate und Projektregeln sind berücksichtigt.",
       "Entwurf, Commits und Medien sind geprüft.",
+      "Threads und Checks passen zum aktuellen Head.",
       "Andere Beiträge und offene Abhängigkeiten sind berücksichtigt."
     ],
     "appearance": "Erscheinungsbild",
@@ -265,14 +281,14 @@
     "steps12": "Ziel und Grenzen klären|Qualitätsmaßstab festlegen|Umsetzen und prüfen|Ergebnis kritisch verbessern",
     "steps13": "Ziel abgleichen|Belege sichten|Hindernisse benennen|Nächsten Schritt empfehlen",
     "steps14": "Reproduzieren|Ablauf verfolgen|Hypothesen prüfen|Fix nachprüfen",
-    "steps15": "Verhalten klären|Redundanz prüfen|Kleine Alternative wählen|Verhalten nachprüfen",
-    "steps16": "Änderung eingrenzen|Verträge verfolgen|Befunde belegen|Nach Wirkung ordnen",
-    "steps17": "Prüfumfang festlegen|Dateien und Historie prüfen|Funde redigieren|Abdeckung offenlegen",
-    "steps18": "Prüffrage eingrenzen|Nutzerweg untersuchen|Quellen und Anwendbarkeit prüfen|Offene Fragen festhalten",
-    "steps19": "Zielgruppe bestimmen|Einstieg und Paket prüfen|Befunde priorisieren|Freigegebene Verbesserungen prüfen",
-    "steps20": "Vergleichsbereich klären|Echten Diff lesen|Nutzerwirkung beschreiben|Ungeprüftes kennzeichnen",
-    "steps21": "Auftrag abgleichen|Vorhandene Nachweise nutzen|Offene Punkte festhalten|Abschluss oder Übergabe schreiben",
-    "steps22": "Umfang eingrenzen|Ursachen untersuchen|Empfehlungen abgleichen|Prävention empfehlen",
+    "steps16": "Verhalten klären|Redundanz prüfen|Kleine Alternative wählen|Verhalten nachprüfen",
+    "steps17": "Änderung eingrenzen|Verträge verfolgen|Befunde belegen|Nach Wirkung ordnen",
+    "steps18": "Prüfumfang festlegen|Dateien und Historie prüfen|Funde redigieren|Abdeckung offenlegen",
+    "steps19": "Prüffrage eingrenzen|Nutzerweg untersuchen|Quellen und Anwendbarkeit prüfen|Offene Fragen festhalten",
+    "steps20": "Zielgruppe bestimmen|Einstieg und Paket prüfen|Befunde priorisieren|Freigegebene Verbesserungen prüfen",
+    "steps21": "Vergleichsbereich klären|Echten Diff lesen|Nutzerwirkung beschreiben|Ungeprüftes kennzeichnen",
+    "steps22": "Auftrag abgleichen|Vorhandene Nachweise nutzen|Offene Punkte festhalten|Abschluss oder Übergabe schreiben",
+    "steps23": "Umfang eingrenzen|Ursachen untersuchen|Empfehlungen abgleichen|Prävention empfehlen",
     "stepNotes0": [
       "Sammlung und Arbeitsweise der Skills erklären.",
       "Ähnliche Rezepte nach ihrem Einsatzmoment abgrenzen.",
@@ -302,13 +318,13 @@
       "Bei mehreren Treffern eine Auswahl empfehlen; sonst ein Projekt vorschlagen.",
       "Die beauftragte Zuordnung prüfen und fehlenden Zugriff benennen."
     ],
-    "stepNotes16": [
+    "stepNotes17": [
       "Basis, Zielstand und ausgewählten Diff eindeutig festhalten.",
       "Geänderten Code, Aufrufer und beabsichtigtes Verhalten zusammen lesen.",
       "Jeden Befund mit einem konkreten Auslöser und einer Fundstelle prüfen.",
       "Nur umsetzbare Befunde nach Auswirkung melden; Prüflücken benennen."
     ],
-    "stepNotes15": [
+    "stepNotes16": [
       "Beobachtbares Verhalten und wichtige öffentliche Verträge festhalten.",
       "Nur nachweislich unnötige Schichten oder echte Doppelungen auswählen.",
       "Den kleinsten Eingriff und seine Risiken gegenüber dem Ist-Zustand begründen.",
@@ -333,13 +349,15 @@
       "Nur beauftragte Änderungen ausführen und bestätigen."
     ],
     "steps1": "Ziel klären|Stand prüfen|Weg empfehlen|Nächsten Schritt zeigen",
-    "steps23": "Beobachtung erfassen|Upstream prüfen|Machbarkeit testen|Weg empfehlen",
-    "steps24": "Vorlage übernehmen|Patch prüfen|Bilder aufnehmen|Private Daten prüfen",
-    "steps25": "Übernahme prüfen|Verbliebene Arbeit sichern|Artefakte aufräumen|Fork prüfen"
+    "steps24": "Beobachtung erfassen|Upstream prüfen|Machbarkeit testen|Weg empfehlen",
+    "steps25": "Vorlage übernehmen|Patch prüfen|Bilder aufnehmen|Private Daten prüfen",
+    "steps27": "Übernahme prüfen|Verbliebene Arbeit sichern|Artefakte aufräumen|Fork prüfen",
+    "steps15": "Symptom beschreiben|Umgebung erfassen|Schritte verkürzen|Wiederholbarkeit prüfen",
+    "steps26": "Head prüfen|Feedback sortieren|Beauftragte Fixes testen|Antworten entwerfen"
   },
   "en": {
     "name": "English",
-    "tagline": "Twenty-six recipes for your projects",
+    "tagline": "Twenty-eight recipes for your projects",
     "recipe": "Recipe",
     "when": "When",
     "ingredients": "Ingredients",
@@ -354,12 +372,12 @@
     "previous": "Previous recipe",
     "next": "Next recipe",
     "ingredientList": "An idea|Project context|Open questions|Constraints",
-    "summaries": "Understand Cookbook and find the right skill.|Get advice and a next step|Find the right earlier chat, repository or artifact.|Assign a chat to a suitable project.|Triage emails or other incoming items.|What is still current after my project break?|What did I originally ask for in this chat?|Untangle the chat and identify topics for separate chats.|Make responses easier to focus on and act on.|Choose a small start; explain traces a flow and choose compares options.|Complete a partial prompt using the context.|Find Plain and Kitchen names together.|Execute a goal or exercise a journey with usertest.|Are we making progress in this chat?|Reproduce a current failure and verify a focused fix.|Simplify a selected flow while preserving its behavior.|Review a change for concrete defects and regressions.|Review sensitive content before sharing.|Scope legal questions and user barriers.|Prepare sharing or check actual delivery with verify-live.|Write change notes from verified changes.|Reconcile commitments, review cleanup or prepare a targeted handoff.|Why do our workflow problems keep recurring?|Assess an upstream contribution|Prepare a local PR draft|Clean up after a PR",
-    "whenList": "When you are new or looking for the right workflow.|When you want a second opinion mid-task|The location or correct version of earlier work is unknown.|A chat needs a project.|An inbox or collection needs organizing.|After a longer break: compare old decisions with today’s project.|When this conversation’s goal or decisions are unclear.|A conversation has become difficult to navigate.|The user requests a focused or ADHD-friendly response style.|For a project start, understanding an existing flow or a concrete decision.|When autocomplete is missing or a thought is unfinished.|When a product or skill needs fitting names.|Delegate implementation; usertest reports observed journey findings without automatic fixes.|When progress is unclear or work has drifted.|A concrete failure occurs now; not a retrospective on past work.|Unnecessary complexity in a chosen area, not a repository rewrite.|You want a technical diff review, without automatic repairs.|You want to share files or a repository.|Before release or for a specific question.|For repository presentation, documentation consistency or a delivered version.|A version or work slice is complete.|A work block ends or should continue at a named destination.|For patterns across past attempts; not a current technical bug.|When you notice a bug or improvement while using a tool|When you want to make a contribution reviewable|When a PR was merged, closed or superseded",
+    "summaries": "Understand Cookbook and find the right skill.|Get advice and a next step|Find the right earlier chat, repository or artifact.|Assign a chat to a suitable project.|Triage emails or other incoming items.|What is still current after my project break?|What did I originally ask for in this chat?|Untangle the chat and identify topics for separate chats.|Make responses easier to focus on and act on.|Choose a small start; explain traces a flow and choose compares options.|Complete a partial prompt using the context.|Find Plain and Kitchen names together.|Execute a goal or exercise a journey with usertest.|Are we making progress in this chat?|Reproduce a current failure and verify a focused fix.|Reproduce a bug|Simplify a selected flow while preserving its behavior.|Review a change for concrete defects and regressions.|Review sensitive content before sharing.|Scope legal questions and user barriers.|Prepare sharing or check actual delivery with verify-live.|Write change notes from verified changes.|Reconcile commitments, review cleanup or prepare a targeted handoff.|Why do our workflow problems keep recurring?|Assess an upstream contribution|Prepare a local PR draft|Work through PR feedback|Clean up after a PR",
+    "whenList": "When you are new or looking for the right workflow.|When you want a second opinion mid-task|The location or correct version of earlier work is unknown.|A chat needs a project.|An inbox or collection needs organizing.|After a longer break: compare old decisions with today’s project.|When this conversation’s goal or decisions are unclear.|A conversation has become difficult to navigate.|The user requests a focused or ADHD-friendly response style.|For a project start, understanding an existing flow or a concrete decision.|When autocomplete is missing or a thought is unfinished.|When a product or skill needs fitting names.|Delegate implementation; usertest reports observed journey findings without automatic fixes.|When progress is unclear or work has drifted.|A concrete failure occurs now; not a retrospective on past work.|When you know the symptom but lack reliable steps|Unnecessary complexity in a chosen area, not a repository rewrite.|You want a technical diff review, without automatic repairs.|You want to share files or a repository.|Before release or for a specific question.|For repository presentation, documentation consistency or a delivered version.|A version or work slice is complete.|A work block ends or should continue at a named destination.|For patterns across past attempts; not a current technical bug.|When you notice a bug or improvement while using a tool|When you want to make a contribution reviewable|When an open PR receives new feedback|When a PR was merged, closed or superseded",
     "limitText": "Use existing evidence only. Keep limits visible; external actions require authorization.",
     "languageNote": "Skill invocations keep their installed language.",
     "footer": "Well prepared. Better built.",
-    "intros": "We explain the collection through your needs and show a fitting next invocation.|Get advice and a next step|Find the right original source before recapping or continuing the work.|Choose a project based on the chat’s purpose.|Identify next actions and sort when requested.|What is still current after my project break?|What did I originally ask for in this chat?|See what matters now and separate independent work when useful.|Clear answers with a manageable next step when needed.|explain <flow> traces the real code path; choose <decision> compares suitable options. Both modes stay read-only without an implementation request.|We complete your draft using the visible context. You receive an editable prompt to review and submit yourself.|We find names from the product’s usage moment and compare Plain and Kitchen as paired alternatives.|Use usertest <flow> as the first argument to exercise the journey and report findings. Without that mode, the requested goal is implemented.|Are we making progress in this chat?|Move from an observed symptom through a testable explanation to the smallest suitable correction.|Preserve public contracts and important edge cases while removing only justified complexity.|Keep the review on the selected diff and its consequences. Findings need a concrete trigger.|Review authorized files and history without exposing sensitive values in reports.|Inspect the actual user barrier and identify relevant sources and legal questions.|verify-live <target> compares source, build, delivery and observed behavior. Documentation consistency checks claims against the actual product.|Use the agreed comparison and separate verified changes from uncommitted work.|handoff <destination> prepares the next work block with target host, project and first check. A prepared prompt is not a completed transfer.|Why do our workflow problems keep recurring?|Assess an upstream contribution|Prepare a local PR draft|Clean up after a PR",
+    "intros": "We explain the collection through your needs and show a fitting next invocation.|Get advice and a next step|Find the right original source before recapping or continuing the work.|Choose a project based on the chat’s purpose.|Identify next actions and sort when requested.|What is still current after my project break?|What did I originally ask for in this chat?|See what matters now and separate independent work when useful.|Clear answers with a manageable next step when needed.|explain <flow> traces the real code path; choose <decision> compares suitable options. Both modes stay read-only without an implementation request.|We complete your draft using the visible context. You receive an editable prompt to review and submit yourself.|We find names from the product’s usage moment and compare Plain and Kitchen as paired alternatives.|Use usertest <flow> as the first argument to exercise the journey and report findings. Without that mode, the requested goal is implemented.|Are we making progress in this chat?|Move from an observed symptom through a testable explanation to the smallest suitable correction.|Reproduce a bug|Preserve public contracts and important edge cases while removing only justified complexity.|Keep the review on the selected diff and its consequences. Findings need a concrete trigger.|Review authorized files and history without exposing sensitive values in reports.|Inspect the actual user barrier and identify relevant sources and legal questions.|verify-live <target> compares source, build, delivery and observed behavior. Documentation consistency checks claims against the actual product.|Use the agreed comparison and separate verified changes from uncommitted work.|handoff <destination> prepares the next work block with target host, project and first check. A prepared prompt is not a completed transfer.|Why do our workflow problems keep recurring?|Assess an upstream contribution|Prepare a local PR draft|Work through PR feedback|Clean up after a PR",
     "stepNotes": [
       "Use available information.",
       "Respect existing conventions.",
@@ -384,6 +402,7 @@
       "No blanket permission to publish or take external actions; ask for necessary missing decisions. usertest exercises the real journey, is not human research and does not authorize repairs by itself.",
       "",
       "Investigation alone does not authorize edits. No production or destructive probes without approval.",
+      "Repair and posting are separate requests.",
       "Inspection alone authorizes no edits. Less code does not justify weaker security or error handling.",
       "Review alone authorizes no edits or public comments. No findings does not guarantee correctness.",
       "No security guarantee; disclose incomplete coverage.",
@@ -394,6 +413,7 @@
       "Do not apply fixes or rules automatically.",
       "Research does not authorize publication.",
       "Push and upload require authorization.",
+      "Push and reply only within authorization.",
       "Deleting the whole fork requires explicit authorization."
     ],
     "ingredientLists": [
@@ -488,6 +508,12 @@
         "Safe test case"
       ],
       [
+        "Observation",
+        "Build version",
+        "Test data",
+        "Test access"
+      ],
+      [
         "Selected scope",
         "Public contracts",
         "Existing callers",
@@ -548,6 +574,12 @@
         "Test evidence"
       ],
       [
+        "PR link",
+        "Head SHA",
+        "Review threads",
+        "CI results"
+      ],
+      [
         "Pull request",
         "Target branch",
         "Worktrees",
@@ -570,6 +602,7 @@
       "Evidence implemented outcomes and passing checks; state unresolved limits.",
       "Progress and unresolved obstacles are evidenced.",
       "Retest the original failure and relevant nearby cases. State missing coverage.",
+      "Mark confirmed steps and open tests.",
       "Recheck original behavior and affected consumers; identify unknown consumers.",
       "Findings have a trigger, valid location and impact; state missing coverage.",
       "Findings are redacted; coverage and gaps are reported.",
@@ -580,6 +613,7 @@
       "Learn from earlier attempts.",
       "Duplicates and contribution rules are accounted for.",
       "Review the draft, outgoing commits and media.",
+      "Match threads and checks to the current head.",
       "Check other contributions and open dependencies."
     ],
     "appearance": "Appearance",
@@ -603,14 +637,14 @@
     "steps12": "Clarify the goal and boundaries|Set the quality bar|Implement and verify|Critique and improve",
     "steps13": "Compare with the goal|Inspect evidence|Identify obstacles|Recommend a next step",
     "steps14": "Reproduce|Trace the flow|Test hypotheses|Verify the fix",
-    "steps15": "Establish behavior|Check redundancy|Choose a smaller option|Verify behavior",
-    "steps16": "Pin the change|Trace contracts|Verify findings|Rank by impact",
-    "steps17": "Set the scope|Review files and history|Redact findings|Disclose coverage",
-    "steps18": "Narrow the question|Inspect the user flow|Check sources and applicability|Record open questions",
-    "steps19": "Identify the audience|Review setup and packaging|Prioritize findings|Verify approved improvements",
-    "steps20": "Clarify the comparison|Read the actual diff|Describe user impact|Label unverified claims",
-    "steps21": "Reconcile the request|Reuse existing evidence|Record open items|Write closure or handoff",
-    "steps22": "Set the scope|Find causes|Reconcile advice|Recommend prevention",
+    "steps16": "Establish behavior|Check redundancy|Choose a smaller option|Verify behavior",
+    "steps17": "Pin the change|Trace contracts|Verify findings|Rank by impact",
+    "steps18": "Set the scope|Review files and history|Redact findings|Disclose coverage",
+    "steps19": "Narrow the question|Inspect the user flow|Check sources and applicability|Record open questions",
+    "steps20": "Identify the audience|Review setup and packaging|Prioritize findings|Verify approved improvements",
+    "steps21": "Clarify the comparison|Read the actual diff|Describe user impact|Label unverified claims",
+    "steps22": "Reconcile the request|Reuse existing evidence|Record open items|Write closure or handoff",
+    "steps23": "Set the scope|Find causes|Reconcile advice|Recommend prevention",
     "stepNotes0": [
       "Explain the collection and how its skills work.",
       "Distinguish similar recipes by when to use them.",
@@ -640,13 +674,13 @@
       "Recommend a shortlist or propose a project if none fits.",
       "Verify an authorized assignment and report missing access."
     ],
-    "stepNotes16": [
+    "stepNotes17": [
       "Pin the base, target revision and selected diff.",
       "Read changed code, callers and intended behavior together.",
       "Check each finding against a concrete trigger and source location.",
       "Report actionable findings by impact and identify coverage gaps."
     ],
-    "stepNotes15": [
+    "stepNotes16": [
       "Record observable behavior and important public contracts.",
       "Select only proven unnecessary layers or genuine duplication.",
       "Explain the smallest reduction and its risks against the current implementation.",
@@ -671,13 +705,15 @@
       "Verify only the changes the user requested."
     ],
     "steps1": "Clarify the goal|Check progress|Recommend an approach|Show the next step",
-    "steps23": "Capture the observation|Check upstream|Assess feasibility|Recommend a path",
-    "steps24": "Follow the template|Verify the patch|Capture screenshots|Check private data",
-    "steps25": "Verify integration|Preserve unique work|Clean up artifacts|Check the fork"
+    "steps24": "Capture the observation|Check upstream|Assess feasibility|Recommend a path",
+    "steps25": "Follow the template|Verify the patch|Capture screenshots|Check private data",
+    "steps27": "Verify integration|Preserve unique work|Clean up artifacts|Check the fork",
+    "steps15": "Describe the symptom|Record the environment|Reduce the steps|Check repeatability",
+    "steps26": "Check the head|Triage feedback|Test requested fixes|Draft replies"
   },
   "fr": {
     "name": "Français",
-    "tagline": "Vingt-six recettes pour vos projets",
+    "tagline": "Vingt-huit recettes pour vos projets",
     "recipe": "Recette",
     "when": "Quand",
     "ingredients": "Ingrédients",
@@ -692,12 +728,12 @@
     "previous": "Recette précédente",
     "next": "Recette suivante",
     "ingredientList": "Une idée|Contexte du projet|Questions ouvertes|Contraintes",
-    "summaries": "Comprendre Cookbook et trouver le bon skill.|Conseil et prochaine étape|Retrouver le bon échange, dépôt ou artefact antérieur.|Associer une discussion au bon projet.|Trier les e-mails ou autres éléments reçus.|Reprendre un projet après une longue pause.|Retrouver objectifs, décisions et état actuel.|Clarifier la discussion et identifier les sujets à séparer.|Rendre les réponses plus faciles à suivre et à utiliser.|De l’idée au premier pas vérifiable.|Compléter un début de prompt selon le contexte.|Trouver ensemble les noms Plain et Kitchen.|Mener un objectif jusqu’à un résultat réalisé et vérifié.|Vérifier si la démarche mène au but.|Reproduire une panne actuelle et vérifier une correction ciblée.|Simplifier un parcours ciblé en préservant son comportement.|Examiner une modification pour trouver des défauts et régressions concrets.|Examiner les données sensibles avant partage.|Cadrer les questions juridiques et les obstacles.|Préparer un projet à la publication.|Rédiger les changements à partir de preuves.|Terminer ou préparer une transmission.|Apprendre des tentatives précédentes.|Évaluer une contribution|Préparer un brouillon de PR|Nettoyer après une PR",
-    "whenList": "Pour découvrir la collection ou choisir un processus.|Quand tu veux un avis en cours de route|Le lieu ou la bonne version du travail antérieur est inconnu.|Une discussion a besoin d’un projet.|Une boîte ou une collection doit être organisée.|Quand les objectifs, décisions et état actuel doivent être rappelés.|Après une pause, le contexte manque.|Une discussion devient difficile à suivre.|La personne demande un style adapté au TDAH ou plus ciblé.|Une idée a besoin d’un début concret.|Quand la saisie automatique manque ou une idée reste inachevée.|Quand un produit ou skill a besoin de noms adaptés.|Quand vous souhaitez déléguer un objectif de projet et sa réalisation.|Vous voulez évaluer la progression.|Une panne survient maintenant ; pas une rétrospective du travail passé.|Complexité inutile dans un périmètre choisi, sans réécriture générale.|Une revue technique du diff, sans réparation automatique.|Vous souhaitez partager des fichiers ou un dépôt.|Avant publication ou pour une question précise.|D’autres doivent comprendre et utiliser le projet.|Une version ou une étape est terminée.|Une étape se termine ou doit être transmise.|Quand les échecs ou conseils sans suite se répètent.|Quand tu repères un problème en utilisant un outil|Quand tu prépares une contribution à relire|Quand la PR est fusionnée, fermée ou remplacée",
+    "summaries": "Comprendre Cookbook et trouver le bon skill.|Conseil et prochaine étape|Retrouver le bon échange, dépôt ou artefact antérieur.|Associer une discussion au bon projet.|Trier les e-mails ou autres éléments reçus.|Reprendre un projet après une longue pause.|Retrouver objectifs, décisions et état actuel.|Clarifier la discussion et identifier les sujets à séparer.|Rendre les réponses plus faciles à suivre et à utiliser.|De l’idée au premier pas vérifiable.|Compléter un début de prompt selon le contexte.|Trouver ensemble les noms Plain et Kitchen.|Mener un objectif jusqu’à un résultat réalisé et vérifié.|Vérifier si la démarche mène au but.|Reproduire une panne actuelle et vérifier une correction ciblée.|Reproduire un bug|Simplifier un parcours ciblé en préservant son comportement.|Examiner une modification pour trouver des défauts et régressions concrets.|Examiner les données sensibles avant partage.|Cadrer les questions juridiques et les obstacles.|Préparer un projet à la publication.|Rédiger les changements à partir de preuves.|Terminer ou préparer une transmission.|Apprendre des tentatives précédentes.|Évaluer une contribution|Préparer un brouillon de PR|Traiter les retours d’une PR|Nettoyer après une PR",
+    "whenList": "Pour découvrir la collection ou choisir un processus.|Quand tu veux un avis en cours de route|Le lieu ou la bonne version du travail antérieur est inconnu.|Une discussion a besoin d’un projet.|Une boîte ou une collection doit être organisée.|Quand les objectifs, décisions et état actuel doivent être rappelés.|Après une pause, le contexte manque.|Une discussion devient difficile à suivre.|La personne demande un style adapté au TDAH ou plus ciblé.|Une idée a besoin d’un début concret.|Quand la saisie automatique manque ou une idée reste inachevée.|Quand un produit ou skill a besoin de noms adaptés.|Quand vous souhaitez déléguer un objectif de projet et sa réalisation.|Vous voulez évaluer la progression.|Une panne survient maintenant ; pas une rétrospective du travail passé.|Quand le symptôme est connu mais que les étapes manquent|Complexité inutile dans un périmètre choisi, sans réécriture générale.|Une revue technique du diff, sans réparation automatique.|Vous souhaitez partager des fichiers ou un dépôt.|Avant publication ou pour une question précise.|D’autres doivent comprendre et utiliser le projet.|Une version ou une étape est terminée.|Une étape se termine ou doit être transmise.|Quand les échecs ou conseils sans suite se répètent.|Quand tu repères un problème en utilisant un outil|Quand tu prépares une contribution à relire|Quand une PR ouverte reçoit de nouveaux retours|Quand la PR est fusionnée, fermée ou remplacée",
     "limitText": "Utiliser les preuves disponibles. Signaler les limites ; les actions externes demandent une autorisation.",
     "languageNote": "Les commandes gardent leur langue installée.",
     "footer": "Bien préparer. Mieux construire.",
-    "intros": "Nous présentons la collection selon votre besoin et proposons une commande adaptée.|Conseil et prochaine étape|Confirmer la source, la machine, la date et la version ; signaler les ambiguïtés.|Choisir un projet selon le but de la discussion.|Repérer les actions et trier sur demande.|Les anciennes affirmations ne sont pas des vérifications actuelles; pas de reprise automatique.|Reconstituer le but visible, les décisions confirmées et le dernier état prouvé.|Voir les priorités et séparer les travaux indépendants.|Des réponses claires et une prochaine étape accessible.|Comprendre le but et préparer un premier pas modeste et vérifiable.|Brouillon uniquement; aucune exécution ni intégration Tab native.|Les propositions ne renomment rien et ne garantissent pas la disponibilité.|Nous préservons votre intention, définissons le niveau de qualité attendu et réalisons l’objectif en autonomie. Nous examinons ensuite le résultat et l’améliorons à partir de preuves concrètes.|Examiner la démarche selon la demande et les preuves disponibles.|Retester le cas initial et les cas proches. Signaler les vérifications manquantes.|Retester le comportement initial et les appelants concernés.|Chaque constat a une condition, un emplacement valide et un impact.|Examiner les fichiers autorisés sans exposer de valeurs sensibles.|Étudier l’obstacle réel et les sources pertinentes.|Vérifier démarrage, documentation et paquet pour le vrai public.|Utiliser la comparaison convenue et séparer le travail non commité.|Comparer demande et résultats pour une conclusion ou transmission claire.|Ne pas appliquer automatiquement de correctifs ou de règles.|Évaluer une contribution|Préparer un brouillon de PR|Nettoyer après une PR",
+    "intros": "Nous présentons la collection selon votre besoin et proposons une commande adaptée.|Conseil et prochaine étape|Confirmer la source, la machine, la date et la version ; signaler les ambiguïtés.|Choisir un projet selon le but de la discussion.|Repérer les actions et trier sur demande.|Les anciennes affirmations ne sont pas des vérifications actuelles; pas de reprise automatique.|Reconstituer le but visible, les décisions confirmées et le dernier état prouvé.|Voir les priorités et séparer les travaux indépendants.|Des réponses claires et une prochaine étape accessible.|Comprendre le but et préparer un premier pas modeste et vérifiable.|Brouillon uniquement; aucune exécution ni intégration Tab native.|Les propositions ne renomment rien et ne garantissent pas la disponibilité.|Nous préservons votre intention, définissons le niveau de qualité attendu et réalisons l’objectif en autonomie. Nous examinons ensuite le résultat et l’améliorons à partir de preuves concrètes.|Examiner la démarche selon la demande et les preuves disponibles.|Retester le cas initial et les cas proches. Signaler les vérifications manquantes.|Reproduire un bug|Retester le comportement initial et les appelants concernés.|Chaque constat a une condition, un emplacement valide et un impact.|Examiner les fichiers autorisés sans exposer de valeurs sensibles.|Étudier l’obstacle réel et les sources pertinentes.|Vérifier démarrage, documentation et paquet pour le vrai public.|Utiliser la comparaison convenue et séparer le travail non commité.|Comparer demande et résultats pour une conclusion ou transmission claire.|Ne pas appliquer automatiquement de correctifs ou de règles.|Évaluer une contribution|Préparer un brouillon de PR|Traiter les retours d’une PR|Nettoyer après une PR",
     "stepNotes": [
       "Utiliser les informations disponibles.",
       "Respecter les conventions existantes.",
@@ -722,6 +758,7 @@
       "Aucune autorisation générale de publier ou d’agir à l’extérieur ; demander les décisions indispensables manquantes.",
       "",
       "Une enquête seule ne permet pas de modifier. Aucun test destructif ou en production sans accord.",
+      "Correction et publication sur demande.",
       "Une inspection seule ne permet pas de modifier. Préserver les contrats et la sécurité.",
       "La revue seule ne permet ni modification ni commentaire public.",
       "Aucune garantie de sécurité ; indiquer la couverture incomplète.",
@@ -732,6 +769,7 @@
       "Ne pas appliquer automatiquement de correctifs ou de règles.",
       "Publier exige un accord.",
       "Push et téléversement sur autorisation.",
+      "Push et réponse sur autorisation.",
       "Supprimer le fork exige un accord explicite."
     ],
     "ingredientLists": [
@@ -826,6 +864,12 @@
         "Cas de test sûr"
       ],
       [
+        "Observation",
+        "Version",
+        "Données de test",
+        "Accès de test"
+      ],
+      [
         "Périmètre choisi",
         "Contrats publics",
         "Appelants existants",
@@ -886,6 +930,12 @@
         "Résultats de test"
       ],
       [
+        "Lien de PR",
+        "Commit de tête",
+        "Discussions",
+        "Résultats CI"
+      ],
+      [
         "PR",
         "Branche cible",
         "Worktrees",
@@ -908,6 +958,7 @@
       "Étayer les résultats réalisés et les vérifications réussies ; préciser les limites restantes.",
       "Progrès et obstacles sont étayés.",
       "Retester le cas initial et les cas proches. Signaler les vérifications manquantes.",
+      "Distinguer les étapes confirmées des tests à faire.",
       "Retester le comportement initial et les appelants concernés.",
       "Chaque constat a une condition, un emplacement valide et un impact.",
       "Constats masqués ; couverture et lacunes indiquées.",
@@ -918,6 +969,7 @@
       "Apprendre des tentatives précédentes.",
       "Les doublons et les règles du projet sont vérifiés.",
       "Le brouillon, les commits et les images sont vérifiés.",
+      "Vérifier les discussions et la CI pour le commit actuel.",
       "Les autres contributions et dépendances sont vérifiées."
     ],
     "appearance": "Apparence",
@@ -941,14 +993,14 @@
     "steps12": "Clarifier l’objectif et les limites|Définir la qualité attendue|Réaliser et vérifier|Évaluer et améliorer",
     "steps13": "Comparer au but|Examiner les preuves|Identifier les obstacles|Recommander la suite",
     "steps14": "Reproduire|Suivre le parcours|Tester les hypothèses|Vérifier la correction",
-    "steps15": "Établir le comportement|Vérifier les redondances|Choisir plus simple|Vérifier le résultat",
-    "steps16": "Délimiter le diff|Suivre les contrats|Vérifier les constats|Classer les impacts",
-    "steps17": "Définir le périmètre|Examiner fichiers et historique|Masquer les données sensibles|Indiquer la couverture",
-    "steps18": "Préciser la question|Examiner le parcours|Vérifier sources et pertinence|Noter les questions ouvertes",
-    "steps19": "Identifier le public|Vérifier démarrage et paquet|Prioriser les constats|Vérifier les changements autorisés",
-    "steps20": "Préciser la comparaison|Lire le vrai diff|Décrire l’effet utilisateur|Signaler les incertitudes",
-    "steps21": "Revoir la demande|Réutiliser les preuves|Noter les points ouverts|Rédiger la conclusion",
-    "steps22": "Définir le périmètre|Chercher les causes|Vérifier les conseils|Proposer une prévention",
+    "steps16": "Établir le comportement|Vérifier les redondances|Choisir plus simple|Vérifier le résultat",
+    "steps17": "Délimiter le diff|Suivre les contrats|Vérifier les constats|Classer les impacts",
+    "steps18": "Définir le périmètre|Examiner fichiers et historique|Masquer les données sensibles|Indiquer la couverture",
+    "steps19": "Préciser la question|Examiner le parcours|Vérifier sources et pertinence|Noter les questions ouvertes",
+    "steps20": "Identifier le public|Vérifier démarrage et paquet|Prioriser les constats|Vérifier les changements autorisés",
+    "steps21": "Préciser la comparaison|Lire le vrai diff|Décrire l’effet utilisateur|Signaler les incertitudes",
+    "steps22": "Revoir la demande|Réutiliser les preuves|Noter les points ouverts|Rédiger la conclusion",
+    "steps23": "Définir le périmètre|Chercher les causes|Vérifier les conseils|Proposer une prévention",
     "stepNotes0": [
       "Expliquer la collection et ses skills.",
       "Distinguer les recettes selon leur usage.",
@@ -978,13 +1030,13 @@
       "Proposer des choix ou un nouveau projet.",
       "Vérifier l’association autorisée et les accès."
     ],
-    "stepNotes16": [
+    "stepNotes17": [
       "Fixer la base, la révision cible et le diff choisi.",
       "Lire ensemble le code modifié, ses appelants et le comportement prévu.",
       "Vérifier chaque constat avec un cas concret et une source.",
       "Rapporter les constats utiles par impact et signaler les lacunes."
     ],
-    "stepNotes15": [
+    "stepNotes16": [
       "Noter le comportement observable et les contrats publics.",
       "Choisir uniquement les couches inutiles ou doublons établis.",
       "Expliquer la plus petite réduction et ses risques.",
@@ -1009,13 +1061,15 @@
       "Vérifier les changements demandés."
     ],
     "steps1": "Clarifier le but|Vérifier l’avancement|Conseiller une approche|Indiquer la suite",
-    "steps23": "Préciser le constat|Consulter le projet|Évaluer la faisabilité|Proposer une suite",
-    "steps24": "Suivre le modèle|Vérifier le patch|Prendre des captures|Contrôler les données privées",
-    "steps25": "Vérifier l’intégration|Conserver le travail unique|Nettoyer les fichiers|Examiner le fork"
+    "steps24": "Préciser le constat|Consulter le projet|Évaluer la faisabilité|Proposer une suite",
+    "steps25": "Suivre le modèle|Vérifier le patch|Prendre des captures|Contrôler les données privées",
+    "steps27": "Vérifier l’intégration|Conserver le travail unique|Nettoyer les fichiers|Examiner le fork",
+    "steps15": "Décrire le symptôme|Noter l’environnement|Réduire les étapes|Vérifier la répétabilité",
+    "steps26": "Vérifier le dernier commit|Trier les retours|Tester les correctifs demandés|Préparer les réponses"
   },
   "es": {
     "name": "Español",
-    "tagline": "Veintiséis recetas para tus proyectos",
+    "tagline": "Veintiocho recetas para tus proyectos",
     "recipe": "Receta",
     "when": "Cuándo",
     "ingredients": "Ingredientes",
@@ -1030,12 +1084,12 @@
     "previous": "Receta anterior",
     "next": "Receta siguiente",
     "ingredientList": "Una idea|Contexto del proyecto|Preguntas abiertas|Restricciones",
-    "summaries": "Entender Cookbook y encontrar el skill adecuado.|Consejo y siguiente paso|Encontrar el chat, repositorio o archivo anterior correcto.|Asignar un chat al proyecto adecuado.|Clasificar correos u otros elementos.|Retomar un proyecto tras una pausa larga.|Recuperar objetivos, decisiones y estado.|Ordena la conversación y detecta temas para otros chats.|Haz las respuestas más fáciles de seguir y utilizar.|De la idea al primer paso verificable.|Completar un prompt iniciado según el contexto.|Encontrar juntos nombres Plain y Kitchen.|Llevar un objetivo hasta un resultado implementado y verificado.|Comprobar si el enfoque lleva al objetivo.|Reproducir un fallo actual y verificar una corrección concreta.|Simplificar un flujo concreto conservando su comportamiento.|Revisar un cambio para detectar defectos y regresiones concretos.|Revisar contenido sensible antes de compartir.|Delimitar cuestiones legales y barreras de uso.|Preparar un proyecto para su publicación.|Redactar cambios a partir de pruebas.|Cerrar el trabajo o preparar el relevo.|Aprender de los intentos anteriores.|Evaluar una contribución|Preparar un borrador local de PR|Limpiar tras una PR",
-    "whenList": "Al empezar o al buscar el flujo apropiado.|Cuando quieres una segunda opinión|No sabes dónde está el trabajo anterior o qué versión corresponde.|Un chat necesita un proyecto.|Una bandeja o colección necesita orden.|Cuando hace falta recordar objetivos, decisiones y estado actual.|Tras una pausa necesitas el contexto.|Una conversación se ha vuelto difícil de seguir.|Se pide un estilo centrado o adaptado al TDAH.|Una idea necesita un comienzo concreto.|Cuando falta el autocompletado o una idea queda incompleta.|Cuando un producto o skill necesita nombres adecuados.|Cuando quieras delegar un objetivo del proyecto y su implementación.|Quieres saber si el trabajo avanza.|Hay un fallo ahora; no es una retrospectiva del trabajo anterior.|Complejidad innecesaria en un área, sin reescribir el repositorio.|Revisión técnica del diff sin reparaciones automáticas.|Quieres compartir archivos o un repositorio.|Antes de publicar o ante una pregunta concreta.|Otros deben entender y usar tu proyecto.|Una versión o una etapa ha terminado.|Una etapa termina o necesita relevo.|Cuando se repiten errores o consejos sin aplicar.|Cuando detectas un problema al usar una herramienta|Cuando quieres que se pueda revisar tu contribución|Cuando la PR se integra, cierra o sustituye",
+    "summaries": "Entender Cookbook y encontrar el skill adecuado.|Consejo y siguiente paso|Encontrar el chat, repositorio o archivo anterior correcto.|Asignar un chat al proyecto adecuado.|Clasificar correos u otros elementos.|Retomar un proyecto tras una pausa larga.|Recuperar objetivos, decisiones y estado.|Ordena la conversación y detecta temas para otros chats.|Haz las respuestas más fáciles de seguir y utilizar.|De la idea al primer paso verificable.|Completar un prompt iniciado según el contexto.|Encontrar juntos nombres Plain y Kitchen.|Llevar un objetivo hasta un resultado implementado y verificado.|Comprobar si el enfoque lleva al objetivo.|Reproducir un fallo actual y verificar una corrección concreta.|Reproducir un fallo|Simplificar un flujo concreto conservando su comportamiento.|Revisar un cambio para detectar defectos y regresiones concretos.|Revisar contenido sensible antes de compartir.|Delimitar cuestiones legales y barreras de uso.|Preparar un proyecto para su publicación.|Redactar cambios a partir de pruebas.|Cerrar el trabajo o preparar el relevo.|Aprender de los intentos anteriores.|Evaluar una contribución|Preparar un borrador local de PR|Resolver comentarios de una PR|Limpiar tras una PR",
+    "whenList": "Al empezar o al buscar el flujo apropiado.|Cuando quieres una segunda opinión|No sabes dónde está el trabajo anterior o qué versión corresponde.|Un chat necesita un proyecto.|Una bandeja o colección necesita orden.|Cuando hace falta recordar objetivos, decisiones y estado actual.|Tras una pausa necesitas el contexto.|Una conversación se ha vuelto difícil de seguir.|Se pide un estilo centrado o adaptado al TDAH.|Una idea necesita un comienzo concreto.|Cuando falta el autocompletado o una idea queda incompleta.|Cuando un producto o skill necesita nombres adecuados.|Cuando quieras delegar un objetivo del proyecto y su implementación.|Quieres saber si el trabajo avanza.|Hay un fallo ahora; no es una retrospectiva del trabajo anterior.|Cuando conoces el síntoma pero faltan pasos fiables|Complejidad innecesaria en un área, sin reescribir el repositorio.|Revisión técnica del diff sin reparaciones automáticas.|Quieres compartir archivos o un repositorio.|Antes de publicar o ante una pregunta concreta.|Otros deben entender y usar tu proyecto.|Una versión o una etapa ha terminado.|Una etapa termina o necesita relevo.|Cuando se repiten errores o consejos sin aplicar.|Cuando detectas un problema al usar una herramienta|Cuando quieres que se pueda revisar tu contribución|Cuando una PR abierta recibe nuevos comentarios|Cuando la PR se integra, cierra o sustituye",
     "limitText": "Usar pruebas existentes. Mostrar límites; las acciones externas requieren autorización.",
     "languageNote": "Los comandos mantienen su idioma instalado.",
     "footer": "Preparar bien. Construir mejor.",
-    "intros": "Explicamos la colección según tu necesidad y mostramos el siguiente comando adecuado.|Consejo y siguiente paso|Confirmar fuente, equipo, fecha y versión; señalar ambigüedades.|Elegir un proyecto según el objetivo del chat.|Detectar acciones y ordenar si se solicita.|Las afirmaciones antiguas no son comprobaciones actuales; no continuar automáticamente.|Reconstruir el objetivo visible, las decisiones y el último estado probado.|Ve lo importante y separa el trabajo independiente.|Respuestas claras y un siguiente paso manejable.|Entender el objetivo y planificar un primer paso pequeño y verificable.|Solo borrador; sin ejecución ni integración nativa de Tab.|Las propuestas no cambian nombres ni garantizan disponibilidad.|Preservamos tu intención, definimos el nivel de calidad adecuado y ejecutamos el objetivo con autonomía. Después revisamos y mejoramos el resultado con pruebas concretas.|Revisar el enfoque según el encargo y las pruebas disponibles.|Repetir el fallo original y los casos relacionados. Indicar qué no se comprobó.|Volver a comprobar el comportamiento original y los llamadores afectados.|Cada hallazgo tiene un caso concreto, una ubicación válida y un impacto.|Revisar archivos autorizados sin revelar valores sensibles.|Examinar la barrera real y las fuentes pertinentes.|Revisar inicio, documentación y paquete para el público real.|Usar la comparación acordada y separar el trabajo sin confirmar.|Comparar encargo y resultados para un cierre o relevo claro.|No aplicar cambios ni reglas automáticamente.|Evaluar una contribución|Preparar un borrador local de PR|Limpiar tras una PR",
+    "intros": "Explicamos la colección según tu necesidad y mostramos el siguiente comando adecuado.|Consejo y siguiente paso|Confirmar fuente, equipo, fecha y versión; señalar ambigüedades.|Elegir un proyecto según el objetivo del chat.|Detectar acciones y ordenar si se solicita.|Las afirmaciones antiguas no son comprobaciones actuales; no continuar automáticamente.|Reconstruir el objetivo visible, las decisiones y el último estado probado.|Ve lo importante y separa el trabajo independiente.|Respuestas claras y un siguiente paso manejable.|Entender el objetivo y planificar un primer paso pequeño y verificable.|Solo borrador; sin ejecución ni integración nativa de Tab.|Las propuestas no cambian nombres ni garantizan disponibilidad.|Preservamos tu intención, definimos el nivel de calidad adecuado y ejecutamos el objetivo con autonomía. Después revisamos y mejoramos el resultado con pruebas concretas.|Revisar el enfoque según el encargo y las pruebas disponibles.|Repetir el fallo original y los casos relacionados. Indicar qué no se comprobó.|Reproducir un fallo|Volver a comprobar el comportamiento original y los llamadores afectados.|Cada hallazgo tiene un caso concreto, una ubicación válida y un impacto.|Revisar archivos autorizados sin revelar valores sensibles.|Examinar la barrera real y las fuentes pertinentes.|Revisar inicio, documentación y paquete para el público real.|Usar la comparación acordada y separar el trabajo sin confirmar.|Comparar encargo y resultados para un cierre o relevo claro.|No aplicar cambios ni reglas automáticamente.|Evaluar una contribución|Preparar un borrador local de PR|Resolver comentarios de una PR|Limpiar tras una PR",
     "stepNotes": [
       "Usar información disponible.",
       "Respetar las convenciones existentes.",
@@ -1060,6 +1114,7 @@
       "No concede permiso general para publicar ni realizar acciones externas; preguntar por las decisiones necesarias que falten.",
       "",
       "Investigar no autoriza cambios. Sin pruebas destructivas o en producción sin permiso.",
+      "Corregir y publicar por separado.",
       "Inspeccionar no autoriza cambios. Conservar contratos y seguridad.",
       "Revisar no autoriza cambios ni comentarios públicos.",
       "Sin garantía de seguridad; indicar cobertura incompleta.",
@@ -1070,6 +1125,7 @@
       "No aplicar cambios ni reglas automáticamente.",
       "Publicar requiere autorización.",
       "Push y subida requieren autorización.",
+      "Push y respuestas con autorización.",
       "Borrar el fork requiere permiso explícito."
     ],
     "ingredientLists": [
@@ -1164,6 +1220,12 @@
         "Caso de prueba seguro"
       ],
       [
+        "Observación",
+        "Versión",
+        "Datos de prueba",
+        "Acceso de prueba"
+      ],
+      [
         "Área elegida",
         "Contratos públicos",
         "Llamadores existentes",
@@ -1224,6 +1286,12 @@
         "Pruebas"
       ],
       [
+        "Enlace a la PR",
+        "Commit actual",
+        "Hilos de revisión",
+        "Resultados de CI"
+      ],
+      [
         "PR",
         "Rama de destino",
         "Worktrees",
@@ -1246,6 +1314,7 @@
       "Aportar pruebas de los resultados implementados y las comprobaciones superadas; indicar los límites pendientes.",
       "Progreso y obstáculos tienen pruebas.",
       "Repetir el fallo original y los casos relacionados. Indicar qué no se comprobó.",
+      "Distinguir los pasos verificados de las pruebas pendientes.",
       "Volver a comprobar el comportamiento original y los llamadores afectados.",
       "Cada hallazgo tiene un caso concreto, una ubicación válida y un impacto.",
       "Hallazgos ocultos; cobertura y lagunas indicadas.",
@@ -1256,6 +1325,7 @@
       "Aprender de los intentos anteriores.",
       "Se comprueban duplicados y reglas del proyecto.",
       "Se comprueban el borrador, los commits y las imágenes.",
+      "Comprobar hilos y CI para el commit actual.",
       "Se revisan otras contribuciones y dependencias."
     ],
     "appearance": "Apariencia",
@@ -1279,14 +1349,14 @@
     "steps12": "Aclarar objetivo y límites|Definir la calidad esperada|Implementar y verificar|Evaluar y mejorar",
     "steps13": "Comparar con el objetivo|Examinar pruebas|Identificar obstáculos|Recomendar el siguiente paso",
     "steps14": "Reproducir|Seguir el flujo|Probar hipótesis|Verificar la corrección",
-    "steps15": "Definir comportamiento|Comprobar redundancia|Elegir algo menor|Verificar comportamiento",
-    "steps16": "Delimitar el cambio|Seguir contratos|Verificar hallazgos|Ordenar por impacto",
-    "steps17": "Definir el alcance|Revisar archivos e historial|Ocultar datos sensibles|Indicar la cobertura",
-    "steps18": "Precisar la pregunta|Examinar el recorrido|Verificar fuentes y aplicación|Anotar dudas",
-    "steps19": "Identificar el público|Revisar inicio y paquete|Priorizar hallazgos|Verificar mejoras autorizadas",
-    "steps20": "Aclarar la comparación|Leer el diff real|Describir el efecto|Marcar lo no verificado",
-    "steps21": "Revisar el encargo|Reutilizar pruebas|Anotar pendientes|Escribir cierre o relevo",
-    "steps22": "Definir alcance|Buscar causas|Revisar recomendaciones|Proponer prevención",
+    "steps16": "Definir comportamiento|Comprobar redundancia|Elegir algo menor|Verificar comportamiento",
+    "steps17": "Delimitar el cambio|Seguir contratos|Verificar hallazgos|Ordenar por impacto",
+    "steps18": "Definir el alcance|Revisar archivos e historial|Ocultar datos sensibles|Indicar la cobertura",
+    "steps19": "Precisar la pregunta|Examinar el recorrido|Verificar fuentes y aplicación|Anotar dudas",
+    "steps20": "Identificar el público|Revisar inicio y paquete|Priorizar hallazgos|Verificar mejoras autorizadas",
+    "steps21": "Aclarar la comparación|Leer el diff real|Describir el efecto|Marcar lo no verificado",
+    "steps22": "Revisar el encargo|Reutilizar pruebas|Anotar pendientes|Escribir cierre o relevo",
+    "steps23": "Definir alcance|Buscar causas|Revisar recomendaciones|Proponer prevención",
     "stepNotes0": [
       "Explicar la colección y sus skills.",
       "Distinguir recetas similares según su uso.",
@@ -1316,13 +1386,13 @@
       "Propón opciones o un proyecto nuevo.",
       "Verifica la asignación autorizada y el acceso."
     ],
-    "stepNotes16": [
+    "stepNotes17": [
       "Fijar la base, revisión objetivo y diff elegido.",
       "Leer juntos el código modificado, sus llamadores y el comportamiento previsto.",
       "Verificar cada hallazgo con un caso concreto y su fuente.",
       "Informar hallazgos útiles por impacto e indicar lagunas."
     ],
-    "stepNotes15": [
+    "stepNotes16": [
       "Anotar el comportamiento observable y los contratos públicos.",
       "Elegir solo capas innecesarias o duplicaciones demostradas.",
       "Explicar la reducción más pequeña y sus riesgos.",
@@ -1347,13 +1417,15 @@
       "Verificar los cambios solicitados."
     ],
     "steps1": "Aclarar el objetivo|Revisar el avance|Recomendar un enfoque|Indicar el siguiente paso",
-    "steps23": "Precisar lo observado|Consultar el proyecto|Evaluar la viabilidad|Recomendar un camino",
-    "steps24": "Seguir la plantilla|Verificar el parche|Tomar capturas|Revisar datos privados",
-    "steps25": "Verificar la integración|Conservar trabajo único|Limpiar artefactos|Revisar el fork"
+    "steps24": "Precisar lo observado|Consultar el proyecto|Evaluar la viabilidad|Recomendar un camino",
+    "steps25": "Seguir la plantilla|Verificar el parche|Tomar capturas|Revisar datos privados",
+    "steps27": "Verificar la integración|Conservar trabajo único|Limpiar artefactos|Revisar el fork",
+    "steps15": "Describir el síntoma|Registrar el entorno|Reducir los pasos|Comprobar la repetición",
+    "steps26": "Verificar el commit actual|Ordenar los comentarios|Probar las correcciones solicitadas|Redactar respuestas"
   },
   "pt-BR": {
     "name": "Português (Brasil)",
-    "tagline": "Vinte e seis receitas para seus projetos",
+    "tagline": "Vinte e oito receitas para seus projetos",
     "recipe": "Receita",
     "when": "Quando",
     "ingredients": "Ingredientes",
@@ -1368,12 +1440,12 @@
     "previous": "Receita anterior",
     "next": "Próxima receita",
     "ingredientList": "Uma ideia|Contexto do projeto|Questões abertas|Restrições",
-    "summaries": "Entender Cookbook e encontrar o skill certo.|Conselho e próximo passo|Encontrar a conversa, o repositório ou o artefato anterior correto.|Atribuir uma conversa ao projeto adequado.|Organizar e-mails ou outros itens recebidos.|Retomar um projeto após uma pausa longa.|Recuperar objetivos, decisões e situação.|Organize o chat e encontre temas para conversas separadas.|Torne as respostas mais fáceis de acompanhar e usar.|Da ideia ao primeiro passo verificável.|Completar um prompt iniciado com contexto.|Encontrar nomes Plain e Kitchen juntos.|Levar um objetivo até um resultado implementado e verificado.|Verificar se a abordagem leva ao objetivo.|Reproduzir uma falha atual e verificar uma correção pontual.|Simplificar um fluxo escolhido preservando o comportamento.|Revisar uma alteração em busca de defeitos e regressões concretos.|Revisar conteúdo sensível antes de compartilhar.|Delimitar questões legais e barreiras de uso.|Preparar um projeto para publicação.|Escrever notas com base em mudanças comprovadas.|Encerrar o trabalho ou preparar a passagem.|Aprender com tentativas anteriores.|Avaliar uma contribuição|Preparar um rascunho local de PR|Limpar depois de um PR",
-    "whenList": "Ao começar ou procurar o fluxo adequado.|Quando você quer uma segunda opinião|A localização ou versão correta do trabalho anterior é desconhecida.|Uma conversa precisa de um projeto.|Uma caixa ou coleção precisa de organização.|Quando objetivos, decisões e estado atual precisam ser lembrados.|Após uma pausa, falta contexto.|Uma conversa ficou difícil de acompanhar.|A pessoa pede um estilo focado ou adequado ao TDAH.|Uma ideia precisa de um começo concreto.|Quando o preenchimento automático falta ou uma ideia está incompleta.|Quando um produto ou skill precisa de nomes adequados.|Quando você quiser delegar um objetivo do projeto e sua implementação.|Você quer saber se o trabalho avança.|Uma falha ocorre agora; não é uma retrospectiva do trabalho anterior.|Complexidade desnecessária em uma área, sem reescrever o repositório.|Revisão técnica do diff sem reparos automáticos.|Você quer compartilhar arquivos ou um repositório.|Antes de publicar ou para uma questão específica.|Outros precisam entender e usar seu projeto.|Uma versão ou etapa foi concluída.|Uma etapa termina ou precisa ser transferida.|Quando falhas ou recomendações sem conclusão se repetem.|Quando você encontra um problema usando uma ferramenta|Quando você prepara a contribuição para revisão|Quando o PR é integrado, fechado ou substituído",
+    "summaries": "Entender Cookbook e encontrar o skill certo.|Conselho e próximo passo|Encontrar a conversa, o repositório ou o artefato anterior correto.|Atribuir uma conversa ao projeto adequado.|Organizar e-mails ou outros itens recebidos.|Retomar um projeto após uma pausa longa.|Recuperar objetivos, decisões e situação.|Organize o chat e encontre temas para conversas separadas.|Torne as respostas mais fáceis de acompanhar e usar.|Da ideia ao primeiro passo verificável.|Completar um prompt iniciado com contexto.|Encontrar nomes Plain e Kitchen juntos.|Levar um objetivo até um resultado implementado e verificado.|Verificar se a abordagem leva ao objetivo.|Reproduzir uma falha atual e verificar uma correção pontual.|Reproduzir um bug|Simplificar um fluxo escolhido preservando o comportamento.|Revisar uma alteração em busca de defeitos e regressões concretos.|Revisar conteúdo sensível antes de compartilhar.|Delimitar questões legais e barreiras de uso.|Preparar um projeto para publicação.|Escrever notas com base em mudanças comprovadas.|Encerrar o trabalho ou preparar a passagem.|Aprender com tentativas anteriores.|Avaliar uma contribuição|Preparar um rascunho local de PR|Tratar feedback de um PR|Limpar depois de um PR",
+    "whenList": "Ao começar ou procurar o fluxo adequado.|Quando você quer uma segunda opinião|A localização ou versão correta do trabalho anterior é desconhecida.|Uma conversa precisa de um projeto.|Uma caixa ou coleção precisa de organização.|Quando objetivos, decisões e estado atual precisam ser lembrados.|Após uma pausa, falta contexto.|Uma conversa ficou difícil de acompanhar.|A pessoa pede um estilo focado ou adequado ao TDAH.|Uma ideia precisa de um começo concreto.|Quando o preenchimento automático falta ou uma ideia está incompleta.|Quando um produto ou skill precisa de nomes adequados.|Quando você quiser delegar um objetivo do projeto e sua implementação.|Você quer saber se o trabalho avança.|Uma falha ocorre agora; não é uma retrospectiva do trabalho anterior.|Quando você conhece o sintoma mas não os passos|Complexidade desnecessária em uma área, sem reescrever o repositório.|Revisão técnica do diff sem reparos automáticos.|Você quer compartilhar arquivos ou um repositório.|Antes de publicar ou para uma questão específica.|Outros precisam entender e usar seu projeto.|Uma versão ou etapa foi concluída.|Uma etapa termina ou precisa ser transferida.|Quando falhas ou recomendações sem conclusão se repetem.|Quando você encontra um problema usando uma ferramenta|Quando você prepara a contribuição para revisão|Quando um PR aberto recebe novos comentários|Quando o PR é integrado, fechado ou substituído",
     "limitText": "Usar evidências existentes. Mostrar limites; ações externas exigem autorização.",
     "languageNote": "Os comandos mantêm o idioma instalado.",
     "footer": "Preparar bem. Construir melhor.",
-    "intros": "Explicamos a coleção conforme sua necessidade e mostramos um comando adequado.|Conselho e próximo passo|Confirmar fonte, máquina, data e versão; indicar ambiguidades.|Escolher um projeto pelo objetivo da conversa.|Identificar ações e ordenar quando solicitado.|Afirmações antigas não são verificações atuais; não retomar automaticamente.|Reconstruir o objetivo visível, decisões e o último estado comprovado.|Veja o essencial e separe trabalhos independentes.|Respostas claras e um próximo passo acessível.|Entender o objetivo e planejar um primeiro passo pequeno e verificável.|Somente rascunho; sem execução ou integração nativa com Tab.|As propostas não renomeiam nada nem garantem disponibilidade.|Preservamos sua intenção, definimos o nível de qualidade adequado e executamos o objetivo com autonomia. Depois avaliamos e melhoramos o resultado com evidências concretas.|Revisar a abordagem conforme o pedido e as evidências existentes.|Repetir a falha original e casos próximos. Indicar verificações ausentes.|Verificar novamente o comportamento original e os chamadores afetados.|Cada achado tem um caso concreto, localização válida e impacto.|Revisar arquivos autorizados sem expor valores sensíveis.|Examinar a barreira real e as fontes relevantes.|Revisar início, documentação e pacote para o público real.|Usar a comparação acordada e separar trabalho não commitado.|Comparar pedido e resultados para uma conclusão ou passagem clara.|Não aplicar correções ou regras automaticamente.|Avaliar uma contribuição|Preparar um rascunho local de PR|Limpar depois de um PR",
+    "intros": "Explicamos a coleção conforme sua necessidade e mostramos um comando adequado.|Conselho e próximo passo|Confirmar fonte, máquina, data e versão; indicar ambiguidades.|Escolher um projeto pelo objetivo da conversa.|Identificar ações e ordenar quando solicitado.|Afirmações antigas não são verificações atuais; não retomar automaticamente.|Reconstruir o objetivo visível, decisões e o último estado comprovado.|Veja o essencial e separe trabalhos independentes.|Respostas claras e um próximo passo acessível.|Entender o objetivo e planejar um primeiro passo pequeno e verificável.|Somente rascunho; sem execução ou integração nativa com Tab.|As propostas não renomeiam nada nem garantem disponibilidade.|Preservamos sua intenção, definimos o nível de qualidade adequado e executamos o objetivo com autonomia. Depois avaliamos e melhoramos o resultado com evidências concretas.|Revisar a abordagem conforme o pedido e as evidências existentes.|Repetir a falha original e casos próximos. Indicar verificações ausentes.|Reproduzir um bug|Verificar novamente o comportamento original e os chamadores afetados.|Cada achado tem um caso concreto, localização válida e impacto.|Revisar arquivos autorizados sem expor valores sensíveis.|Examinar a barreira real e as fontes relevantes.|Revisar início, documentação e pacote para o público real.|Usar a comparação acordada e separar trabalho não commitado.|Comparar pedido e resultados para uma conclusão ou passagem clara.|Não aplicar correções ou regras automaticamente.|Avaliar uma contribuição|Preparar um rascunho local de PR|Tratar feedback de um PR|Limpar depois de um PR",
     "stepNotes": [
       "Usar informações disponíveis.",
       "Respeitar convenções existentes.",
@@ -1398,6 +1470,7 @@
       "Não concede autorização geral para publicar nem realizar ações externas; perguntar pelas decisões necessárias que faltarem.",
       "",
       "Investigar não autoriza alterações. Sem testes destrutivos ou em produção sem aprovação.",
+      "Correção e publicação sob solicitação.",
       "Inspeção sozinha não autoriza alterações. Preservar contratos e segurança.",
       "A revisão sozinha não autoriza alterações nem comentários públicos.",
       "Sem garantia de segurança; informar cobertura incompleta.",
@@ -1408,6 +1481,7 @@
       "Não aplicar correções ou regras automaticamente.",
       "Publicar requer autorização.",
       "Push e upload exigem autorização.",
+      "Push e respostas exigem autorização.",
       "Excluir o fork exige autorização explícita."
     ],
     "ingredientLists": [
@@ -1502,6 +1576,12 @@
         "Caso de teste seguro"
       ],
       [
+        "Observação",
+        "Versão",
+        "Dados de teste",
+        "Acesso de teste"
+      ],
+      [
         "Escopo escolhido",
         "Contratos públicos",
         "Chamadores existentes",
@@ -1562,6 +1642,12 @@
         "Resultados de testes"
       ],
       [
+        "Link do PR",
+        "Commit atual",
+        "Discussões da revisão",
+        "Resultados de CI"
+      ],
+      [
         "PR",
         "Branch de destino",
         "Worktrees",
@@ -1584,6 +1670,7 @@
       "Comprovar resultados implementados e verificações aprovadas; indicar os limites ainda existentes.",
       "Progresso e obstáculos têm evidências.",
       "Repetir a falha original e casos próximos. Indicar verificações ausentes.",
+      "Separe passos confirmados e testes pendentes.",
       "Verificar novamente o comportamento original e os chamadores afetados.",
       "Cada achado tem um caso concreto, localização válida e impacto.",
       "Dados sensíveis ocultos; cobertura e lacunas informadas.",
@@ -1594,6 +1681,7 @@
       "Aprender com tentativas anteriores.",
       "Verifique duplicatas e regras do projeto.",
       "O rascunho, os commits e as imagens são revisados.",
+      "Confira threads e CI para o commit atual.",
       "Verifique outras contribuições e dependências."
     ],
     "appearance": "Aparência",
@@ -1617,14 +1705,14 @@
     "steps12": "Esclarecer objetivo e limites|Definir a qualidade esperada|Implementar e verificar|Avaliar e melhorar",
     "steps13": "Comparar com o objetivo|Examinar evidências|Identificar obstáculos|Recomendar o próximo passo",
     "steps14": "Reproduzir|Seguir o fluxo|Testar hipóteses|Verificar a correção",
-    "steps15": "Definir comportamento|Verificar redundância|Escolher algo menor|Validar comportamento",
-    "steps16": "Delimitar a alteração|Seguir contratos|Verificar achados|Ordenar por impacto",
-    "steps17": "Definir o escopo|Revisar arquivos e histórico|Ocultar dados sensíveis|Informar a cobertura",
-    "steps18": "Precisar a questão|Examinar o percurso|Verificar fontes e aplicação|Registrar questões abertas",
-    "steps19": "Identificar o público|Revisar início e pacote|Priorizar resultados|Verificar melhorias autorizadas",
-    "steps20": "Definir a comparação|Ler o diff real|Descrever o impacto|Marcar o não verificado",
-    "steps21": "Rever o pedido|Reutilizar evidências|Registrar pendências|Escrever conclusão ou passagem",
-    "steps22": "Definir escopo|Encontrar causas|Revisar recomendações|Sugerir prevenção",
+    "steps16": "Definir comportamento|Verificar redundância|Escolher algo menor|Validar comportamento",
+    "steps17": "Delimitar a alteração|Seguir contratos|Verificar achados|Ordenar por impacto",
+    "steps18": "Definir o escopo|Revisar arquivos e histórico|Ocultar dados sensíveis|Informar a cobertura",
+    "steps19": "Precisar a questão|Examinar o percurso|Verificar fontes e aplicação|Registrar questões abertas",
+    "steps20": "Identificar o público|Revisar início e pacote|Priorizar resultados|Verificar melhorias autorizadas",
+    "steps21": "Definir a comparação|Ler o diff real|Descrever o impacto|Marcar o não verificado",
+    "steps22": "Rever o pedido|Reutilizar evidências|Registrar pendências|Escrever conclusão ou passagem",
+    "steps23": "Definir escopo|Encontrar causas|Revisar recomendações|Sugerir prevenção",
     "stepNotes0": [
       "Explicar a coleção e seus skills.",
       "Distinguir receitas pelo momento de uso.",
@@ -1654,13 +1742,13 @@
       "Sugira opções ou um novo projeto.",
       "Verifique a associação autorizada e o acesso."
     ],
-    "stepNotes16": [
+    "stepNotes17": [
       "Fixar base, revisão de destino e diff escolhido.",
       "Ler juntos o código alterado, seus chamadores e o comportamento esperado.",
       "Verificar cada achado com um caso concreto e sua fonte.",
       "Relatar achados úteis por impacto e indicar lacunas."
     ],
-    "stepNotes15": [
+    "stepNotes16": [
       "Registrar o comportamento observável e contratos públicos.",
       "Escolher apenas camadas desnecessárias ou duplicações comprovadas.",
       "Explicar a menor redução e seus riscos.",
@@ -1685,13 +1773,15 @@
       "Verifique as alterações solicitadas."
     ],
     "steps1": "Esclarecer o objetivo|Verificar o progresso|Sugerir um caminho|Indicar o próximo passo",
-    "steps23": "Descrever a observação|Consultar o projeto|Avaliar a viabilidade|Recomendar uma ação",
-    "steps24": "Seguir o modelo|Verificar o patch|Fazer capturas|Conferir dados privados",
-    "steps25": "Verificar a integração|Preservar trabalho único|Limpar artefatos|Avaliar o fork"
+    "steps24": "Descrever a observação|Consultar o projeto|Avaliar a viabilidade|Recomendar uma ação",
+    "steps25": "Seguir o modelo|Verificar o patch|Fazer capturas|Conferir dados privados",
+    "steps27": "Verificar a integração|Preservar trabalho único|Limpar artefatos|Avaliar o fork",
+    "steps15": "Descrever o sintoma|Registrar o ambiente|Reduzir os passos|Verificar a repetição",
+    "steps26": "Conferir o commit atual|Classificar comentários|Testar correções solicitadas|Redigir respostas"
   },
   "it": {
     "name": "Italiano",
-    "tagline": "Ventisei ricette per i tuoi progetti",
+    "tagline": "Ventotto ricette per i tuoi progetti",
     "recipe": "Ricetta",
     "when": "Quando",
     "ingredients": "Ingredienti",
@@ -1706,12 +1796,12 @@
     "previous": "Ricetta precedente",
     "next": "Ricetta successiva",
     "ingredientList": "Un’idea|Contesto del progetto|Domande aperte|Vincoli",
-    "summaries": "Capire Cookbook e trovare lo skill adatto.|Consiglio e prossimo passo|Ritrovare la conversazione, il repository o il file corretto.|Assegnare una chat al progetto adatto.|Ordinare email o altri elementi ricevuti.|Riprendere un progetto dopo una lunga pausa.|Ritrovare obiettivi, decisioni e stato.|Riordina la chat e individua temi da separare.|Rendi le risposte più facili da seguire e usare.|Dall’idea al primo passo verificabile.|Completare un prompt iniziato usando il contesto.|Trovare insieme nomi Plain e Kitchen.|Portare un obiettivo fino a un risultato realizzato e verificato.|Verificare se il metodo porta all’obiettivo.|Riprodurre un errore attuale e verificare una correzione mirata.|Semplificare un flusso mirato preservandone il comportamento.|Esaminare una modifica per difetti e regressioni concreti.|Esaminare dati sensibili prima di condividere.|Delimitare domande legali e ostacoli d’uso.|Preparare un progetto alla pubblicazione.|Scrivere note da modifiche documentate.|Concludere o preparare una consegna.|Imparare dai tentativi precedenti.|Valutare un contributo|Preparare una bozza locale di PR|Riordinare dopo una PR",
-    "whenList": "Per iniziare o scegliere il processo giusto.|Quando vuoi un secondo parere|Non è chiaro dove sia il lavoro precedente o quale versione serva.|Una chat richiede un progetto.|Una casella o raccolta richiede ordine.|Quando occorre ricordare obiettivi, decisioni e stato attuale.|Dopo una pausa manca il contesto.|Una conversazione è diventata difficile da seguire.|Si richiede uno stile concentrato o adatto all’ADHD.|Un’idea richiede un inizio concreto.|Quando manca il completamento automatico o un pensiero è incompleto.|Quando un prodotto o skill necessita di nomi adatti.|Quando vuoi delegare un obiettivo del progetto e la sua realizzazione.|Vuoi sapere se il lavoro avanza.|Un errore si verifica ora; non è una retrospettiva sul lavoro passato.|Complessità inutile in una parte scelta, senza riscritture generali.|Revisione tecnica del diff senza correzioni automatiche.|Vuoi condividere file o un repository.|Prima del rilascio o per una domanda precisa.|Altri devono capire e usare il progetto.|Una versione o fase è terminata.|Una fase termina o richiede una consegna.|Quando si ripetono errori o consigli rimasti in sospeso.|Quando noti un problema usando uno strumento|Quando prepari il contributo per la revisione|Quando la PR è integrata, chiusa o sostituita",
+    "summaries": "Capire Cookbook e trovare lo skill adatto.|Consiglio e prossimo passo|Ritrovare la conversazione, il repository o il file corretto.|Assegnare una chat al progetto adatto.|Ordinare email o altri elementi ricevuti.|Riprendere un progetto dopo una lunga pausa.|Ritrovare obiettivi, decisioni e stato.|Riordina la chat e individua temi da separare.|Rendi le risposte più facili da seguire e usare.|Dall’idea al primo passo verificabile.|Completare un prompt iniziato usando il contesto.|Trovare insieme nomi Plain e Kitchen.|Portare un obiettivo fino a un risultato realizzato e verificato.|Verificare se il metodo porta all’obiettivo.|Riprodurre un errore attuale e verificare una correzione mirata.|Riprodurre un bug|Semplificare un flusso mirato preservandone il comportamento.|Esaminare una modifica per difetti e regressioni concreti.|Esaminare dati sensibili prima di condividere.|Delimitare domande legali e ostacoli d’uso.|Preparare un progetto alla pubblicazione.|Scrivere note da modifiche documentate.|Concludere o preparare una consegna.|Imparare dai tentativi precedenti.|Valutare un contributo|Preparare una bozza locale di PR|Gestire il feedback di una PR|Riordinare dopo una PR",
+    "whenList": "Per iniziare o scegliere il processo giusto.|Quando vuoi un secondo parere|Non è chiaro dove sia il lavoro precedente o quale versione serva.|Una chat richiede un progetto.|Una casella o raccolta richiede ordine.|Quando occorre ricordare obiettivi, decisioni e stato attuale.|Dopo una pausa manca il contesto.|Una conversazione è diventata difficile da seguire.|Si richiede uno stile concentrato o adatto all’ADHD.|Un’idea richiede un inizio concreto.|Quando manca il completamento automatico o un pensiero è incompleto.|Quando un prodotto o skill necessita di nomi adatti.|Quando vuoi delegare un obiettivo del progetto e la sua realizzazione.|Vuoi sapere se il lavoro avanza.|Un errore si verifica ora; non è una retrospettiva sul lavoro passato.|Quando conosci il sintomo ma mancano i passaggi|Complessità inutile in una parte scelta, senza riscritture generali.|Revisione tecnica del diff senza correzioni automatiche.|Vuoi condividere file o un repository.|Prima del rilascio o per una domanda precisa.|Altri devono capire e usare il progetto.|Una versione o fase è terminata.|Una fase termina o richiede una consegna.|Quando si ripetono errori o consigli rimasti in sospeso.|Quando noti un problema usando uno strumento|Quando prepari il contributo per la revisione|Quando una PR aperta riceve nuovi commenti|Quando la PR è integrata, chiusa o sostituita",
     "limitText": "Usare prove esistenti. Esporre i limiti; le azioni esterne richiedono autorizzazione.",
     "languageNote": "I comandi mantengono la lingua installata.",
     "footer": "Preparare bene. Costruire meglio.",
-    "intros": "Spieghiamo la raccolta secondo le tue esigenze e mostriamo un comando adatto.|Consiglio e prossimo passo|Confermare fonte, macchina, data e versione; indicare le ambiguità.|Scegliere un progetto in base allo scopo della chat.|Individuare le azioni e ordinare su richiesta.|Le vecchie affermazioni non sono verifiche attuali; non riprendere automaticamente.|Ricostruire obiettivo visibile, decisioni e ultimo stato documentato.|Mostra le priorità e separa il lavoro indipendente.|Risposte chiare e un prossimo passo accessibile.|Capire l’obiettivo e pianificare un primo passo piccolo e verificabile.|Solo bozza; nessuna esecuzione o integrazione Tab nativa.|Le proposte non rinominano nulla e non garantiscono disponibilità.|Preserviamo la tua intenzione, definiamo il livello di qualità adeguato e realizziamo l’obiettivo in autonomia. Poi esaminiamo e miglioriamo il risultato sulla base di prove concrete.|Esaminare il metodo rispetto alla richiesta e alle prove.|Riprovare il caso originale e quelli collegati. Indicare i controlli mancanti.|Ricontrollare il comportamento originale e i chiamanti coinvolti.|Ogni rilievo ha un caso concreto, una posizione valida e un impatto.|Esaminare file autorizzati senza esporre valori sensibili.|Esaminare l’ostacolo reale e le fonti pertinenti.|Verificare avvio, documentazione e pacchetto per il vero pubblico.|Usare il confronto concordato e separare il lavoro non committato.|Confrontare richiesta e risultati per una conclusione o consegna chiara.|Non applicare automaticamente correzioni o regole.|Valutare un contributo|Preparare una bozza locale di PR|Riordinare dopo una PR",
+    "intros": "Spieghiamo la raccolta secondo le tue esigenze e mostriamo un comando adatto.|Consiglio e prossimo passo|Confermare fonte, macchina, data e versione; indicare le ambiguità.|Scegliere un progetto in base allo scopo della chat.|Individuare le azioni e ordinare su richiesta.|Le vecchie affermazioni non sono verifiche attuali; non riprendere automaticamente.|Ricostruire obiettivo visibile, decisioni e ultimo stato documentato.|Mostra le priorità e separa il lavoro indipendente.|Risposte chiare e un prossimo passo accessibile.|Capire l’obiettivo e pianificare un primo passo piccolo e verificabile.|Solo bozza; nessuna esecuzione o integrazione Tab nativa.|Le proposte non rinominano nulla e non garantiscono disponibilità.|Preserviamo la tua intenzione, definiamo il livello di qualità adeguato e realizziamo l’obiettivo in autonomia. Poi esaminiamo e miglioriamo il risultato sulla base di prove concrete.|Esaminare il metodo rispetto alla richiesta e alle prove.|Riprovare il caso originale e quelli collegati. Indicare i controlli mancanti.|Riprodurre un bug|Ricontrollare il comportamento originale e i chiamanti coinvolti.|Ogni rilievo ha un caso concreto, una posizione valida e un impatto.|Esaminare file autorizzati senza esporre valori sensibili.|Esaminare l’ostacolo reale e le fonti pertinenti.|Verificare avvio, documentazione e pacchetto per il vero pubblico.|Usare il confronto concordato e separare il lavoro non committato.|Confrontare richiesta e risultati per una conclusione o consegna chiara.|Non applicare automaticamente correzioni o regole.|Valutare un contributo|Preparare una bozza locale di PR|Gestire il feedback di una PR|Riordinare dopo una PR",
     "stepNotes": [
       "Usare informazioni disponibili.",
       "Rispettare le convenzioni esistenti.",
@@ -1736,6 +1826,7 @@
       "Nessun permesso generale di pubblicare o compiere azioni esterne; chiedere le decisioni necessarie mancanti.",
       "",
       "La sola indagine non autorizza modifiche. Nessun test distruttivo o in produzione senza consenso.",
+      "Correzione e pubblicazione su richiesta.",
       "La sola ispezione non autorizza modifiche. Preservare contratti e sicurezza.",
       "La sola revisione non autorizza modifiche o commenti pubblici.",
       "Nessuna garanzia di sicurezza; indicare copertura incompleta.",
@@ -1746,6 +1837,7 @@
       "Non applicare automaticamente correzioni o regole.",
       "Pubblicare richiede autorizzazione.",
       "Push e caricamento richiedono autorizzazione.",
+      "Push e risposte previa autorizzazione.",
       "Eliminare il fork richiede un’autorizzazione esplicita."
     ],
     "ingredientLists": [
@@ -1840,6 +1932,12 @@
         "Caso di test sicuro"
       ],
       [
+        "Osservazione",
+        "Versione",
+        "Dati di test",
+        "Accesso di test"
+      ],
+      [
         "Ambito scelto",
         "Contratti pubblici",
         "Chiamanti esistenti",
@@ -1900,6 +1998,12 @@
         "Risultati dei test"
       ],
       [
+        "Link alla PR",
+        "Commit corrente",
+        "Thread di revisione",
+        "Risultati CI"
+      ],
+      [
         "PR",
         "Branch di destinazione",
         "Worktree",
@@ -1922,6 +2026,7 @@
       "Documentare i risultati realizzati e le verifiche superate; indicare i limiti ancora aperti.",
       "Progresso e ostacoli sono documentati.",
       "Riprovare il caso originale e quelli collegati. Indicare i controlli mancanti.",
+      "Distingui i passaggi verificati dalle prove aperte.",
       "Ricontrollare il comportamento originale e i chiamanti coinvolti.",
       "Ogni rilievo ha un caso concreto, una posizione valida e un impatto.",
       "Dati sensibili oscurati; copertura e lacune indicate.",
@@ -1932,6 +2037,7 @@
       "Imparare dai tentativi precedenti.",
       "Controlla duplicati e regole del progetto.",
       "Bozza, commit e immagini vengono controllati.",
+      "Verifica thread e CI per il commit corrente.",
       "Verifica gli altri contributi e le dipendenze."
     ],
     "appearance": "Aspetto",
@@ -1955,14 +2061,14 @@
     "steps12": "Chiarire obiettivo e limiti|Definire la qualità attesa|Realizzare e verificare|Valutare e migliorare",
     "steps13": "Confrontare l’obiettivo|Esaminare le prove|Individuare ostacoli|Consigliare il passo successivo",
     "steps14": "Riprodurre|Seguire il flusso|Verificare le ipotesi|Controllare la correzione",
-    "steps15": "Definire il comportamento|Verificare ridondanze|Scegliere meno|Verificare il risultato",
-    "steps16": "Delimitare la modifica|Seguire i contratti|Verificare i risultati|Ordinare per impatto",
-    "steps17": "Definire l’ambito|Esaminare file e cronologia|Oscurare dati sensibili|Indicare la copertura",
-    "steps18": "Precisare la domanda|Esaminare il percorso|Verificare fonti e applicabilità|Annotare le domande",
-    "steps19": "Individuare il pubblico|Controllare avvio e pacchetto|Ordinare i risultati|Verificare migliorie autorizzate",
-    "steps20": "Chiarire il confronto|Leggere il diff reale|Descrivere l’effetto|Segnalare ciò che manca",
-    "steps21": "Rivedere la richiesta|Riutilizzare le prove|Annotare punti aperti|Scrivere la conclusione",
-    "steps22": "Definire l’ambito|Cercare le cause|Verificare i consigli|Proporre prevenzione",
+    "steps16": "Definire il comportamento|Verificare ridondanze|Scegliere meno|Verificare il risultato",
+    "steps17": "Delimitare la modifica|Seguire i contratti|Verificare i risultati|Ordinare per impatto",
+    "steps18": "Definire l’ambito|Esaminare file e cronologia|Oscurare dati sensibili|Indicare la copertura",
+    "steps19": "Precisare la domanda|Esaminare il percorso|Verificare fonti e applicabilità|Annotare le domande",
+    "steps20": "Individuare il pubblico|Controllare avvio e pacchetto|Ordinare i risultati|Verificare migliorie autorizzate",
+    "steps21": "Chiarire il confronto|Leggere il diff reale|Descrivere l’effetto|Segnalare ciò che manca",
+    "steps22": "Rivedere la richiesta|Riutilizzare le prove|Annotare punti aperti|Scrivere la conclusione",
+    "steps23": "Definire l’ambito|Cercare le cause|Verificare i consigli|Proporre prevenzione",
     "stepNotes0": [
       "Spiegare la raccolta e i suoi skill.",
       "Distinguere ricette simili in base all’uso.",
@@ -1992,13 +2098,13 @@
       "Proponi alternative o un nuovo progetto.",
       "Verifica l’assegnazione autorizzata e l’accesso."
     ],
-    "stepNotes16": [
+    "stepNotes17": [
       "Fissare base, revisione di destinazione e diff scelto.",
       "Leggere insieme codice modificato, chiamanti e comportamento previsto.",
       "Verificare ogni rilievo con un caso concreto e la fonte.",
       "Riportare rilievi utili per impatto e indicare le lacune."
     ],
-    "stepNotes15": [
+    "stepNotes16": [
       "Annotare il comportamento osservabile e i contratti pubblici.",
       "Scegliere solo livelli inutili o duplicazioni dimostrate.",
       "Spiegare la riduzione minima e i rischi.",
@@ -2023,13 +2129,15 @@
       "Verifica le modifiche richieste."
     ],
     "steps1": "Chiarire l’obiettivo|Verificare lo stato|Suggerire un approccio|Indicare il seguito",
-    "steps23": "Precisare il problema|Consultare il progetto|Valutare la fattibilità|Proporre il seguito",
-    "steps24": "Seguire il modello|Verificare la patch|Acquisire schermate|Controllare i dati privati",
-    "steps25": "Verificare l’integrazione|Preservare il lavoro originale|Rimuovere gli artefatti|Valutare il fork"
+    "steps24": "Precisare il problema|Consultare il progetto|Valutare la fattibilità|Proporre il seguito",
+    "steps25": "Seguire il modello|Verificare la patch|Acquisire schermate|Controllare i dati privati",
+    "steps27": "Verificare l’integrazione|Preservare il lavoro originale|Rimuovere gli artefatti|Valutare il fork",
+    "steps15": "Descrivere il sintomo|Registrare l’ambiente|Ridurre i passaggi|Verificare la ripetibilità",
+    "steps26": "Verificare il commit corrente|Ordinare il feedback|Testare le correzioni richieste|Preparare le risposte"
   },
   "tr": {
     "name": "Türkçe",
-    "tagline": "Projeleriniz için yirmi altı tarif",
+    "tagline": "Projeleriniz için yirmi sekiz tarif",
     "recipe": "Tarif",
     "when": "Ne zaman",
     "ingredients": "Malzemeler",
@@ -2044,12 +2152,12 @@
     "previous": "Önceki tarif",
     "next": "Sonraki tarif",
     "ingredientList": "Bir fikir|Proje bağlamı|Açık sorular|Kısıtlar",
-    "summaries": "Cookbook’u anla ve doğru beceriyi bul.|Tavsiye ve sonraki adım|Önceki doğru sohbeti, depoyu veya çıktıyı bul.|Bir sohbeti uygun projeye ata.|E-postaları veya diğer öğeleri düzenle.|Uzun aradan sonra projeye geri dön.|Hedefleri, kararları ve durumu bul.|Sohbeti düzenle ve ayrı sohbetlere uygun konuları belirle.|Yanıtları odaklanmayı ve uygulamayı kolaylaştıracak şekilde düzenle.|Fikirden doğrulanabilir ilk adıma.|Başlanmış bir istemi bağlama göre tamamla.|Plain ve Kitchen adlarını birlikte bul.|Bir hedefi uygulanmış ve doğrulanmış bir sonuca ulaştır.|Yaklaşımın hedefe ulaşıp ulaşmadığını incele.|Mevcut bir hatayı yeniden üret ve hedefli düzeltmeyi doğrula.|Seçilen akışı davranışı koruyarak sadeleştir.|Bir değişikliği somut hatalar ve gerilemeler için incele.|Paylaşmadan önce hassas içeriği incele.|Hukuki soruları ve kullanım engellerini sınırla.|Projeyi yayımlanmaya hazırla.|Kanıtlanan değişikliklerden notlar yaz.|Çalışmayı tamamla veya devre hazırla.|Önceki denemelerden ders çıkar.|Bir katkıyı değerlendir|Yerel PR taslağı hazırla|PR sonrasında temizlik",
-    "whenList": "Yeni başlarken veya uygun iş akışını ararken.|Çalışırken ikinci bir görüş istediğinde|Önceki çalışmanın yeri veya doğru sürümü bilinmiyor.|Bir sohbet için proje gerekiyor.|Bir gelen kutusu veya koleksiyon düzen gerektiriyor.|Hedefler, kararlar ve güncel durum hatırlanmalıysa.|Aradan sonra bağlamı yeniden bulmalısın.|Bir sohbeti takip etmek zorlaştığında.|Odaklı veya DEHB dostu bir anlatım istendiğinde.|Bir fikir somut bir başlangıç gerektirir.|Otomatik tamamlama yoksa veya düşünce yarım kalmışsa.|Bir ürün veya beceriye uygun ad gerektiğinde.|Bir proje hedefini ve uygulamasını devretmek istediğinde.|İşin ilerleyip ilerlemediğini bilmek istiyorsun.|Hata şimdi oluşuyor; geçmiş çalışma örüntülerinin incelemesi değil.|Seçili alanda gereksiz karmaşıklık; tüm depoyu yeniden yazma değil.|Otomatik düzeltme olmadan teknik fark incelemesi.|Dosya veya depo paylaşmak istiyorsun.|Yayım öncesinde veya belirli bir soru için.|Başkaları projeyi anlayıp kullanabilmeli.|Bir sürüm veya aşama tamamlandı.|Bir aşama bitiyor veya devredilmeli.|Hatalar veya uygulanmayan öneriler tekrarlandığında.|Bir aracı kullanırken sorun fark ettiğinde|Katkıyı incelemeye hazırlarken|PR birleştirildiğinde, kapatıldığında veya değiştirildiğinde",
+    "summaries": "Cookbook’u anla ve doğru beceriyi bul.|Tavsiye ve sonraki adım|Önceki doğru sohbeti, depoyu veya çıktıyı bul.|Bir sohbeti uygun projeye ata.|E-postaları veya diğer öğeleri düzenle.|Uzun aradan sonra projeye geri dön.|Hedefleri, kararları ve durumu bul.|Sohbeti düzenle ve ayrı sohbetlere uygun konuları belirle.|Yanıtları odaklanmayı ve uygulamayı kolaylaştıracak şekilde düzenle.|Fikirden doğrulanabilir ilk adıma.|Başlanmış bir istemi bağlama göre tamamla.|Plain ve Kitchen adlarını birlikte bul.|Bir hedefi uygulanmış ve doğrulanmış bir sonuca ulaştır.|Yaklaşımın hedefe ulaşıp ulaşmadığını incele.|Mevcut bir hatayı yeniden üret ve hedefli düzeltmeyi doğrula.|Hatayı yeniden oluştur|Seçilen akışı davranışı koruyarak sadeleştir.|Bir değişikliği somut hatalar ve gerilemeler için incele.|Paylaşmadan önce hassas içeriği incele.|Hukuki soruları ve kullanım engellerini sınırla.|Projeyi yayımlanmaya hazırla.|Kanıtlanan değişikliklerden notlar yaz.|Çalışmayı tamamla veya devre hazırla.|Önceki denemelerden ders çıkar.|Bir katkıyı değerlendir|Yerel PR taslağı hazırla|PR geri bildirimini ele al|PR sonrasında temizlik",
+    "whenList": "Yeni başlarken veya uygun iş akışını ararken.|Çalışırken ikinci bir görüş istediğinde|Önceki çalışmanın yeri veya doğru sürümü bilinmiyor.|Bir sohbet için proje gerekiyor.|Bir gelen kutusu veya koleksiyon düzen gerektiriyor.|Hedefler, kararlar ve güncel durum hatırlanmalıysa.|Aradan sonra bağlamı yeniden bulmalısın.|Bir sohbeti takip etmek zorlaştığında.|Odaklı veya DEHB dostu bir anlatım istendiğinde.|Bir fikir somut bir başlangıç gerektirir.|Otomatik tamamlama yoksa veya düşünce yarım kalmışsa.|Bir ürün veya beceriye uygun ad gerektiğinde.|Bir proje hedefini ve uygulamasını devretmek istediğinde.|İşin ilerleyip ilerlemediğini bilmek istiyorsun.|Hata şimdi oluşuyor; geçmiş çalışma örüntülerinin incelemesi değil.|Belirti biliniyor ama adımlar net değilse|Seçili alanda gereksiz karmaşıklık; tüm depoyu yeniden yazma değil.|Otomatik düzeltme olmadan teknik fark incelemesi.|Dosya veya depo paylaşmak istiyorsun.|Yayım öncesinde veya belirli bir soru için.|Başkaları projeyi anlayıp kullanabilmeli.|Bir sürüm veya aşama tamamlandı.|Bir aşama bitiyor veya devredilmeli.|Hatalar veya uygulanmayan öneriler tekrarlandığında.|Bir aracı kullanırken sorun fark ettiğinde|Katkıyı incelemeye hazırlarken|Açık bir PR yeni geri bildirim aldığında|PR birleştirildiğinde, kapatıldığında veya değiştirildiğinde",
     "limitText": "Mevcut kanıtları kullan. Sınırları belirt; dış eylemler izin gerektirir.",
     "languageNote": "Beceri komutları kurulu dilde kalır.",
     "footer": "İyi hazırlan. Daha iyi geliştir.",
-    "intros": "Koleksiyonu ihtiyacına göre açıklayıp uygun bir komut gösteririz.|Tavsiye ve sonraki adım|Kaynağı, makineyi, tarihi ve sürümü doğrula; belirsizliği belirt.|Sohbetin amacına uygun projeyi seç.|Eylemleri belirle ve istenirse düzenle.|Eski iddialar güncel kontrol değildir; otomatik devam etme.|Görünen hedefi, kararları ve son kanıtlanmış durumu yeniden kur.|Önemli noktaları gör ve bağımsız işleri ayır.|Açık yanıtlar ve gerektiğinde küçük bir sonraki adım.|Hedefi anla ve küçük, doğrulanabilir ilk adımı planla.|Yalnızca taslak; çalıştırma veya yerel Tab entegrasyonu yok.|Öneriler adları değiştirmez veya kullanılabilirliği garanti etmez.|Amacını korur, uygun kalite ölçütlerini belirler ve hedefi bağımsız biçimde uygularız. Ardından sonucu somut kanıtlarla inceler ve iyileştiririz.|Yaklaşımı istek ve mevcut kanıtlara göre incele.|Asıl hatayı ve ilgili durumları tekrar sına. Eksik kontrolleri belirt.|Asıl davranışı ve etkilenen çağıranları yeniden denetle.|Her bulgunun somut koşulu, geçerli konumu ve etkisi vardır.|İzin verilen dosyaları hassas değerleri açıklamadan incele.|Gerçek kullanım engelini ve ilgili kaynakları incele.|Başlangıç, belgeler ve paketi gerçek kitle için incele.|Kararlaştırılan karşılaştırmayı kullan ve kaydedilmemiş işi ayır.|İstekle sonuçları karşılaştır, açık bir kapanış veya devir yaz.|Düzeltmeleri veya kuralları otomatik uygulama.|Bir katkıyı değerlendir|Yerel PR taslağı hazırla|PR sonrasında temizlik",
+    "intros": "Koleksiyonu ihtiyacına göre açıklayıp uygun bir komut gösteririz.|Tavsiye ve sonraki adım|Kaynağı, makineyi, tarihi ve sürümü doğrula; belirsizliği belirt.|Sohbetin amacına uygun projeyi seç.|Eylemleri belirle ve istenirse düzenle.|Eski iddialar güncel kontrol değildir; otomatik devam etme.|Görünen hedefi, kararları ve son kanıtlanmış durumu yeniden kur.|Önemli noktaları gör ve bağımsız işleri ayır.|Açık yanıtlar ve gerektiğinde küçük bir sonraki adım.|Hedefi anla ve küçük, doğrulanabilir ilk adımı planla.|Yalnızca taslak; çalıştırma veya yerel Tab entegrasyonu yok.|Öneriler adları değiştirmez veya kullanılabilirliği garanti etmez.|Amacını korur, uygun kalite ölçütlerini belirler ve hedefi bağımsız biçimde uygularız. Ardından sonucu somut kanıtlarla inceler ve iyileştiririz.|Yaklaşımı istek ve mevcut kanıtlara göre incele.|Asıl hatayı ve ilgili durumları tekrar sına. Eksik kontrolleri belirt.|Hatayı yeniden oluştur|Asıl davranışı ve etkilenen çağıranları yeniden denetle.|Her bulgunun somut koşulu, geçerli konumu ve etkisi vardır.|İzin verilen dosyaları hassas değerleri açıklamadan incele.|Gerçek kullanım engelini ve ilgili kaynakları incele.|Başlangıç, belgeler ve paketi gerçek kitle için incele.|Kararlaştırılan karşılaştırmayı kullan ve kaydedilmemiş işi ayır.|İstekle sonuçları karşılaştır, açık bir kapanış veya devir yaz.|Düzeltmeleri veya kuralları otomatik uygulama.|Bir katkıyı değerlendir|Yerel PR taslağı hazırla|PR geri bildirimini ele al|PR sonrasında temizlik",
     "stepNotes": [
       "Mevcut bilgiyi kullan.",
       "Var olan kurallara uy.",
@@ -2074,6 +2182,7 @@
       "Yayınlama veya dış işlemler için genel izin vermez; gerekli eksik kararları sor.",
       "",
       "Yalnızca araştırma, değişiklik izni vermez. Onaysız üretim veya yıkıcı test yapma.",
+      "Düzeltme ve yayımlama ayrıca istenir.",
       "Denetim tek başına değişiklik izni vermez. Sözleşmeleri ve güvenliği koru.",
       "İnceleme tek başına değişiklik veya açık yorum izni vermez.",
       "Güvenlik garantisi yok; eksik kapsamı açıkla.",
@@ -2084,6 +2193,7 @@
       "Düzeltmeleri veya kuralları otomatik uygulama.",
       "Yayımlamak için izin gerekir.",
       "Push ve yükleme için izin gerekir.",
+      "Push ve yanıt için yetki gerekir.",
       "Fork’u silmek açık izin gerektirir."
     ],
     "ingredientLists": [
@@ -2178,6 +2288,12 @@
         "Güvenli test durumu"
       ],
       [
+        "Gözlem",
+        "Sürüm",
+        "Test verileri",
+        "Test erişimi"
+      ],
+      [
         "Seçilen kapsam",
         "Açık sözleşmeler",
         "Mevcut çağıranlar",
@@ -2238,6 +2354,12 @@
         "Test sonuçları"
       ],
       [
+        "PR bağlantısı",
+        "Son commit",
+        "İnceleme dizileri",
+        "CI sonuçları"
+      ],
+      [
         "PR",
         "Hedef dal",
         "Worktree’ler",
@@ -2260,6 +2382,7 @@
       "Uygulanan sonuçları ve başarılı kontrolleri kanıtla; çözülmemiş sınırları belirt.",
       "İlerleme ve engeller kanıtlı.",
       "Asıl hatayı ve ilgili durumları tekrar sına. Eksik kontrolleri belirt.",
+      "Doğrulanan adımları ve açık testleri ayır.",
       "Asıl davranışı ve etkilenen çağıranları yeniden denetle.",
       "Her bulgunun somut koşulu, geçerli konumu ve etkisi vardır.",
       "Hassas değerler gizli; kapsam ve eksikler raporlanır.",
@@ -2270,6 +2393,7 @@
       "Önceki denemelerden ders çıkar.",
       "Mevcut kayıtlar ve proje kuralları incelenir.",
       "Taslak, commit’ler ve görseller kontrol edilir.",
+      "Dizileri ve CI sonuçlarını son commit ile eşleştir.",
       "Diğer katkılar ve bağımlılıklar kontrol edilir."
     ],
     "appearance": "Görünüm",
@@ -2293,14 +2417,14 @@
     "steps12": "Hedefi ve sınırları netleştir|Kalite ölçütlerini belirle|Uygula ve doğrula|Eleştirel değerlendir ve iyileştir",
     "steps13": "Hedefle karşılaştır|Kanıtları incele|Engelleri belirle|Sonraki adımı öner",
     "steps14": "Yeniden üret|Akışı izle|Hipotezleri sına|Düzeltmeyi doğrula",
-    "steps15": "Davranışı belirle|Fazlalığı denetle|Küçük çözüm seç|Davranışı doğrula",
-    "steps16": "Değişikliği belirle|Sözleşmeleri izle|Bulguları doğrula|Etkiye göre sırala",
-    "steps17": "Kapsamı belirle|Dosyaları ve geçmişi incele|Hassas veriyi gizle|Kapsam sınırlarını açıkla",
-    "steps18": "Soruyu daralt|Kullanıcı akışını incele|Kaynakları ve geçerliliği kontrol et|Açık soruları yaz",
-    "steps19": "Kitleyi belirle|Başlangıcı ve paketi incele|Bulguları sırala|İzinli iyileştirmeleri doğrula",
-    "steps20": "Karşılaştırmayı netleştir|Gerçek farkı oku|Kullanıcı etkisini açıkla|Doğrulanmayanı belirt",
-    "steps21": "İsteği kontrol et|Mevcut kanıtları kullan|Açık noktaları yaz|Kapanış veya devir yaz",
-    "steps22": "Kapsamı belirle|Nedenleri bul|Önerileri karşılaştır|Önlem öner",
+    "steps16": "Davranışı belirle|Fazlalığı denetle|Küçük çözüm seç|Davranışı doğrula",
+    "steps17": "Değişikliği belirle|Sözleşmeleri izle|Bulguları doğrula|Etkiye göre sırala",
+    "steps18": "Kapsamı belirle|Dosyaları ve geçmişi incele|Hassas veriyi gizle|Kapsam sınırlarını açıkla",
+    "steps19": "Soruyu daralt|Kullanıcı akışını incele|Kaynakları ve geçerliliği kontrol et|Açık soruları yaz",
+    "steps20": "Kitleyi belirle|Başlangıcı ve paketi incele|Bulguları sırala|İzinli iyileştirmeleri doğrula",
+    "steps21": "Karşılaştırmayı netleştir|Gerçek farkı oku|Kullanıcı etkisini açıkla|Doğrulanmayanı belirt",
+    "steps22": "İsteği kontrol et|Mevcut kanıtları kullan|Açık noktaları yaz|Kapanış veya devir yaz",
+    "steps23": "Kapsamı belirle|Nedenleri bul|Önerileri karşılaştır|Önlem öner",
     "stepNotes0": [
       "Koleksiyonu ve becerilerin işleyişini açıkla.",
       "Benzer tarifleri kullanım zamanına göre ayır.",
@@ -2330,13 +2454,13 @@
       "Seçenek veya yeni proje öner.",
       "Yetkili atamayı ve erişimi doğrula."
     ],
-    "stepNotes16": [
+    "stepNotes17": [
       "Tabanı, hedef sürümü ve seçilen farkı belirle.",
       "Değişen kodu, çağıranları ve beklenen davranışı birlikte oku.",
       "Her bulguyu somut durum ve kaynak konumuyla denetle.",
       "Eyleme dönük bulguları etkiye göre sun ve eksikleri belirt."
     ],
-    "stepNotes15": [
+    "stepNotes16": [
       "Gözlenebilir davranışı ve açık sözleşmeleri kaydet.",
       "Yalnızca kanıtlanmış gereksiz katmanları veya tekrarları seç.",
       "En küçük sadeleştirmeyi ve risklerini açıkla.",
@@ -2361,13 +2485,15 @@
       "İstenen değişiklikleri doğrula."
     ],
     "steps1": "Hedefi netleştir|Durumu incele|Yaklaşım öner|Sonraki adımı göster",
-    "steps23": "Gözlemi açıkla|Ana projeyi incele|Yapılabilirliği değerlendir|Sonraki adımı öner",
-    "steps24": "Şablonu kullan|Yamayı doğrula|Ekran görüntüsü al|Özel verileri kontrol et",
-    "steps25": "Birleştirmeyi doğrula|Benzersiz çalışmayı koru|Artıkları temizle|Fork’u incele"
+    "steps24": "Gözlemi açıkla|Ana projeyi incele|Yapılabilirliği değerlendir|Sonraki adımı öner",
+    "steps25": "Şablonu kullan|Yamayı doğrula|Ekran görüntüsü al|Özel verileri kontrol et",
+    "steps27": "Birleştirmeyi doğrula|Benzersiz çalışmayı koru|Artıkları temizle|Fork’u incele",
+    "steps15": "Belirtiyi açıkla|Ortamı kaydet|Adımları azalt|Tekrarlanabilirliği kontrol et",
+    "steps26": "Son commit’i kontrol et|Geri bildirimi sırala|İstenen düzeltmeleri test et|Yanıt taslağı hazırla"
   },
   "ja": {
     "name": "日本語",
-    "tagline": "プロジェクトのための26のレシピ",
+    "tagline": "プロジェクトのための28のレシピ",
     "recipe": "レシピ",
     "when": "使うとき",
     "ingredients": "材料",
@@ -2382,12 +2508,12 @@
     "previous": "前のレシピ",
     "next": "次のレシピ",
     "ingredientList": "アイデア|プロジェクトの背景|未解決の質問|制約",
-    "summaries": "Cookbookを理解し、適したスキルを見つける。|助言と次の一手|以前の正しいチャット、リポジトリや成果物を探す。|チャットを適切なプロジェクトに割り当てます。|メールなどの受信項目を整理します。|長い休止後にプロジェクトへ戻る。|目標、決定事項、現在地を振り返る。|チャットを整理し、別チャットに適した話題を見つける。|回答を読みやすく行動しやすくする。|アイデアから検証できる最初の一歩へ。|文脈に沿って書きかけのプロンプトを補う。|PlainとKitchenの名前を一緒に考える。|目標を引き受け、実装と検証を終えた成果まで進める。|今の進め方が目標につながるか確認。|現在の不具合を再現し、対象を絞った修正を検証する。|選んだ処理を動作を保って簡素化する。|変更から具体的な不具合と回帰を見つける。|共有前に機密情報を確認。|法律上の疑問と利用上の障壁を整理。|プロジェクトの公開準備を確認。|確認できた変更から更新内容を書く。|作業を締めくくる、または引き継ぐ。|過去の試行から学ぶ。|上流への貢献を検討|PR の下書きを準備|PR 後の片付け",
-    "whenList": "初めて使うときや手順を選びたいとき。|作業中に意見を聞きたいとき|以前の作業の場所や適切な版が分からない。|チャットの所属先が必要なとき。|受信箱やコレクションを整理するとき。|目的や決定、現在の状況を思い出したいとき。|中断後に背景を取り戻したいとき。|会話が複雑で追いにくくなったとき。|集中しやすい形式やADHDに配慮した形式の依頼時。|アイデアを具体的に始めたいとき。|自動補完がないときや考えが途中のとき。|製品やスキルに合う名前が必要なとき。|プロジェクトの目標と、その実現を任せたいとき。|作業が進んでいるか知りたいとき。|今発生している具体的な不具合。過去の作業の振り返りとは別。|指定範囲の不要な複雑さが対象。全体の書き直しではない。|自動修正を伴わない技術的な差分レビュー。|ファイルやリポジトリを共有したいとき。|公開前、または具体的な疑問があるとき。|他の人がプロジェクトを使う前に。|バージョンや作業範囲が完成したとき。|作業を終了、または引き継ぐとき。|失敗や未実行の提案が繰り返されるとき。|ツールの利用中に問題や改善点に気づいたとき|貢献をレビューに備えるとき|PR がマージ、終了、または置き換えられたとき",
+    "summaries": "Cookbookを理解し、適したスキルを見つける。|助言と次の一手|以前の正しいチャット、リポジトリや成果物を探す。|チャットを適切なプロジェクトに割り当てます。|メールなどの受信項目を整理します。|長い休止後にプロジェクトへ戻る。|目標、決定事項、現在地を振り返る。|チャットを整理し、別チャットに適した話題を見つける。|回答を読みやすく行動しやすくする。|アイデアから検証できる最初の一歩へ。|文脈に沿って書きかけのプロンプトを補う。|PlainとKitchenの名前を一緒に考える。|目標を引き受け、実装と検証を終えた成果まで進める。|今の進め方が目標につながるか確認。|現在の不具合を再現し、対象を絞った修正を検証する。|バグを再現する|選んだ処理を動作を保って簡素化する。|変更から具体的な不具合と回帰を見つける。|共有前に機密情報を確認。|法律上の疑問と利用上の障壁を整理。|プロジェクトの公開準備を確認。|確認できた変更から更新内容を書く。|作業を締めくくる、または引き継ぐ。|過去の試行から学ぶ。|上流への貢献を検討|PR の下書きを準備|PR の指摘に対応する|PR 後の片付け",
+    "whenList": "初めて使うときや手順を選びたいとき。|作業中に意見を聞きたいとき|以前の作業の場所や適切な版が分からない。|チャットの所属先が必要なとき。|受信箱やコレクションを整理するとき。|目的や決定、現在の状況を思い出したいとき。|中断後に背景を取り戻したいとき。|会話が複雑で追いにくくなったとき。|集中しやすい形式やADHDに配慮した形式の依頼時。|アイデアを具体的に始めたいとき。|自動補完がないときや考えが途中のとき。|製品やスキルに合う名前が必要なとき。|プロジェクトの目標と、その実現を任せたいとき。|作業が進んでいるか知りたいとき。|今発生している具体的な不具合。過去の作業の振り返りとは別。|症状は分かるが手順が不明なとき|指定範囲の不要な複雑さが対象。全体の書き直しではない。|自動修正を伴わない技術的な差分レビュー。|ファイルやリポジトリを共有したいとき。|公開前、または具体的な疑問があるとき。|他の人がプロジェクトを使う前に。|バージョンや作業範囲が完成したとき。|作業を終了、または引き継ぐとき。|失敗や未実行の提案が繰り返されるとき。|ツールの利用中に問題や改善点に気づいたとき|貢献をレビューに備えるとき|進行中の PR に新しい指摘が届いたとき|PR がマージ、終了、または置き換えられたとき",
     "limitText": "既存の根拠を使用。限界を明示し、外部への操作は許可を得て実行。",
     "languageNote": "スキルの呼び出し名はインストール時のままです。",
     "footer": "準備を整え、より良く作る。",
-    "intros": "目的に合わせてコレクションを説明し、適した呼び出し例を示します。|助言と次の一手|資料、端末、日付、版を確認し、曖昧さを示す。|チャットの目的に合うプロジェクトを選びます。|必要な対応を見分け、依頼に応じて整理します。|過去の報告は現在の確認ではありません。自動で作業を再開しません。|見える目標、確認済みの決定、最後に裏付けられた状態を整理します。|重要な点を把握し、独立した作業を分ける。|明確な回答と必要な場合の小さな次の一歩。|目標を理解し、小さく検証できる最初の一歩を計画します。|下書きのみ。実行やネイティブTab連携はしません。|提案だけで改名せず、利用可能性も保証しません。|あなたの意図を守り、適切な品質基準を定めて、自律的に実現まで進めます。その後、具体的な証拠をもとに成果を見直し、改善します。|依頼と既存の根拠に照らして進め方を確認します。|元の不具合と関連ケースを再確認し、未検証の範囲を示す。|元の動作と影響する呼び出し元を再検証する。|指摘には具体的な条件、有効な場所、影響を付ける。|許可されたファイルを、機密の値を開示せず確認します。|実際の障壁と関連する資料を調べます。|実際の対象者に合わせて導入、文書、パッケージを確認します。|合意した比較範囲を使い、未コミットの作業を区別します。|依頼と結果を照合し、終了または引き継ぎを明確にします。|修正やルールを自動適用しません。|上流への貢献を検討|PR の下書きを準備|PR 後の片付け",
+    "intros": "目的に合わせてコレクションを説明し、適した呼び出し例を示します。|助言と次の一手|資料、端末、日付、版を確認し、曖昧さを示す。|チャットの目的に合うプロジェクトを選びます。|必要な対応を見分け、依頼に応じて整理します。|過去の報告は現在の確認ではありません。自動で作業を再開しません。|見える目標、確認済みの決定、最後に裏付けられた状態を整理します。|重要な点を把握し、独立した作業を分ける。|明確な回答と必要な場合の小さな次の一歩。|目標を理解し、小さく検証できる最初の一歩を計画します。|下書きのみ。実行やネイティブTab連携はしません。|提案だけで改名せず、利用可能性も保証しません。|あなたの意図を守り、適切な品質基準を定めて、自律的に実現まで進めます。その後、具体的な証拠をもとに成果を見直し、改善します。|依頼と既存の根拠に照らして進め方を確認します。|元の不具合と関連ケースを再確認し、未検証の範囲を示す。|バグを再現する|元の動作と影響する呼び出し元を再検証する。|指摘には具体的な条件、有効な場所、影響を付ける。|許可されたファイルを、機密の値を開示せず確認します。|実際の障壁と関連する資料を調べます。|実際の対象者に合わせて導入、文書、パッケージを確認します。|合意した比較範囲を使い、未コミットの作業を区別します。|依頼と結果を照合し、終了または引き継ぎを明確にします。|修正やルールを自動適用しません。|上流への貢献を検討|PR の下書きを準備|PR の指摘に対応する|PR 後の片付け",
     "stepNotes": [
       "利用できる情報を使う。",
       "既存の規則を尊重する。",
@@ -2412,6 +2538,7 @@
       "公開や外部操作への包括的な許可ではない。必要な判断が不足していれば確認する。",
       "",
       "調査だけでは変更を許可しない。本番環境や破壊的なテストには承認が必要。",
+      "修正と投稿には別の依頼が必要です。",
       "確認だけでは変更を許可しない。契約と安全性を保つ。",
       "レビューだけでは変更や公開コメントを許可しない。",
       "安全の保証ではありません。確認範囲の不足を示します。",
@@ -2422,6 +2549,7 @@
       "修正やルールを自動適用しません。",
       "公開には許可が必要です。",
       "プッシュやアップロードには許可が必要です。",
+      "プッシュと返信には許可が必要です。",
       "フォークの削除には明示的な許可が必要です。"
     ],
     "ingredientLists": [
@@ -2516,6 +2644,12 @@
         "安全なテストケース"
       ],
       [
+        "観察",
+        "バージョン",
+        "テストデータ",
+        "テスト環境へのアクセス"
+      ],
+      [
         "対象範囲",
         "公開契約",
         "既存の呼び出し元",
@@ -2576,6 +2710,12 @@
         "テスト結果"
       ],
       [
+        "PR リンク",
+        "最新コミット",
+        "レビュースレッド",
+        "CI 結果"
+      ],
+      [
         "PR",
         "対象ブランチ",
         "ワークツリー",
@@ -2598,6 +2738,7 @@
       "実装した成果と成功した検証を証拠で示し、残る制約を明記する。",
       "進捗と障害に根拠がある。",
       "元の不具合と関連ケースを再確認し、未検証の範囲を示す。",
+      "確認済みの手順と未実施のテストを区別します。",
       "元の動作と影響する呼び出し元を再検証する。",
       "指摘には具体的な条件、有効な場所、影響を付ける。",
       "機密の値を伏せ、確認範囲と不足を報告する。",
@@ -2608,6 +2749,7 @@
       "過去の試行から学ぶ。",
       "重複と貢献ルールを確認します。",
       "下書き、コミット、画像を確認します。",
+      "スレッドと CI の対象が最新コミットか確認します。",
       "他の貢献と依存関係を確認します。"
     ],
     "appearance": "表示",
@@ -2631,14 +2773,14 @@
     "steps12": "目標と範囲を明確にする|品質基準を定める|実装して検証する|批評して改善する",
     "steps13": "目標と照合|根拠を確認|障害を特定|次の一歩を提案",
     "steps14": "再現する|処理を追う|仮説を検証する|修正を確かめる",
-    "steps15": "動作を確認|重複を確認|小さい案を選択|動作を再検証",
-    "steps16": "変更を特定|契約を追跡|指摘を検証|影響順に整理",
-    "steps17": "範囲を決める|ファイルと履歴を確認|機密を伏せる|確認範囲を開示",
-    "steps18": "質問を絞る|利用手順を確認|資料と適用範囲を確認|未解決点を記録",
-    "steps19": "対象者を決める|導入とパッケージを確認|指摘を優先順位付け|承認済み改善を検証",
-    "steps20": "比較範囲を確認|実際の差分を読む|利用者への影響を記述|未確認を明示",
-    "steps21": "依頼と照合|既存の根拠を使う|未解決点を記録|終了または引き継ぎを書く",
-    "steps22": "範囲を決める|原因を探す|提案を照合する|予防策を勧める",
+    "steps16": "動作を確認|重複を確認|小さい案を選択|動作を再検証",
+    "steps17": "変更を特定|契約を追跡|指摘を検証|影響順に整理",
+    "steps18": "範囲を決める|ファイルと履歴を確認|機密を伏せる|確認範囲を開示",
+    "steps19": "質問を絞る|利用手順を確認|資料と適用範囲を確認|未解決点を記録",
+    "steps20": "対象者を決める|導入とパッケージを確認|指摘を優先順位付け|承認済み改善を検証",
+    "steps21": "比較範囲を確認|実際の差分を読む|利用者への影響を記述|未確認を明示",
+    "steps22": "依頼と照合|既存の根拠を使う|未解決点を記録|終了または引き継ぎを書く",
+    "steps23": "範囲を決める|原因を探す|提案を照合する|予防策を勧める",
     "stepNotes0": [
       "コレクションとスキルを説明します。",
       "似たレシピを利用場面で区別します。",
@@ -2668,13 +2810,13 @@
       "候補または新しいプロジェクトを提案します。",
       "依頼された割り当てとアクセスを確認します。"
     ],
-    "stepNotes16": [
+    "stepNotes17": [
       "基準、対象版、選んだ差分を固定する。",
       "変更コード、呼び出し元、意図した動作を合わせて読む。",
       "各指摘を具体例と資料の場所で検証する。",
       "対応できる指摘を影響順に示し、未検証範囲を明記する。"
     ],
-    "stepNotes15": [
+    "stepNotes16": [
       "観測できる動作と公開契約を記録する。",
       "不要と確認できた層や重複だけを選ぶ。",
       "最小の簡素化とリスクを説明する。",
@@ -2699,13 +2841,15 @@
       "依頼された変更を確認します。"
     ],
     "steps1": "目的を確認する|進捗を確認する|進め方を提案する|次の一手を示す",
-    "steps23": "観察を整理する|上流を調べる|実現性を評価する|進め方を提案する",
-    "steps24": "テンプレートに従う|パッチを検証する|画面を撮影する|非公開情報を確認する",
-    "steps25": "取り込みを確認する|固有の作業を残す|成果物を整理する|フォークを確認する"
+    "steps24": "観察を整理する|上流を調べる|実現性を評価する|進め方を提案する",
+    "steps25": "テンプレートに従う|パッチを検証する|画面を撮影する|非公開情報を確認する",
+    "steps27": "取り込みを確認する|固有の作業を残す|成果物を整理する|フォークを確認する",
+    "steps15": "症状を記述する|環境を記録する|手順を減らす|再現性を確認する",
+    "steps26": "最新コミットを確認する|指摘を整理する|依頼された修正をテストする|返信案を作る"
   },
   "ko": {
     "name": "한국어",
-    "tagline": "프로젝트를 위한 스물여섯 가지 레시피",
+    "tagline": "프로젝트를 위한 스물여덟 가지 레시피",
     "recipe": "레시피",
     "when": "언제",
     "ingredients": "재료",
@@ -2720,12 +2864,12 @@
     "previous": "이전 레시피",
     "next": "다음 레시피",
     "ingredientList": "아이디어|프로젝트 맥락|열린 질문|제약 조건",
-    "summaries": "Cookbook을 이해하고 적절한 스킬을 찾습니다.|조언과 다음 단계|이전의 올바른 채팅, 저장소 또는 결과물을 찾습니다.|채팅을 적절한 프로젝트에 배정합니다.|이메일 등 받은 항목을 정리합니다.|긴 휴식 후 프로젝트로 돌아옵니다.|목표, 결정과 현재 상태를 되찾기.|대화를 정리하고 별도 대화에 적합한 주제를 찾습니다.|답변을 집중하고 실행하기 쉽게 만듭니다.|아이디어에서 검증 가능한 첫걸음으로.|문맥에 맞게 작성 중인 프롬프트를 완성합니다.|Plain과 Kitchen 이름을 함께 찾습니다.|목표를 맡아 구현과 검증을 마친 결과까지 완성하기.|현재 방식이 목표로 향하는지 확인.|현재 오류를 재현하고 필요한 수정을 검증합니다.|선택한 흐름의 동작을 유지하며 단순화합니다.|변경에서 구체적인 결함과 회귀를 찾습니다.|공유 전 민감한 내용을 검토.|법적 질문과 사용 장벽을 구체화.|프로젝트의 공개 준비를 검토.|확인된 변경으로 릴리스 노트 작성.|작업을 마무리하거나 인계.|이전 시도에서 배웁니다.|업스트림 기여 검토|로컬 PR 초안 준비|PR 이후 정리",
-    "whenList": "처음 사용하거나 알맞은 작업을 고를 때.|작업 중 의견이 필요할 때|이전 작업의 위치나 올바른 버전을 모를 때 사용합니다.|채팅에 프로젝트가 필요할 때.|받은 편지함이나 모음을 정리할 때.|목표와 결정, 현재 상태를 다시 알아야 할 때.|휴식 후 맥락이 필요할 때.|대화가 복잡해져 따라가기 어려울 때.|집중하기 쉬운 형식이나 ADHD 친화적 형식을 요청할 때.|아이디어에 구체적인 시작이 필요할 때.|자동 완성이 없거나 생각이 미완성일 때.|제품이나 스킬에 어울리는 이름이 필요할 때.|프로젝트 목표와 구현을 맡기고 싶을 때.|작업이 진전되는지 알고 싶을 때.|지금 발생하는 구체적인 오류이며 과거 작업 회고와는 다릅니다.|선택한 영역의 불필요한 복잡성을 다루며 전체 재작성은 아닙니다.|자동 수정 없는 기술적 차이 검토입니다.|파일이나 저장소를 공유하려 할 때.|공개 전 또는 구체적인 질문이 있을 때.|다른 사람이 프로젝트를 쓰기 전에.|버전이나 작업 단계가 끝났을 때.|작업을 끝내거나 넘겨야 할 때.|실패나 미완료 권고가 반복될 때.|도구를 쓰다가 문제나 개선점을 발견했을 때|기여를 검토받을 준비를 할 때|PR이 병합되거나 닫히거나 대체됐을 때",
+    "summaries": "Cookbook을 이해하고 적절한 스킬을 찾습니다.|조언과 다음 단계|이전의 올바른 채팅, 저장소 또는 결과물을 찾습니다.|채팅을 적절한 프로젝트에 배정합니다.|이메일 등 받은 항목을 정리합니다.|긴 휴식 후 프로젝트로 돌아옵니다.|목표, 결정과 현재 상태를 되찾기.|대화를 정리하고 별도 대화에 적합한 주제를 찾습니다.|답변을 집중하고 실행하기 쉽게 만듭니다.|아이디어에서 검증 가능한 첫걸음으로.|문맥에 맞게 작성 중인 프롬프트를 완성합니다.|Plain과 Kitchen 이름을 함께 찾습니다.|목표를 맡아 구현과 검증을 마친 결과까지 완성하기.|현재 방식이 목표로 향하는지 확인.|현재 오류를 재현하고 필요한 수정을 검증합니다.|버그 재현|선택한 흐름의 동작을 유지하며 단순화합니다.|변경에서 구체적인 결함과 회귀를 찾습니다.|공유 전 민감한 내용을 검토.|법적 질문과 사용 장벽을 구체화.|프로젝트의 공개 준비를 검토.|확인된 변경으로 릴리스 노트 작성.|작업을 마무리하거나 인계.|이전 시도에서 배웁니다.|업스트림 기여 검토|로컬 PR 초안 준비|PR 피드백 처리|PR 이후 정리",
+    "whenList": "처음 사용하거나 알맞은 작업을 고를 때.|작업 중 의견이 필요할 때|이전 작업의 위치나 올바른 버전을 모를 때 사용합니다.|채팅에 프로젝트가 필요할 때.|받은 편지함이나 모음을 정리할 때.|목표와 결정, 현재 상태를 다시 알아야 할 때.|휴식 후 맥락이 필요할 때.|대화가 복잡해져 따라가기 어려울 때.|집중하기 쉬운 형식이나 ADHD 친화적 형식을 요청할 때.|아이디어에 구체적인 시작이 필요할 때.|자동 완성이 없거나 생각이 미완성일 때.|제품이나 스킬에 어울리는 이름이 필요할 때.|프로젝트 목표와 구현을 맡기고 싶을 때.|작업이 진전되는지 알고 싶을 때.|지금 발생하는 구체적인 오류이며 과거 작업 회고와는 다릅니다.|증상은 알려졌지만 재현 절차가 불확실할 때|선택한 영역의 불필요한 복잡성을 다루며 전체 재작성은 아닙니다.|자동 수정 없는 기술적 차이 검토입니다.|파일이나 저장소를 공유하려 할 때.|공개 전 또는 구체적인 질문이 있을 때.|다른 사람이 프로젝트를 쓰기 전에.|버전이나 작업 단계가 끝났을 때.|작업을 끝내거나 넘겨야 할 때.|실패나 미완료 권고가 반복될 때.|도구를 쓰다가 문제나 개선점을 발견했을 때|기여를 검토받을 준비를 할 때|열린 PR에 새 피드백이 도착했을 때|PR이 병합되거나 닫히거나 대체됐을 때",
     "limitText": "기존 근거만 사용하세요. 한계를 명시하고 외부 작업은 승인을 받으세요.",
     "languageNote": "스킬 호출 이름은 설치된 언어를 유지합니다.",
     "footer": "잘 준비하고, 더 잘 만드세요.",
-    "intros": "요구에 맞게 모음을 설명하고 적절한 호출 예시를 보여줍니다.|조언과 다음 단계|원본, 기기, 날짜와 버전을 확인하고 모호함을 밝힙니다.|채팅의 목적에 맞는 프로젝트를 고릅니다.|필요한 조치를 파악하고 요청에 따라 정리합니다.|과거 주장은 현재 확인이 아닙니다. 자동으로 작업을 재개하지 않습니다.|보이는 목표와 확인된 결정, 마지막으로 입증된 상태를 정리합니다.|중요한 내용을 확인하고 독립적인 작업을 나눕니다.|명확한 답변과 필요한 경우 작은 다음 단계.|목표를 이해하고 작고 검증 가능한 첫 단계를 계획합니다.|초안만 작성합니다. 실행이나 기본 Tab 연동은 하지 않습니다.|제안은 이름 변경이나 사용 가능성을 보장하지 않습니다.|의도를 보존하고 적절한 품질 기준을 정한 뒤 자율적으로 목표를 구현합니다. 이후 구체적인 근거를 바탕으로 결과를 검토하고 개선합니다.|요청과 기존 근거에 맞춰 접근법을 검토합니다.|원래 오류와 관련 사례를 다시 확인하고 미검증 범위를 밝힙니다.|원래 동작과 영향받는 호출자를 다시 검사합니다.|발견 사항에는 구체적인 조건, 유효한 위치와 영향이 있어야 합니다.|허용된 파일을 민감한 값의 노출 없이 검토합니다.|실제 사용 장벽과 관련 출처를 살펴봅니다.|실제 대상을 위해 시작, 문서와 패키지를 검토합니다.|합의된 비교 범위를 사용하고 미커밋 작업을 구분합니다.|요청과 결과를 대조하고 마무리나 인계를 명확히 합니다.|수정이나 규칙을 자동 적용하지 않습니다.|업스트림 기여 검토|로컬 PR 초안 준비|PR 이후 정리",
+    "intros": "요구에 맞게 모음을 설명하고 적절한 호출 예시를 보여줍니다.|조언과 다음 단계|원본, 기기, 날짜와 버전을 확인하고 모호함을 밝힙니다.|채팅의 목적에 맞는 프로젝트를 고릅니다.|필요한 조치를 파악하고 요청에 따라 정리합니다.|과거 주장은 현재 확인이 아닙니다. 자동으로 작업을 재개하지 않습니다.|보이는 목표와 확인된 결정, 마지막으로 입증된 상태를 정리합니다.|중요한 내용을 확인하고 독립적인 작업을 나눕니다.|명확한 답변과 필요한 경우 작은 다음 단계.|목표를 이해하고 작고 검증 가능한 첫 단계를 계획합니다.|초안만 작성합니다. 실행이나 기본 Tab 연동은 하지 않습니다.|제안은 이름 변경이나 사용 가능성을 보장하지 않습니다.|의도를 보존하고 적절한 품질 기준을 정한 뒤 자율적으로 목표를 구현합니다. 이후 구체적인 근거를 바탕으로 결과를 검토하고 개선합니다.|요청과 기존 근거에 맞춰 접근법을 검토합니다.|원래 오류와 관련 사례를 다시 확인하고 미검증 범위를 밝힙니다.|버그 재현|원래 동작과 영향받는 호출자를 다시 검사합니다.|발견 사항에는 구체적인 조건, 유효한 위치와 영향이 있어야 합니다.|허용된 파일을 민감한 값의 노출 없이 검토합니다.|실제 사용 장벽과 관련 출처를 살펴봅니다.|실제 대상을 위해 시작, 문서와 패키지를 검토합니다.|합의된 비교 범위를 사용하고 미커밋 작업을 구분합니다.|요청과 결과를 대조하고 마무리나 인계를 명확히 합니다.|수정이나 규칙을 자동 적용하지 않습니다.|업스트림 기여 검토|로컬 PR 초안 준비|PR 피드백 처리|PR 이후 정리",
     "stepNotes": [
       "사용 가능한 정보를 활용합니다.",
       "기존 규칙을 존중합니다.",
@@ -2750,6 +2894,7 @@
       "게시나 외부 작업에 대한 포괄적 허가는 아닙니다. 필요한 결정이 빠져 있다면 질문합니다.",
       "",
       "조사만으로 수정이 허용되지 않습니다. 운영 환경이나 파괴적 테스트에는 승인이 필요합니다.",
+      "수정과 게시는 별도 요청이 필요합니다.",
       "확인만으로 수정이 허용되지 않습니다. 계약과 보안을 보존합니다.",
       "검토만으로 수정이나 공개 댓글이 허용되지 않습니다.",
       "안전 보증이 아니며 불완전한 검토 범위를 밝힙니다.",
@@ -2760,6 +2905,7 @@
       "수정이나 규칙을 자동 적용하지 않습니다.",
       "공개에는 허가가 필요합니다.",
       "푸시와 업로드에는 허가가 필요합니다.",
+      "푸시와 답변에는 허가가 필요합니다.",
       "포크 삭제에는 명시적 허가가 필요합니다."
     ],
     "ingredientLists": [
@@ -2854,6 +3000,12 @@
         "안전한 테스트 사례"
       ],
       [
+        "관찰",
+        "버전",
+        "테스트 데이터",
+        "테스트 접근 권한"
+      ],
+      [
         "선택한 범위",
         "공개 계약",
         "기존 호출자",
@@ -2914,6 +3066,12 @@
         "테스트 결과"
       ],
       [
+        "PR 링크",
+        "최신 커밋",
+        "리뷰 스레드",
+        "CI 결과"
+      ],
+      [
         "PR",
         "대상 브랜치",
         "워크트리",
@@ -2936,6 +3094,7 @@
       "구현한 결과와 통과한 검증의 근거를 제시하고 남은 제약을 명시합니다.",
       "진행과 장애물에 근거가 있습니다.",
       "원래 오류와 관련 사례를 다시 확인하고 미검증 범위를 밝힙니다.",
+      "검증된 절차와 남은 테스트를 구분합니다.",
       "원래 동작과 영향받는 호출자를 다시 검사합니다.",
       "발견 사항에는 구체적인 조건, 유효한 위치와 영향이 있어야 합니다.",
       "민감한 값을 가리고 검토 범위와 누락을 알립니다.",
@@ -2946,6 +3105,7 @@
       "이전 시도에서 배웁니다.",
       "중복과 기여 규칙을 확인합니다.",
       "초안, 커밋, 이미지를 확인합니다.",
+      "스레드와 CI가 현재 커밋에 해당하는지 확인합니다.",
       "다른 기여와 의존성을 확인합니다."
     ],
     "appearance": "화면",
@@ -2969,14 +3129,14 @@
     "steps12": "목표와 범위 명확히 하기|품질 기준 정하기|구현하고 검증하기|비판적으로 검토하고 개선하기",
     "steps13": "목표와 비교|근거 확인|장애물 파악|다음 단계 제안",
     "steps14": "재현하기|흐름 추적|가설 검증|수정 확인",
-    "steps15": "동작 확인|중복 확인|작은 대안 선택|동작 재검증",
-    "steps16": "변경 범위 확정|계약 추적|발견 사항 검증|영향순 정리",
-    "steps17": "범위 결정|파일과 기록 검토|민감 정보 가리기|검토 범위 공개",
-    "steps18": "질문 구체화|사용 흐름 확인|출처와 적용 검토|열린 질문 기록",
-    "steps19": "대상 확인|시작과 패키지 검토|결과 우선순위 결정|승인된 개선 검증",
-    "steps20": "비교 범위 확인|실제 차이 읽기|사용자 영향 설명|미확인 표시",
-    "steps21": "요청 대조|기존 근거 활용|남은 항목 기록|마무리나 인계 작성",
-    "steps22": "범위 정하기|원인 찾기|권고 대조하기|예방책 제안하기",
+    "steps16": "동작 확인|중복 확인|작은 대안 선택|동작 재검증",
+    "steps17": "변경 범위 확정|계약 추적|발견 사항 검증|영향순 정리",
+    "steps18": "범위 결정|파일과 기록 검토|민감 정보 가리기|검토 범위 공개",
+    "steps19": "질문 구체화|사용 흐름 확인|출처와 적용 검토|열린 질문 기록",
+    "steps20": "대상 확인|시작과 패키지 검토|결과 우선순위 결정|승인된 개선 검증",
+    "steps21": "비교 범위 확인|실제 차이 읽기|사용자 영향 설명|미확인 표시",
+    "steps22": "요청 대조|기존 근거 활용|남은 항목 기록|마무리나 인계 작성",
+    "steps23": "범위 정하기|원인 찾기|권고 대조하기|예방책 제안하기",
     "stepNotes0": [
       "모음과 스킬 작동 방식을 설명합니다.",
       "비슷한 레시피의 사용 시점을 구분합니다.",
@@ -3006,13 +3166,13 @@
       "후보 또는 새 프로젝트를 제안합니다.",
       "요청된 배정과 접근 권한을 확인합니다."
     ],
-    "stepNotes16": [
+    "stepNotes17": [
       "기준, 대상 버전과 선택한 차이를 확정합니다.",
       "변경 코드, 호출자와 의도한 동작을 함께 읽습니다.",
       "각 발견 사항을 구체적 사례와 원본 위치로 검증합니다.",
       "실행 가능한 발견 사항을 영향순으로 제시하고 공백을 밝힙니다."
     ],
-    "stepNotes15": [
+    "stepNotes16": [
       "관찰 가능한 동작과 공개 계약을 기록합니다.",
       "불필요함이 입증된 계층이나 중복만 선택합니다.",
       "가장 작은 단순화와 위험을 설명합니다.",
@@ -3037,13 +3197,15 @@
       "요청된 변경을 확인합니다."
     ],
     "steps1": "목표 확인|진행 상황 확인|접근 방식 제안|다음 단계 안내",
-    "steps23": "관찰 정리|업스트림 확인|실현 가능성 검토|다음 단계 제안",
-    "steps24": "템플릿 따르기|패치 검증|화면 캡처|비공개 데이터 점검",
-    "steps25": "반영 여부 확인|고유 작업 보존|산출물 정리|포크 점검"
+    "steps24": "관찰 정리|업스트림 확인|실현 가능성 검토|다음 단계 제안",
+    "steps25": "템플릿 따르기|패치 검증|화면 캡처|비공개 데이터 점검",
+    "steps27": "반영 여부 확인|고유 작업 보존|산출물 정리|포크 점검",
+    "steps15": "증상 기록|환경 기록|절차 줄이기|반복 가능성 확인",
+    "steps26": "최신 커밋 확인|피드백 분류|요청된 수정 테스트|답변 초안 작성"
   },
   "zh-CN": {
     "name": "简体中文",
-    "tagline": "为你的项目准备的26个配方",
+    "tagline": "为你的项目准备的28个配方",
     "recipe": "食谱",
     "when": "何时使用",
     "ingredients": "食材",
@@ -3058,12 +3220,12 @@
     "previous": "上一道食谱",
     "next": "下一道食谱",
     "ingredientList": "一个想法|项目背景|待解问题|限制条件",
-    "summaries": "理解Cookbook并找到合适的技能。|获取建议和下一步|找到之前正确的聊天、仓库或成果文件。|将聊天归入合适的项目。|整理邮件或其他待处理事项。|长时间暂停后重新了解项目。|找回目标、决定和当前进度。|梳理对话并找出适合另开聊天的主题。|让回答更容易集中注意力并付诸行动。|从想法迈向可验证的第一步。|根据上下文补全未写完的提示词。|同时构思Plain和Kitchen名称。|接手目标，推进到完成实现并验证的成果。|检查当前方法是否通向目标。|复现当前故障并验证针对性的修复。|在保留行为的前提下简化选定流程。|审查变更中的具体缺陷和回归。|分享前检查敏感内容。|明确法律问题和使用障碍。|为项目公开发布做准备。|根据已核实的变更撰写说明。|有意识地结束工作或准备交接。|从过去的尝试中学习。|评估上游贡献|准备本地 PR 草稿|PR 结束后清理",
-    "whenList": "初次使用或需要选择工作流时。|工作中想听取意见时|不清楚之前工作的所在位置或正确版本。|聊天需要归属项目时。|收件箱或集合需要整理时。|需要回顾目标、决定和当前状态时。|暂停后需要恢复上下文。|对话变得复杂、难以跟进时。|用户要求专注或 ADHD 友好的沟通方式时。|想法需要一个具体的起点。|自动补全缺失或想法尚未完整时。|产品或技能需要合适名称时。|当你想把项目目标及其实现交给助手时。|你想知道工作是否在推进。|现在发生的具体故障，而非对过去工作模式的复盘。|处理选定范围内的多余复杂性，不重写整个仓库。|技术性差异审查，不自动修复。|你准备分享文件或代码仓库。|发布前或有具体问题时。|其他人需要理解和使用项目。|一个版本或工作阶段已经完成。|一个阶段完成或需要交接。|当失败或未落实的建议反复出现时。|使用工具时发现问题或改进机会|准备让他人审阅贡献时|PR 被合并、关闭或替代时",
+    "summaries": "理解Cookbook并找到合适的技能。|获取建议和下一步|找到之前正确的聊天、仓库或成果文件。|将聊天归入合适的项目。|整理邮件或其他待处理事项。|长时间暂停后重新了解项目。|找回目标、决定和当前进度。|梳理对话并找出适合另开聊天的主题。|让回答更容易集中注意力并付诸行动。|从想法迈向可验证的第一步。|根据上下文补全未写完的提示词。|同时构思Plain和Kitchen名称。|接手目标，推进到完成实现并验证的成果。|检查当前方法是否通向目标。|复现当前故障并验证针对性的修复。|复现缺陷|在保留行为的前提下简化选定流程。|审查变更中的具体缺陷和回归。|分享前检查敏感内容。|明确法律问题和使用障碍。|为项目公开发布做准备。|根据已核实的变更撰写说明。|有意识地结束工作或准备交接。|从过去的尝试中学习。|评估上游贡献|准备本地 PR 草稿|处理 PR 反馈|PR 结束后清理",
+    "whenList": "初次使用或需要选择工作流时。|工作中想听取意见时|不清楚之前工作的所在位置或正确版本。|聊天需要归属项目时。|收件箱或集合需要整理时。|需要回顾目标、决定和当前状态时。|暂停后需要恢复上下文。|对话变得复杂、难以跟进时。|用户要求专注或 ADHD 友好的沟通方式时。|想法需要一个具体的起点。|自动补全缺失或想法尚未完整时。|产品或技能需要合适名称时。|当你想把项目目标及其实现交给助手时。|你想知道工作是否在推进。|现在发生的具体故障，而非对过去工作模式的复盘。|已知现象但缺少可靠步骤时|处理选定范围内的多余复杂性，不重写整个仓库。|技术性差异审查，不自动修复。|你准备分享文件或代码仓库。|发布前或有具体问题时。|其他人需要理解和使用项目。|一个版本或工作阶段已经完成。|一个阶段完成或需要交接。|当失败或未落实的建议反复出现时。|使用工具时发现问题或改进机会|准备让他人审阅贡献时|进行中的 PR 收到新反馈时|PR 被合并、关闭或替代时",
     "limitText": "仅使用现有证据。明确边界；外部操作需要授权。",
     "languageNote": "技能调用名称保持安装时的语言。",
     "footer": "准备充分，构建更好。",
-    "intros": "根据你的需求介绍集合，并展示合适的调用示例。|获取建议和下一步|确认来源、设备、日期和版本，并说明歧义。|根据聊天目的选择项目。|识别待办事项并按要求整理。|过去的说法不等于当前核查，不自动继续实施。|重建可见目标、已确认决定和最后有依据的状态。|先看重要信息，再拆分独立工作。|清晰回答，必要时给出易开始的下一步。|理解目标，计划一个小而可验证的起点。|仅为草稿，不执行任务，也不接入原生Tab补全。|建议不等于改名，也不保证名称可用。|我们保留你的意图，确定适当的质量标准，自主推进目标的实现。随后依据具体证据审视并改进成果。|根据请求和现有证据检查当前方法。|重新测试原始故障及相关情况，说明未验证的范围。|重新检查原始行为和受影响的调用方。|每项发现都包含具体触发条件、有效位置和影响。|检查已授权文件，不在报告中泄露敏感值。|检查实际障碍和相关来源。|面向真实受众检查上手流程、文档和打包。|使用约定的比较范围，区分未提交的工作。|对照请求与结果，明确结束或交接。|不自动应用修复或规则。|评估上游贡献|准备本地 PR 草稿|PR 结束后清理",
+    "intros": "根据你的需求介绍集合，并展示合适的调用示例。|获取建议和下一步|确认来源、设备、日期和版本，并说明歧义。|根据聊天目的选择项目。|识别待办事项并按要求整理。|过去的说法不等于当前核查，不自动继续实施。|重建可见目标、已确认决定和最后有依据的状态。|先看重要信息，再拆分独立工作。|清晰回答，必要时给出易开始的下一步。|理解目标，计划一个小而可验证的起点。|仅为草稿，不执行任务，也不接入原生Tab补全。|建议不等于改名，也不保证名称可用。|我们保留你的意图，确定适当的质量标准，自主推进目标的实现。随后依据具体证据审视并改进成果。|根据请求和现有证据检查当前方法。|重新测试原始故障及相关情况，说明未验证的范围。|复现缺陷|重新检查原始行为和受影响的调用方。|每项发现都包含具体触发条件、有效位置和影响。|检查已授权文件，不在报告中泄露敏感值。|检查实际障碍和相关来源。|面向真实受众检查上手流程、文档和打包。|使用约定的比较范围，区分未提交的工作。|对照请求与结果，明确结束或交接。|不自动应用修复或规则。|评估上游贡献|准备本地 PR 草稿|处理 PR 反馈|PR 结束后清理",
     "stepNotes": [
       "使用现有信息。",
       "尊重已有约定。",
@@ -3088,6 +3250,7 @@
       "不代表获准发布或执行外部操作；缺少必要决策时应先询问。",
       "",
       "仅调查不授权修改。生产环境或破坏性测试需要明确批准。",
+      "修复和发布需要单独请求。",
       "仅检查不授权修改。保留契约和安全性。",
       "仅审查不授权修改或发布评论。",
       "不保证安全；须说明检查范围的不足。",
@@ -3098,6 +3261,7 @@
       "不自动应用修复或规则。",
       "发布需要授权。",
       "推送和上传需要授权。",
+      "推送和回复需要授权。",
       "删除复刻仓库需要明确授权。"
     ],
     "ingredientLists": [
@@ -3192,6 +3356,12 @@
         "安全测试用例"
       ],
       [
+        "观察记录",
+        "版本",
+        "测试数据",
+        "测试权限"
+      ],
+      [
         "选定范围",
         "公开契约",
         "现有调用方",
@@ -3252,6 +3422,12 @@
         "测试结果"
       ],
       [
+        "PR 链接",
+        "最新提交",
+        "评审讨论",
+        "CI 结果"
+      ],
+      [
         "PR",
         "目标分支",
         "工作树",
@@ -3274,6 +3450,7 @@
       "提供已实现成果和已通过检查的证据，并说明尚存的限制。",
       "进展和障碍都有依据。",
       "重新测试原始故障及相关情况，说明未验证的范围。",
+      "区分已验证步骤和待做测试。",
       "重新检查原始行为和受影响的调用方。",
       "每项发现都包含具体触发条件、有效位置和影响。",
       "隐藏敏感值，报告检查范围和缺口。",
@@ -3284,6 +3461,7 @@
       "从过去的尝试中学习。",
       "核对重复提议和贡献规则。",
       "检查草稿、提交和图片。",
+      "核实讨论和 CI 对应当前提交。",
       "检查其他贡献和依赖关系。"
     ],
     "appearance": "外观",
@@ -3307,14 +3485,14 @@
     "steps12": "明确目标与边界|确定质量标准|实现并验证|审视并改进",
     "steps13": "对照目标|查看证据|识别障碍|建议下一步",
     "steps14": "复现故障|追踪流程|验证假设|检查修复",
-    "steps15": "确认行为|检查冗余|选择更小方案|验证行为",
-    "steps16": "确定变更|追踪契约|验证发现|按影响排序",
-    "steps17": "确定范围|检查文件和历史|隐藏敏感内容|说明覆盖范围",
-    "steps18": "缩小问题范围|查看用户流程|核查来源与适用性|记录待解问题",
-    "steps19": "确定受众|检查上手流程和打包|排列发现优先级|验证已批准的改进",
-    "steps20": "明确比较范围|阅读实际差异|说明用户影响|标记未核实内容",
-    "steps21": "对照请求|利用现有证据|记录未完成项|撰写结束或交接说明",
-    "steps22": "确定范围|寻找原因|核对建议|提出预防措施",
+    "steps16": "确认行为|检查冗余|选择更小方案|验证行为",
+    "steps17": "确定变更|追踪契约|验证发现|按影响排序",
+    "steps18": "确定范围|检查文件和历史|隐藏敏感内容|说明覆盖范围",
+    "steps19": "缩小问题范围|查看用户流程|核查来源与适用性|记录待解问题",
+    "steps20": "确定受众|检查上手流程和打包|排列发现优先级|验证已批准的改进",
+    "steps21": "明确比较范围|阅读实际差异|说明用户影响|标记未核实内容",
+    "steps22": "对照请求|利用现有证据|记录未完成项|撰写结束或交接说明",
+    "steps23": "确定范围|寻找原因|核对建议|提出预防措施",
     "stepNotes0": [
       "介绍合集及其中的技能。",
       "按使用场景区分相似配方。",
@@ -3344,13 +3522,13 @@
       "推荐候选项目或建议新项目。",
       "核实已授权的归属和访问权限。"
     ],
-    "stepNotes16": [
+    "stepNotes17": [
       "确定基准、目标版本和选定差异。",
       "结合阅读变更代码、调用方和预期行为。",
       "使用具体触发案例和原始位置验证每项发现。",
       "按影响报告可处理的发现，并说明检查空白。"
     ],
-    "stepNotes15": [
+    "stepNotes16": [
       "记录可观察的行为和公开契约。",
       "只选择已证实多余的层或真正重复的逻辑。",
       "解释最小简化方案及其风险。",
@@ -3375,13 +3553,15 @@
       "核实用户要求的更改。"
     ],
     "steps1": "明确目标|检查进度|推荐做法|给出下一步",
-    "steps23": "整理观察|检查上游|评估可行性|建议下一步",
-    "steps24": "遵循模板|验证补丁|截取画面|检查隐私数据",
-    "steps25": "确认上游已接收|保留独有工作|清理产物|检查复刻仓库"
+    "steps24": "整理观察|检查上游|评估可行性|建议下一步",
+    "steps25": "遵循模板|验证补丁|截取画面|检查隐私数据",
+    "steps27": "确认上游已接收|保留独有工作|清理产物|检查复刻仓库",
+    "steps15": "描述现象|记录环境|精简步骤|验证可重复性",
+    "steps26": "检查最新提交|梳理反馈|测试所要求的修复|拟写回复"
   },
   "ar": {
     "name": "العربية",
-    "tagline": "26 وصفة لمشاريعك",
+    "tagline": "28 وصفة لمشاريعك",
     "recipe": "وصفة",
     "when": "متى",
     "ingredients": "المكونات",
@@ -3396,12 +3576,12 @@
     "previous": "الوصفة السابقة",
     "next": "الوصفة التالية",
     "ingredientList": "فكرة|سياق المشروع|أسئلة مفتوحة|قيود",
-    "summaries": "افهم Cookbook واعثر على المهارة المناسبة.|نصيحة وخطوة تالية|العثور على المحادثة أو المستودع أو الملف السابق الصحيح.|إسناد محادثة إلى مشروع مناسب.|فرز البريد أو العناصر الواردة الأخرى.|العودة إلى المشروع بعد انقطاع طويل.|استعد الأهداف والقرارات والحالة الحالية.|نظّم المحادثة وحدد الموضوعات المناسبة لمحادثات منفصلة.|اجعل الردود أسهل تركيزًا وتنفيذًا.|من الفكرة إلى أول خطوة قابلة للتحقق.|إكمال طلب جزئي وفق السياق.|اقتراح أسماء Plain وKitchen معًا.|تنفيذ الهدف باستقلالية حتى الوصول إلى نتيجة منجزة ومتحقق منها.|تحقق من أن النهج يقود إلى الهدف.|إعادة إنتاج عطل حالي والتحقق من إصلاح محدد.|تبسيط مسار محدد مع الحفاظ على سلوكه.|مراجعة تغيير بحثًا عن عيوب وتراجعات محددة.|راجع المحتوى الحساس قبل المشاركة.|حدد الأسئلة القانونية وعوائق الاستخدام.|جهز المشروع للنشر.|اكتب ملاحظات من تغييرات مثبتة.|أنهِ العمل أو جهز تسليمه.|التعلم من المحاولات السابقة.|تقييم مساهمة في المشروع الأصلي|إعداد مسودة محلية لطلب الدمج|التنظيف بعد طلب الدمج",
-    "whenList": "عند البدء أو البحث عن سير العمل المناسب.|عندما تحتاج إلى رأي أثناء العمل|مكان العمل السابق أو نسخته الصحيحة غير معروف.|عندما تحتاج المحادثة إلى مشروع.|عندما يحتاج صندوق أو مجموعة إلى تنظيم.|عند الحاجة لتذكر الهدف والقرارات والحالة الحالية.|بعد انقطاع تحتاج فيه إلى السياق.|عندما تصبح المحادثة صعبة المتابعة.|عند طلب أسلوب مركز أو ملائم لاضطراب فرط الحركة وتشتت الانتباه.|عندما تحتاج الفكرة إلى بداية واضحة.|عندما يغيب الإكمال التلقائي أو تبقى فكرة غير مكتملة.|عندما يحتاج منتج أو مهارة إلى اسم مناسب.|عندما تريد تفويض هدف المشروع وتنفيذه.|عندما تريد معرفة مدى التقدم.|عطل محدد يحدث الآن، وليس مراجعة لأنماط العمل السابقة.|تعقيد غير ضروري في نطاق محدد، وليس إعادة كتابة شاملة.|مراجعة تقنية للفروق دون إصلاحات تلقائية.|عندما تريد مشاركة ملفات أو مستودع.|قبل النشر أو لسؤال محدد.|قبل أن يستخدم الآخرون المشروع.|عند اكتمال إصدار أو مرحلة.|عند انتهاء مرحلة أو الحاجة لتسليمها.|عندما تتكرر الأخطاء أو التوصيات غير المنفذة.|عندما تلاحظ مشكلة أثناء استعمال أداة|عندما تجهّز مساهمة للمراجعة|عند دمج الطلب أو إغلاقه أو استبداله",
+    "summaries": "افهم Cookbook واعثر على المهارة المناسبة.|نصيحة وخطوة تالية|العثور على المحادثة أو المستودع أو الملف السابق الصحيح.|إسناد محادثة إلى مشروع مناسب.|فرز البريد أو العناصر الواردة الأخرى.|العودة إلى المشروع بعد انقطاع طويل.|استعد الأهداف والقرارات والحالة الحالية.|نظّم المحادثة وحدد الموضوعات المناسبة لمحادثات منفصلة.|اجعل الردود أسهل تركيزًا وتنفيذًا.|من الفكرة إلى أول خطوة قابلة للتحقق.|إكمال طلب جزئي وفق السياق.|اقتراح أسماء Plain وKitchen معًا.|تنفيذ الهدف باستقلالية حتى الوصول إلى نتيجة منجزة ومتحقق منها.|تحقق من أن النهج يقود إلى الهدف.|إعادة إنتاج عطل حالي والتحقق من إصلاح محدد.|إعادة إنتاج الخلل|تبسيط مسار محدد مع الحفاظ على سلوكه.|مراجعة تغيير بحثًا عن عيوب وتراجعات محددة.|راجع المحتوى الحساس قبل المشاركة.|حدد الأسئلة القانونية وعوائق الاستخدام.|جهز المشروع للنشر.|اكتب ملاحظات من تغييرات مثبتة.|أنهِ العمل أو جهز تسليمه.|التعلم من المحاولات السابقة.|تقييم مساهمة في المشروع الأصلي|إعداد مسودة محلية لطلب الدمج|معالجة ملاحظات طلب الدمج|التنظيف بعد طلب الدمج",
+    "whenList": "عند البدء أو البحث عن سير العمل المناسب.|عندما تحتاج إلى رأي أثناء العمل|مكان العمل السابق أو نسخته الصحيحة غير معروف.|عندما تحتاج المحادثة إلى مشروع.|عندما يحتاج صندوق أو مجموعة إلى تنظيم.|عند الحاجة لتذكر الهدف والقرارات والحالة الحالية.|بعد انقطاع تحتاج فيه إلى السياق.|عندما تصبح المحادثة صعبة المتابعة.|عند طلب أسلوب مركز أو ملائم لاضطراب فرط الحركة وتشتت الانتباه.|عندما تحتاج الفكرة إلى بداية واضحة.|عندما يغيب الإكمال التلقائي أو تبقى فكرة غير مكتملة.|عندما يحتاج منتج أو مهارة إلى اسم مناسب.|عندما تريد تفويض هدف المشروع وتنفيذه.|عندما تريد معرفة مدى التقدم.|عطل محدد يحدث الآن، وليس مراجعة لأنماط العمل السابقة.|عندما تعرف العَرَض وتجهل خطوات تكراره|تعقيد غير ضروري في نطاق محدد، وليس إعادة كتابة شاملة.|مراجعة تقنية للفروق دون إصلاحات تلقائية.|عندما تريد مشاركة ملفات أو مستودع.|قبل النشر أو لسؤال محدد.|قبل أن يستخدم الآخرون المشروع.|عند اكتمال إصدار أو مرحلة.|عند انتهاء مرحلة أو الحاجة لتسليمها.|عندما تتكرر الأخطاء أو التوصيات غير المنفذة.|عندما تلاحظ مشكلة أثناء استعمال أداة|عندما تجهّز مساهمة للمراجعة|عندما ترد ملاحظات جديدة على طلب مفتوح|عند دمج الطلب أو إغلاقه أو استبداله",
     "limitText": "استخدم الأدلة القائمة فقط. وضح الحدود؛ الإجراءات الخارجية تتطلب إذناً.",
     "languageNote": "تبقى أوامر المهارات بلغتها المثبتة.",
     "footer": "استعد جيداً وابنِ أفضل.",
-    "intros": "نشرح المجموعة حسب حاجتك ونعرض مثال استدعاء مناسبًا.|نصيحة وخطوة تالية|تحقق من المصدر والجهاز والتاريخ والنسخة واذكر الغموض.|اختر مشروعًا يناسب هدف المحادثة.|حدد الإجراءات ورتب العناصر عند الطلب.|الأقوال السابقة ليست تحققًا حاليًا؛ لا تستأنف العمل تلقائيًا.|أعد بناء الهدف الظاهر والقرارات والحالة المثبتة.|اعرض المهم وافصل الأعمال المستقلة عند الحاجة.|إجابات واضحة وخطوة تالية صغيرة عند الحاجة.|افهم الهدف وخطط لأول خطوة صغيرة قابلة للتحقق.|مسودة فقط؛ لا تنفيذ ولا تكامل أصلي مع Tab.|الاقتراحات لا تعيد التسمية ولا تضمن التوفر.|نحافظ على مقصدك، ونحدد مستوى الجودة المناسب، ثم ننفذ الهدف باستقلالية. بعد ذلك نراجع النتيجة ونحسنها بالاستناد إلى أدلة ملموسة.|راجع النهج وفق الطلب والأدلة القائمة.|أعد اختبار العطل الأصلي والحالات المرتبطة واذكر ما لم يتم التحقق منه.|أعد فحص السلوك الأصلي والمستدعين المتأثرين.|لكل نتيجة شرط محدد وموقع صحيح وأثر واضح.|راجع الملفات المأذونة دون كشف القيم الحساسة.|افحص العائق الفعلي والمصادر ذات الصلة.|راجع البدء والتوثيق والحزمة للجمهور الفعلي.|استخدم المقارنة المتفق عليها وافصل العمل غير المحفوظ.|قارن الطلب والنتائج واكتب ختاماً أو تسليماً واضحاً.|لا تُطبّق الإصلاحات أو القواعد تلقائيًا.|تقييم مساهمة في المشروع الأصلي|إعداد مسودة محلية لطلب الدمج|التنظيف بعد طلب الدمج",
+    "intros": "نشرح المجموعة حسب حاجتك ونعرض مثال استدعاء مناسبًا.|نصيحة وخطوة تالية|تحقق من المصدر والجهاز والتاريخ والنسخة واذكر الغموض.|اختر مشروعًا يناسب هدف المحادثة.|حدد الإجراءات ورتب العناصر عند الطلب.|الأقوال السابقة ليست تحققًا حاليًا؛ لا تستأنف العمل تلقائيًا.|أعد بناء الهدف الظاهر والقرارات والحالة المثبتة.|اعرض المهم وافصل الأعمال المستقلة عند الحاجة.|إجابات واضحة وخطوة تالية صغيرة عند الحاجة.|افهم الهدف وخطط لأول خطوة صغيرة قابلة للتحقق.|مسودة فقط؛ لا تنفيذ ولا تكامل أصلي مع Tab.|الاقتراحات لا تعيد التسمية ولا تضمن التوفر.|نحافظ على مقصدك، ونحدد مستوى الجودة المناسب، ثم ننفذ الهدف باستقلالية. بعد ذلك نراجع النتيجة ونحسنها بالاستناد إلى أدلة ملموسة.|راجع النهج وفق الطلب والأدلة القائمة.|أعد اختبار العطل الأصلي والحالات المرتبطة واذكر ما لم يتم التحقق منه.|إعادة إنتاج الخلل|أعد فحص السلوك الأصلي والمستدعين المتأثرين.|لكل نتيجة شرط محدد وموقع صحيح وأثر واضح.|راجع الملفات المأذونة دون كشف القيم الحساسة.|افحص العائق الفعلي والمصادر ذات الصلة.|راجع البدء والتوثيق والحزمة للجمهور الفعلي.|استخدم المقارنة المتفق عليها وافصل العمل غير المحفوظ.|قارن الطلب والنتائج واكتب ختاماً أو تسليماً واضحاً.|لا تُطبّق الإصلاحات أو القواعد تلقائيًا.|تقييم مساهمة في المشروع الأصلي|إعداد مسودة محلية لطلب الدمج|معالجة ملاحظات طلب الدمج|التنظيف بعد طلب الدمج",
     "stepNotes": [
       "استخدم المعلومات المتاحة.",
       "احترم القواعد القائمة.",
@@ -3426,6 +3606,7 @@
       "لا يمنح إذنا عاما بالنشر أو باتخاذ إجراءات خارجية؛ يجب السؤال عن القرارات الضرورية الناقصة.",
       "",
       "التحقيق وحده لا يسمح بالتعديل. اختبارات الإنتاج أو الاختبارات المدمرة تتطلب موافقة.",
+      "الإصلاح والنشر بطلب منفصل.",
       "الفحص وحده لا يسمح بالتعديل. حافظ على العقود والأمان.",
       "المراجعة وحدها لا تسمح بتعديل أو تعليق عام.",
       "لا ضمان أمني؛ وضح التغطية غير المكتملة.",
@@ -3436,6 +3617,7 @@
       "لا تُطبّق الإصلاحات أو القواعد تلقائيًا.",
       "النشر يحتاج إلى إذن.",
       "الدفع والرفع يحتاجان إلى إذن.",
+      "الدفع والرد يحتاجان إلى إذن.",
       "حذف المستودع المتفرّع يحتاج إلى إذن صريح."
     ],
     "ingredientLists": [
@@ -3530,6 +3712,12 @@
         "حالة اختبار آمنة"
       ],
       [
+        "الملاحظة",
+        "الإصدار",
+        "بيانات الاختبار",
+        "الوصول للاختبار"
+      ],
+      [
         "النطاق المختار",
         "العقود العامة",
         "المستدعون الحاليون",
@@ -3590,6 +3778,12 @@
         "نتائج الاختبار"
       ],
       [
+        "رابط طلب الدمج",
+        "أحدث إيداع",
+        "نقاشات المراجعة",
+        "نتائج CI"
+      ],
+      [
         "طلب الدمج",
         "الفرع المستهدف",
         "أشجار العمل",
@@ -3612,6 +3806,7 @@
       "تقديم أدلة على النتائج المنفذة والفحوص الناجحة، مع توضيح الحدود المتبقية.",
       "التقدم والعقبات مثبتة.",
       "أعد اختبار العطل الأصلي والحالات المرتبطة واذكر ما لم يتم التحقق منه.",
+      "ميّز الخطوات المؤكدة من الاختبارات المتبقية.",
       "أعد فحص السلوك الأصلي والمستدعين المتأثرين.",
       "لكل نتيجة شرط محدد وموقع صحيح وأثر واضح.",
       "القيم الحساسة محجوبة والتغطية والثغرات معلنة.",
@@ -3622,6 +3817,7 @@
       "التعلم من المحاولات السابقة.",
       "تُراجع التكرارات وقواعد المساهمة.",
       "تُراجع المسودة والإيداعات والصور.",
+      "طابق النقاشات والفحوص مع الإيداع الحالي.",
       "تُفحص المساهمات والتبعيات الأخرى."
     ],
     "appearance": "المظهر",
@@ -3645,14 +3841,14 @@
     "steps12": "توضيح الهدف والحدود|تحديد معايير الجودة|التنفيذ والتحقق|التقييم النقدي والتحسين",
     "steps13": "قارن بالهدف|راجع الأدلة|حدد العقبات|اقترح الخطوة التالية",
     "steps14": "إعادة الإنتاج|تتبع المسار|اختبار الفرضيات|التحقق من الإصلاح",
-    "steps15": "تحديد السلوك|فحص التكرار|اختيار بديل أصغر|التحقق من السلوك",
-    "steps16": "تحديد التغيير|تتبع العقود|التحقق من النتائج|الترتيب حسب الأثر",
-    "steps17": "حدد النطاق|راجع الملفات والتاريخ|احجب البيانات الحساسة|وضح التغطية",
-    "steps18": "حدد السؤال|راجع مسار المستخدم|تحقق من المصادر والانطباق|سجل الأسئلة",
-    "steps19": "حدد الجمهور|راجع البدء والحزمة|رتب النتائج|تحقق من التحسينات المأذونة",
-    "steps20": "وضح المقارنة|اقرأ الفروق الفعلية|صف أثر المستخدم|وضح غير المتحقق",
-    "steps21": "راجع الطلب|استخدم الأدلة القائمة|سجل النقاط المفتوحة|اكتب الختام أو التسليم",
-    "steps22": "تحديد النطاق|البحث عن الأسباب|مراجعة التوصيات|اقتراح الوقاية",
+    "steps16": "تحديد السلوك|فحص التكرار|اختيار بديل أصغر|التحقق من السلوك",
+    "steps17": "تحديد التغيير|تتبع العقود|التحقق من النتائج|الترتيب حسب الأثر",
+    "steps18": "حدد النطاق|راجع الملفات والتاريخ|احجب البيانات الحساسة|وضح التغطية",
+    "steps19": "حدد السؤال|راجع مسار المستخدم|تحقق من المصادر والانطباق|سجل الأسئلة",
+    "steps20": "حدد الجمهور|راجع البدء والحزمة|رتب النتائج|تحقق من التحسينات المأذونة",
+    "steps21": "وضح المقارنة|اقرأ الفروق الفعلية|صف أثر المستخدم|وضح غير المتحقق",
+    "steps22": "راجع الطلب|استخدم الأدلة القائمة|سجل النقاط المفتوحة|اكتب الختام أو التسليم",
+    "steps23": "تحديد النطاق|البحث عن الأسباب|مراجعة التوصيات|اقتراح الوقاية",
     "stepNotes0": [
       "شرح المجموعة وكيف تعمل المهارات.",
       "تمييز الوصفات المتشابهة حسب وقت استخدامها.",
@@ -3682,13 +3878,13 @@
       "اقترح خيارات أو مشروعًا جديدًا.",
       "تحقق من الإسناد المصرح به والوصول."
     ],
-    "stepNotes16": [
+    "stepNotes17": [
       "حدد الأساس والنسخة المستهدفة والفروق المختارة.",
       "اقرأ الكود المعدل والمستدعين والسلوك المقصود معًا.",
       "تحقق من كل نتيجة بحالة محددة وموقع المصدر.",
       "اعرض النتائج القابلة للتنفيذ حسب الأثر واذكر فجوات الفحص."
     ],
-    "stepNotes15": [
+    "stepNotes16": [
       "سجل السلوك القابل للملاحظة والعقود العامة.",
       "اختر فقط الطبقات الزائدة أو التكرار المثبت.",
       "اشرح أصغر تبسيط ومخاطره.",
@@ -3713,13 +3909,15 @@
       "تحقق من التغييرات المطلوبة."
     ],
     "steps1": "حدّد الهدف|راجع التقدم|اقترح مسارًا|بيّن الخطوة التالية",
-    "steps23": "وضّح الملاحظة|راجع المشروع|قيّم الجدوى|اقترح الخطوة التالية",
-    "steps24": "اتّبع القالب|تحقّق من التصحيح|التقط الصور|راجع البيانات الخاصة",
-    "steps25": "تحقّق من الدمج|احفظ العمل الفريد|نظّف المخرجات|افحص المستودع المتفرّع"
+    "steps24": "وضّح الملاحظة|راجع المشروع|قيّم الجدوى|اقترح الخطوة التالية",
+    "steps25": "اتّبع القالب|تحقّق من التصحيح|التقط الصور|راجع البيانات الخاصة",
+    "steps27": "تحقّق من الدمج|احفظ العمل الفريد|نظّف المخرجات|افحص المستودع المتفرّع",
+    "steps15": "صف العَرَض|سجّل بيئة الاختبار|قلّص الخطوات|تحقّق من التكرار",
+    "steps26": "تحقّق من أحدث إيداع|رتّب الملاحظات|اختبر الإصلاحات المطلوبة|صغ الردود"
   },
   "hi": {
     "name": "हिन्दी",
-    "tagline": "आपकी परियोजनाओं के लिए छब्बीस व्यंजन",
+    "tagline": "आपकी परियोजनाओं के लिए अट्ठाईस व्यंजन",
     "recipe": "व्यंजन",
     "when": "कब",
     "ingredients": "सामग्री",
@@ -3734,12 +3932,12 @@
     "previous": "पिछला व्यंजन",
     "next": "अगला व्यंजन",
     "ingredientList": "एक विचार|परियोजना का संदर्भ|खुले प्रश्न|सीमाएँ",
-    "summaries": "Cookbook समझें और सही स्किल चुनें।|सलाह और अगला कदम|सही पुरानी चैट, रिपॉजिटरी या फ़ाइल खोजें।|चैट को सही प्रोजेक्ट से जोड़ें।|ईमेल या अन्य प्राप्त सामग्री व्यवस्थित करें।|लंबे विराम के बाद प्रोजेक्ट पर लौटें।|लक्ष्य, निर्णय और स्थिति फिर से जानें।|चैट व्यवस्थित करें और अलग चैट के योग्य विषय पहचानें।|जवाबों को ध्यान देने और अमल करने में आसान बनाएँ।|विचार से पहले सत्यापनीय कदम तक।|संदर्भ के अनुसार अधूरा प्रॉम्प्ट पूरा करें।|Plain और Kitchen नाम साथ सुझाएँ।|लक्ष्य की जिम्मेदारी लेकर उसे लागू और सत्यापित परिणाम तक पहुँचाना।|जाँचें कि तरीका लक्ष्य की ओर जा रहा है।|मौजूदा त्रुटि दोहराएँ और लक्षित सुधार की जाँच करें।|चुने हुए प्रवाह का व्यवहार बचाते हुए उसे सरल करें।|बदलाव में ठोस दोष और रिग्रेशन खोजें।|साझा करने से पहले संवेदनशील सामग्री जाँचें।|कानूनी प्रश्न और उपयोग की बाधाएँ सीमित करें।|परियोजना को प्रकाशन के लिए तैयार करें।|प्रमाणित बदलावों से नोट्स लिखें।|काम पूरा करें या हस्तांतरण तैयार करें।|पिछले प्रयासों से सीखें।|अपस्ट्रीम योगदान का आकलन|स्थानीय PR मसौदा तैयार करें|PR के बाद सफ़ाई करें",
-    "whenList": "शुरुआत करते समय या सही कार्यप्रवाह खोजते समय।|जब काम के बीच राय चाहिए|पुराने काम का स्थान या सही संस्करण पता नहीं है।|जब चैट को प्रोजेक्ट चाहिए।|जब इनबॉक्स या संग्रह को व्यवस्थित करना हो।|जब लक्ष्य, फैसले और वर्तमान स्थिति फिर समझनी हो।|विराम के बाद संदर्भ चाहिए।|जब बातचीत समझना कठिन हो जाए।|जब केंद्रित या ADHD अनुकूल शैली माँगी जाए।|जब विचार को ठोस शुरुआत चाहिए।|जब स्वतः पूर्ति न हो या विचार अधूरा रह जाए।|जब उत्पाद या स्किल को उपयुक्त नाम चाहिए।|जब आप प्रोजेक्ट का लक्ष्य और उसका क्रियान्वयन सौंपना चाहते हों।|जब आप प्रगति जानना चाहते हैं।|अभी हो रही ठोस त्रुटि; पिछले काम की समीक्षा नहीं।|चुने हुए क्षेत्र की अनावश्यक जटिलता, पूरे रिपॉजिटरी का पुनर्लेखन नहीं।|तकनीकी डिफ समीक्षा, बिना स्वतः सुधार के।|जब फ़ाइलें या रिपॉज़िटरी साझा करनी हो।|प्रकाशन से पहले या किसी खास प्रश्न पर।|दूसरे लोग परियोजना का उपयोग करने से पहले।|जब संस्करण या काम का चरण पूरा हो।|जब चरण पूरा हो या सौंपना हो।|जब विफलताएँ या अधूरी सलाह दोहराई जाएँ।|जब किसी टूल में समस्या या सुधार दिखे|जब योगदान समीक्षा के लिए तैयार करना हो|जब PR मर्ज, बंद या प्रतिस्थापित हो",
+    "summaries": "Cookbook समझें और सही स्किल चुनें।|सलाह और अगला कदम|सही पुरानी चैट, रिपॉजिटरी या फ़ाइल खोजें।|चैट को सही प्रोजेक्ट से जोड़ें।|ईमेल या अन्य प्राप्त सामग्री व्यवस्थित करें।|लंबे विराम के बाद प्रोजेक्ट पर लौटें।|लक्ष्य, निर्णय और स्थिति फिर से जानें।|चैट व्यवस्थित करें और अलग चैट के योग्य विषय पहचानें।|जवाबों को ध्यान देने और अमल करने में आसान बनाएँ।|विचार से पहले सत्यापनीय कदम तक।|संदर्भ के अनुसार अधूरा प्रॉम्प्ट पूरा करें।|Plain और Kitchen नाम साथ सुझाएँ।|लक्ष्य की जिम्मेदारी लेकर उसे लागू और सत्यापित परिणाम तक पहुँचाना।|जाँचें कि तरीका लक्ष्य की ओर जा रहा है।|मौजूदा त्रुटि दोहराएँ और लक्षित सुधार की जाँच करें।|बग दोहराएँ|चुने हुए प्रवाह का व्यवहार बचाते हुए उसे सरल करें।|बदलाव में ठोस दोष और रिग्रेशन खोजें।|साझा करने से पहले संवेदनशील सामग्री जाँचें।|कानूनी प्रश्न और उपयोग की बाधाएँ सीमित करें।|परियोजना को प्रकाशन के लिए तैयार करें।|प्रमाणित बदलावों से नोट्स लिखें।|काम पूरा करें या हस्तांतरण तैयार करें।|पिछले प्रयासों से सीखें।|अपस्ट्रीम योगदान का आकलन|स्थानीय PR मसौदा तैयार करें|PR फ़ीडबैक संभालें|PR के बाद सफ़ाई करें",
+    "whenList": "शुरुआत करते समय या सही कार्यप्रवाह खोजते समय।|जब काम के बीच राय चाहिए|पुराने काम का स्थान या सही संस्करण पता नहीं है।|जब चैट को प्रोजेक्ट चाहिए।|जब इनबॉक्स या संग्रह को व्यवस्थित करना हो।|जब लक्ष्य, फैसले और वर्तमान स्थिति फिर समझनी हो।|विराम के बाद संदर्भ चाहिए।|जब बातचीत समझना कठिन हो जाए।|जब केंद्रित या ADHD अनुकूल शैली माँगी जाए।|जब विचार को ठोस शुरुआत चाहिए।|जब स्वतः पूर्ति न हो या विचार अधूरा रह जाए।|जब उत्पाद या स्किल को उपयुक्त नाम चाहिए।|जब आप प्रोजेक्ट का लक्ष्य और उसका क्रियान्वयन सौंपना चाहते हों।|जब आप प्रगति जानना चाहते हैं।|अभी हो रही ठोस त्रुटि; पिछले काम की समीक्षा नहीं।|जब लक्षण पता हो लेकिन भरोसेमंद चरण न हों|चुने हुए क्षेत्र की अनावश्यक जटिलता, पूरे रिपॉजिटरी का पुनर्लेखन नहीं।|तकनीकी डिफ समीक्षा, बिना स्वतः सुधार के।|जब फ़ाइलें या रिपॉज़िटरी साझा करनी हो।|प्रकाशन से पहले या किसी खास प्रश्न पर।|दूसरे लोग परियोजना का उपयोग करने से पहले।|जब संस्करण या काम का चरण पूरा हो।|जब चरण पूरा हो या सौंपना हो।|जब विफलताएँ या अधूरी सलाह दोहराई जाएँ।|जब किसी टूल में समस्या या सुधार दिखे|जब योगदान समीक्षा के लिए तैयार करना हो|जब खुले PR पर नया फ़ीडबैक मिले|जब PR मर्ज, बंद या प्रतिस्थापित हो",
     "limitText": "केवल मौजूदा प्रमाण लें। सीमाएँ स्पष्ट रखें; बाहरी कार्यों के लिए अनुमति चाहिए।",
     "languageNote": "कौशल के कमांड स्थापित भाषा में रहते हैं।",
     "footer": "अच्छी तैयारी, बेहतर निर्माण।",
-    "intros": "आपकी जरूरत के अनुसार संग्रह समझाते हैं और उपयुक्त कमांड दिखाते हैं।|सलाह और अगला कदम|स्रोत, मशीन, तारीख और संस्करण की पुष्टि करें; अस्पष्टता बताएँ।|चैट के उद्देश्य के अनुसार प्रोजेक्ट चुनें।|ज़रूरी कार्य पहचानें और अनुरोध पर क्रम दें।|पुराने दावे वर्तमान जाँच नहीं हैं; काम अपने आप शुरू न करें।|दिखने वाला लक्ष्य, पुष्ट निर्णय और अंतिम प्रमाणित स्थिति जानें।|महत्वपूर्ण बातें देखें और स्वतंत्र काम अलग करें।|स्पष्ट जवाब और ज़रूरत पर छोटा अगला कदम।|लक्ष्य समझें और छोटा, सत्यापनीय पहला कदम तय करें।|केवल मसौदा; कोई निष्पादन या मूल Tab एकीकरण नहीं।|सुझाव नाम नहीं बदलते और उपलब्धता की गारंटी नहीं देते।|हम आपके आशय को बनाए रखते हैं, उपयुक्त गुणवत्ता मानदंड तय करते हैं और स्वतंत्र रूप से लक्ष्य पूरा करते हैं। फिर ठोस प्रमाणों के आधार पर परिणाम की समीक्षा और सुधार करते हैं।|अनुरोध और मौजूदा प्रमाण के अनुसार तरीका जाँचें।|मूल त्रुटि और संबंधित मामलों को फिर जाँचें। अधूरी जाँच स्पष्ट करें।|मूल व्यवहार और प्रभावित कॉलर फिर जाँचें।|हर निष्कर्ष में ठोस स्थिति, सही स्थान और प्रभाव हो।|संवेदनशील मान दिखाए बिना अधिकृत फ़ाइलें जाँचें।|वास्तविक बाधा और संबंधित स्रोत देखें।|वास्तविक पाठकों के लिए शुरुआत, दस्तावेज़ और पैकेज जाँचें।|तय तुलना का उपयोग करें और बिना कमिट काम अलग रखें।|अनुरोध और परिणाम मिलाएँ और स्पष्ट समापन या हस्तांतरण लिखें।|सुधार या नियम अपने आप लागू न करें।|अपस्ट्रीम योगदान का आकलन|स्थानीय PR मसौदा तैयार करें|PR के बाद सफ़ाई करें",
+    "intros": "आपकी जरूरत के अनुसार संग्रह समझाते हैं और उपयुक्त कमांड दिखाते हैं।|सलाह और अगला कदम|स्रोत, मशीन, तारीख और संस्करण की पुष्टि करें; अस्पष्टता बताएँ।|चैट के उद्देश्य के अनुसार प्रोजेक्ट चुनें।|ज़रूरी कार्य पहचानें और अनुरोध पर क्रम दें।|पुराने दावे वर्तमान जाँच नहीं हैं; काम अपने आप शुरू न करें।|दिखने वाला लक्ष्य, पुष्ट निर्णय और अंतिम प्रमाणित स्थिति जानें।|महत्वपूर्ण बातें देखें और स्वतंत्र काम अलग करें।|स्पष्ट जवाब और ज़रूरत पर छोटा अगला कदम।|लक्ष्य समझें और छोटा, सत्यापनीय पहला कदम तय करें।|केवल मसौदा; कोई निष्पादन या मूल Tab एकीकरण नहीं।|सुझाव नाम नहीं बदलते और उपलब्धता की गारंटी नहीं देते।|हम आपके आशय को बनाए रखते हैं, उपयुक्त गुणवत्ता मानदंड तय करते हैं और स्वतंत्र रूप से लक्ष्य पूरा करते हैं। फिर ठोस प्रमाणों के आधार पर परिणाम की समीक्षा और सुधार करते हैं।|अनुरोध और मौजूदा प्रमाण के अनुसार तरीका जाँचें।|मूल त्रुटि और संबंधित मामलों को फिर जाँचें। अधूरी जाँच स्पष्ट करें।|बग दोहराएँ|मूल व्यवहार और प्रभावित कॉलर फिर जाँचें।|हर निष्कर्ष में ठोस स्थिति, सही स्थान और प्रभाव हो।|संवेदनशील मान दिखाए बिना अधिकृत फ़ाइलें जाँचें।|वास्तविक बाधा और संबंधित स्रोत देखें।|वास्तविक पाठकों के लिए शुरुआत, दस्तावेज़ और पैकेज जाँचें।|तय तुलना का उपयोग करें और बिना कमिट काम अलग रखें।|अनुरोध और परिणाम मिलाएँ और स्पष्ट समापन या हस्तांतरण लिखें।|सुधार या नियम अपने आप लागू न करें।|अपस्ट्रीम योगदान का आकलन|स्थानीय PR मसौदा तैयार करें|PR फ़ीडबैक संभालें|PR के बाद सफ़ाई करें",
     "stepNotes": [
       "उपलब्ध जानकारी लें।",
       "मौजूदा नियमों का सम्मान करें।",
@@ -3764,6 +3962,7 @@
       "प्रकाशन या बाहरी कार्रवाइयों की सामान्य अनुमति नहीं मिलती; जरूरी निर्णय गायब हों तो पूछें।",
       "",
       "केवल जाँच का अनुरोध बदलाव की अनुमति नहीं है। उत्पादन या विनाशकारी परीक्षण के लिए स्वीकृति चाहिए।",
+      "सुधार और प्रकाशन के लिए अलग अनुरोध चाहिए।",
       "निरीक्षण मात्र से बदलाव की अनुमति नहीं मिलती। अनुबंध और सुरक्षा बचाएँ।",
       "समीक्षा मात्र से बदलाव या सार्वजनिक टिप्पणी की अनुमति नहीं मिलती।",
       "सुरक्षा की गारंटी नहीं; अधूरी जाँच स्पष्ट करें।",
@@ -3774,6 +3973,7 @@
       "सुधार या नियम अपने आप लागू न करें।",
       "प्रकाशन के लिए अनुमति चाहिए।",
       "पुश और अपलोड के लिए अनुमति चाहिए।",
+      "पुश और जवाब के लिए अनुमति चाहिए।",
       "फ़ोर्क हटाने के लिए स्पष्ट अनुमति चाहिए।"
     ],
     "ingredientLists": [
@@ -3868,6 +4068,12 @@
         "सुरक्षित परीक्षण मामला"
       ],
       [
+        "अवलोकन",
+        "संस्करण",
+        "परीक्षण डेटा",
+        "परीक्षण पहुँच"
+      ],
+      [
         "चुना दायरा",
         "सार्वजनिक अनुबंध",
         "मौजूदा कॉलर",
@@ -3928,6 +4134,12 @@
         "परीक्षण परिणाम"
       ],
       [
+        "PR लिंक",
+        "नवीनतम कमिट",
+        "समीक्षा थ्रेड",
+        "CI परिणाम"
+      ],
+      [
         "PR",
         "लक्ष्य ब्रांच",
         "वर्कट्री",
@@ -3950,6 +4162,7 @@
       "लागू परिणामों और सफल जाँचों के प्रमाण दें; शेष सीमाएँ स्पष्ट करें।",
       "प्रगति और बाधाओं के प्रमाण हैं।",
       "मूल त्रुटि और संबंधित मामलों को फिर जाँचें। अधूरी जाँच स्पष्ट करें।",
+      "सत्यापित चरण और बाकी परीक्षण अलग रखें।",
       "मूल व्यवहार और प्रभावित कॉलर फिर जाँचें।",
       "हर निष्कर्ष में ठोस स्थिति, सही स्थान और प्रभाव हो।",
       "संवेदनशील मान छिपे हैं; दायरा और कमियाँ बताई गई हैं।",
@@ -3960,6 +4173,7 @@
       "पिछले प्रयासों से सीखें।",
       "डुप्लिकेट और योगदान के नियम जाँचे जाते हैं।",
       "मसौदे, कमिट और चित्र जाँचे जाते हैं।",
+      "थ्रेड और CI परिणाम मौजूदा कमिट से मिलाएँ।",
       "दूसरे योगदान और निर्भरताएँ जाँची जाती हैं।"
     ],
     "appearance": "रूप",
@@ -3983,14 +4197,14 @@
     "steps12": "लक्ष्य और सीमाएँ स्पष्ट करें|गुणवत्ता मानदंड तय करें|लागू करें और सत्यापित करें|आलोचनात्मक समीक्षा और सुधार करें",
     "steps13": "लक्ष्य से तुलना करें|प्रमाण देखें|बाधाएँ पहचानें|अगला कदम सुझाएँ",
     "steps14": "त्रुटि दोहराएँ|प्रवाह समझें|परिकल्पनाएँ जाँचें|सुधार सत्यापित करें",
-    "steps15": "व्यवहार समझें|दोहराव जाँचें|छोटा विकल्प चुनें|व्यवहार सत्यापित करें",
-    "steps16": "बदलाव तय करें|अनुबंध समझें|निष्कर्ष जाँचें|प्रभाव के अनुसार क्रम दें",
-    "steps17": "दायरा तय करें|फ़ाइलें और इतिहास जाँचें|संवेदनशील डेटा छिपाएँ|जाँच की सीमा बताएँ",
-    "steps18": "प्रश्न सीमित करें|उपयोग का क्रम देखें|स्रोत और लागू होना जाँचें|खुले प्रश्न लिखें",
-    "steps19": "पाठक पहचानें|शुरुआत और पैकेज जाँचें|निष्कर्षों की प्राथमिकता तय करें|स्वीकृत सुधार जाँचें",
-    "steps20": "तुलना स्पष्ट करें|वास्तविक अंतर पढ़ें|उपयोगकर्ता पर असर बताएँ|अपुष्ट बातें चिह्नित करें",
-    "steps21": "अनुरोध जाँचें|मौजूदा प्रमाण लें|खुले बिंदु लिखें|समापन या हस्तांतरण लिखें",
-    "steps22": "दायरा तय करें|कारण खोजें|सलाह की तुलना करें|रोकथाम सुझाएँ",
+    "steps16": "व्यवहार समझें|दोहराव जाँचें|छोटा विकल्प चुनें|व्यवहार सत्यापित करें",
+    "steps17": "बदलाव तय करें|अनुबंध समझें|निष्कर्ष जाँचें|प्रभाव के अनुसार क्रम दें",
+    "steps18": "दायरा तय करें|फ़ाइलें और इतिहास जाँचें|संवेदनशील डेटा छिपाएँ|जाँच की सीमा बताएँ",
+    "steps19": "प्रश्न सीमित करें|उपयोग का क्रम देखें|स्रोत और लागू होना जाँचें|खुले प्रश्न लिखें",
+    "steps20": "पाठक पहचानें|शुरुआत और पैकेज जाँचें|निष्कर्षों की प्राथमिकता तय करें|स्वीकृत सुधार जाँचें",
+    "steps21": "तुलना स्पष्ट करें|वास्तविक अंतर पढ़ें|उपयोगकर्ता पर असर बताएँ|अपुष्ट बातें चिह्नित करें",
+    "steps22": "अनुरोध जाँचें|मौजूदा प्रमाण लें|खुले बिंदु लिखें|समापन या हस्तांतरण लिखें",
+    "steps23": "दायरा तय करें|कारण खोजें|सलाह की तुलना करें|रोकथाम सुझाएँ",
     "stepNotes0": [
       "संग्रह और स्किल का काम समझाएँ।",
       "मिलती-जुलती विधियों का उपयोग अलग करें।",
@@ -4020,13 +4234,13 @@
       "विकल्प या नया प्रोजेक्ट सुझाएँ।",
       "अधिकृत जुड़ाव और पहुँच जाँचें।"
     ],
-    "stepNotes16": [
+    "stepNotes17": [
       "आधार, लक्ष्य संस्करण और चुना डिफ तय करें।",
       "बदला कोड, कॉलर और अपेक्षित व्यवहार साथ पढ़ें।",
       "हर निष्कर्ष को ठोस मामले और स्रोत स्थान से जाँचें।",
       "कार्रवाई योग्य निष्कर्ष प्रभाव के अनुसार दें और जाँच की कमी बताएँ।"
     ],
-    "stepNotes15": [
+    "stepNotes16": [
       "देखा जा सकने वाला व्यवहार और सार्वजनिक अनुबंध दर्ज करें।",
       "केवल सिद्ध अनावश्यक परत या वास्तविक दोहराव चुनें।",
       "सबसे छोटी सरलता और उसके जोखिम समझाएँ।",
@@ -4051,8 +4265,10 @@
       "माँगे गए बदलाव सत्यापित करें।"
     ],
     "steps1": "लक्ष्य समझें|प्रगति देखें|तरीका सुझाएँ|अगला कदम बताएँ",
-    "steps23": "समस्या लिखें|अपस्ट्रीम देखें|व्यवहार्यता जाँचें|अगला कदम सुझाएँ",
-    "steps24": "टेम्पलेट अपनाएँ|पैच जाँचें|स्क्रीनशॉट लें|निजी डेटा जाँचें",
-    "steps25": "अपस्ट्रीम में बदलाव जाँचें|अद्वितीय काम बचाएँ|अस्थायी फ़ाइलें हटाएँ|फ़ोर्क जाँचें"
+    "steps24": "समस्या लिखें|अपस्ट्रीम देखें|व्यवहार्यता जाँचें|अगला कदम सुझाएँ",
+    "steps25": "टेम्पलेट अपनाएँ|पैच जाँचें|स्क्रीनशॉट लें|निजी डेटा जाँचें",
+    "steps27": "अपस्ट्रीम में बदलाव जाँचें|अद्वितीय काम बचाएँ|अस्थायी फ़ाइलें हटाएँ|फ़ोर्क जाँचें",
+    "steps15": "लक्षण लिखें|परिवेश दर्ज करें|चरण कम करें|दोहराव जाँचें",
+    "steps26": "नवीनतम कमिट जाँचें|फ़ीडबैक छाँटें|माँगे गए सुधार जाँचें|जवाब का मसौदा बनाएँ"
   }
 }

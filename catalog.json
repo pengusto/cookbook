@@ -426,6 +426,34 @@
     "chapter": "build"
   },
   {
+    "id": "reproduce-this-bug",
+    "title": "Reproduce This Bug",
+    "cooking_title": "Make It Happen Again",
+    "phase": "Reproduktion",
+    "summary": "Einen Fehler reproduzieren und die nötigen Bedingungen festhalten.",
+    "when": "Wenn du einen Befund hast, aber die Schritte oder Auslöser noch unklar sind.",
+    "ingredients": "Beobachtung; Version und Umgebung; Testdaten; Zugang zum betroffenen Ablauf.",
+    "steps": "Befund präzisieren; Ausgangslage sichern; Schritte reduzieren; Ergebnis belegen.",
+    "verify": "Berichtete und selbst ausgeführte Schritte sind getrennt; Wiederholbarkeit ist belegt oder offen.",
+    "result": "Minimaler Repro, Bugreport oder konkreter Testauftrag.",
+    "limits": "Produktionsdaten und fremde Konten bleiben geschützt; Fixes und Veröffentlichung brauchen einen Auftrag.",
+    "prompt": "Use ${{ID}} to reproduce the issue in this report and write down what still needs testing.",
+    "status": "source",
+    "license": "MIT",
+    "revision": null,
+    "repository": null,
+    "files": {
+      "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
+      "SKILL.md": "6b1328187946490fd864c1dd67071ca358de1efddbde27d9f1400fc2c6986b20",
+      "agents/openai.yaml": "856f0dd5d729227863f2f620204a86e0ea1d5773907abc6946edb4688f37dc45"
+    },
+    "install_ids": {
+      "plain": "reproduce-this-bug",
+      "kitchen": "make-it-happen-again"
+    },
+    "chapter": "build"
+  },
+  {
     "id": "can-we-simplify",
     "title": "Can We Simplify?",
     "cooking_title": "Trim the Recipe",
@@ -710,6 +738,34 @@
     "install_ids": {
       "plain": "draft-my-pr",
       "kitchen": "plate-the-dish"
+    },
+    "chapter": "contributions"
+  },
+  {
+    "id": "handle-my-pr-feedback",
+    "title": "Handle My PR Feedback",
+    "cooking_title": "Touch Up the Dish",
+    "phase": "PR-Feedback",
+    "summary": "Review-Kommentare und CI eines laufenden PRs prüfen und beauftragte Änderungen nacharbeiten.",
+    "when": "Wenn neue Reviews, Checks oder Commits in einem laufenden PR vorliegen.",
+    "ingredients": "PR-Link; aktueller Head; Review-Threads; CI-Ergebnisse.",
+    "steps": "PR-Stand abgleichen; Feedback einordnen; beauftragte Fixes prüfen; Antworten vorbereiten.",
+    "verify": "Befunde und Checks gehören zum richtigen Head; offene Entscheidungen sind sichtbar.",
+    "result": "Priorisierte Aufgaben oder geprüfte Fixes mit Antwortentwürfen.",
+    "limits": "Push, Antworten und das Auflösen von Threads bleiben im autorisierten Umfang.",
+    "prompt": "Use ${{ID}} to review outstanding feedback and checks on this PR and tell me what needs action.",
+    "status": "source",
+    "license": "MIT",
+    "revision": null,
+    "repository": null,
+    "files": {
+      "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
+      "SKILL.md": "5a4ca2c397607c95b66d1e6043b0ef001a204062a8f76ccd5c920aacb7791558",
+      "agents/openai.yaml": "5945a9c8ef0a651b2db94a26b054a3c971e9221b067cb9224b05fda666839f01"
+    },
+    "install_ids": {
+      "plain": "handle-my-pr-feedback",
+      "kitchen": "touch-up-the-dish"
     },
     "chapter": "contributions"
   },

@@ -323,8 +323,8 @@ def sidebar_files(variant='plain'):
             raise ValueError(f'Incomplete recipe details: {locale}')
         if any(len(values['steps'+str(i)].split('|')) != 4 for i in range(recipe_count)):
             raise ValueError(f'Incomplete preparation steps: {locale}')
-    accents = ['#795132', '#585d45', '#8a523d', '#8b522d', '#465e70', '#843327', '#326b70', '#705460', '#556f5b', '#69712c', '#936231', '#52623e', '#84602e', '#6e713b', '#58716a', '#6d405d', '#78602e', '#3f6963', '#9b4f30', '#3f536a', '#774551', '#72523d', '#704f38', '#7b513e', '#6f5230', '#4d6270']
-    dark_accents = ['#ddc19b', '#c7c999', '#e7b49d', '#e1b88d', '#a9c8dc', '#e3a384', '#96d5da', '#d8b3c7', '#b6d5bb', '#cbd58e', '#e9c08a', '#b9cd92', '#e9c481', '#d0d59b', '#aacfc3', '#d5add0', '#e6ca87', '#9fd1c6', '#ecb08b', '#b5c9e1', '#e5a5b8', '#e6bfa6', '#e2c7a0', '#e8b59e', '#dcc184', '#b0c7d3']
+    accents = ['#795132', '#585d45', '#8a523d', '#8b522d', '#465e70', '#843327', '#326b70', '#705460', '#556f5b', '#69712c', '#936231', '#52623e', '#84602e', '#6e713b', '#58716a', '#735b3c', '#6d405d', '#78602e', '#3f6963', '#9b4f30', '#3f536a', '#774551', '#72523d', '#704f38', '#7b513e', '#6f5230', '#70445c', '#4d6270']
+    dark_accents = ['#ddc19b', '#c7c999', '#e7b49d', '#e1b88d', '#a9c8dc', '#e3a384', '#96d5da', '#d8b3c7', '#b6d5bb', '#cbd58e', '#e9c08a', '#b9cd92', '#e9c481', '#d0d59b', '#aacfc3', '#dfc196', '#d5add0', '#e6ca87', '#9fd1c6', '#ecb08b', '#b5c9e1', '#e5a5b8', '#e6bfa6', '#e2c7a0', '#e8b59e', '#dcc184', '#dc8eb9', '#b0c7d3']
     utensil_icons = recipe_icons()
     food = food_art()
     recipes = [{'icon': utensil_icons[row['id']]['id'], 'id': row['install_ids'][variant], 'sourceId': row['id'], 'title': row['title'] if variant == 'plain' else row['cooking_title'],

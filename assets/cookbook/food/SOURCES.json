@@ -4111,5 +4111,291 @@
       ]
     },
     "cutout_method": "Crop each sprite at the transparent gutters, center and pad on a square canvas."
+  },
+  {
+    "id": "reproduce-this-bug",
+    "file": "reproduce-this-bug.webp",
+    "dish": "Blueberry Pancakes",
+    "ingredients": [
+      "Blueberries",
+      "Egg",
+      "Flour",
+      "Maple syrup"
+    ],
+    "generator": "built-in image_gen",
+    "generated": "2026-11-30",
+    "source_sha256": "85269b45a9f3bb3dd54cbf390496b1a7e46f18430ddc3667cfb83d39088681fe",
+    "sha256": "a667643da657e886bed34e4f0d62abbaf2cbf9119a8ac7f5a59e1edd9a2ed49a",
+    "prompt": "Transparent watercolor cookbook sprite with Blueberry Pancakes and cutouts of Blueberries, Egg, Flour, Maple syrup.",
+    "dishNames": {
+      "de": "Blaubeer-Pancakes",
+      "en": "Blueberry Pancakes"
+    },
+    "ingredientNames": {
+      "de": [
+        "Blaubeeren",
+        "Ei",
+        "Mehl",
+        "Ahornsirup"
+      ],
+      "en": [
+        "Blueberries",
+        "Egg",
+        "Flour",
+        "Maple syrup"
+      ]
+    },
+    "regions": {
+      "dish": [
+        0,
+        0,
+        380,
+        512
+      ],
+      "ingredients": [
+        [
+          380,
+          0,
+          203,
+          237
+        ],
+        [
+          583,
+          0,
+          185,
+          237
+        ],
+        [
+          380,
+          237,
+          203,
+          275
+        ],
+        [
+          583,
+          237,
+          185,
+          275
+        ]
+      ]
+    },
+    "cutouts": {
+      "dish": {
+        "file": "cutouts/reproduce-this-bug-dish.webp",
+        "sha256": "13217c433b13f81c07d5d2a9385b5db869fd10ab2ee9e1975a132afc512fd60a",
+        "size": [
+          290,
+          290
+        ],
+        "source_bounds": [
+          3,
+          84,
+          375,
+          415
+        ]
+      },
+      "ingredients": [
+        {
+          "file": "cutouts/reproduce-this-bug-ingredient-0.webp",
+          "sha256": "931c0301fa68ee62f2ee7d089fe60e0bfe49582103a9562b7267a348c6ac045e",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            400,
+            84,
+            563,
+            220
+          ]
+        },
+        {
+          "file": "cutouts/reproduce-this-bug-ingredient-1.webp",
+          "sha256": "efbaafecf23f4235a2c5c3594a5e6663ac2f06662a9dcc0b8f034048518d9ca2",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            606,
+            80,
+            726,
+            227
+          ]
+        },
+        {
+          "file": "cutouts/reproduce-this-bug-ingredient-2.webp",
+          "sha256": "6cb173940dd05a5e91dd6ce79047213e41ffd4dcc299d534dd59c8db2468c7ac",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            385,
+            302,
+            566,
+            447
+          ]
+        },
+        {
+          "file": "cutouts/reproduce-this-bug-ingredient-3.webp",
+          "sha256": "da7372d294ccb762b6989abca6f2e44133434a5096a54571dc83e40fb4582eb3",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            600,
+            247,
+            727,
+            455
+          ]
+        }
+      ]
+    },
+    "cutout_method": "Crop each sprite at the widest transparent gutters, center and pad on a square canvas."
+  },
+  {
+    "id": "handle-my-pr-feedback",
+    "file": "handle-my-pr-feedback.webp",
+    "dish": "Roasted Eggplant",
+    "ingredients": [
+      "Eggplant",
+      "Sesame seeds",
+      "Parsley",
+      "Lemon"
+    ],
+    "generator": "built-in image_gen",
+    "generated": "2026-11-30",
+    "source_sha256": "f0e73e385fe20d5de6e41373ba58a0bd60e25f957bd4aceb153cf322b7f14c5c",
+    "sha256": "e2ba54088f0b315ebdcfa5beca01bd31f20beab1241564450748e098d772b08b",
+    "prompt": "Transparent watercolor cookbook sprite with Roasted Eggplant and cutouts of Eggplant, Sesame seeds, Parsley, Lemon.",
+    "dishNames": {
+      "de": "Ofen-Aubergine",
+      "en": "Roasted Eggplant"
+    },
+    "ingredientNames": {
+      "de": [
+        "Aubergine",
+        "Sesam",
+        "Petersilie",
+        "Zitrone"
+      ],
+      "en": [
+        "Eggplant",
+        "Sesame seeds",
+        "Parsley",
+        "Lemon"
+      ]
+    },
+    "regions": {
+      "dish": [
+        0,
+        0,
+        377,
+        512
+      ],
+      "ingredients": [
+        [
+          377,
+          0,
+          198,
+          267
+        ],
+        [
+          575,
+          0,
+          193,
+          267
+        ],
+        [
+          377,
+          267,
+          198,
+          245
+        ],
+        [
+          575,
+          267,
+          193,
+          245
+        ]
+      ]
+    },
+    "cutouts": {
+      "dish": {
+        "file": "cutouts/handle-my-pr-feedback-dish.webp",
+        "sha256": "ccda8fe38f3cd53ff16d7a3ff1549e1c6a36f1c1435e9c7ad4d370cad712c7d0",
+        "size": [
+          290,
+          290
+        ],
+        "source_bounds": [
+          4,
+          80,
+          371,
+          436
+        ]
+      },
+      "ingredients": [
+        {
+          "file": "cutouts/handle-my-pr-feedback-ingredient-0.webp",
+          "sha256": "ba45ea5e9a875c51f7ddbe8e809118add39c37e476cdce5c7efce58d6f5e0816",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            398,
+            15,
+            564,
+            258
+          ]
+        },
+        {
+          "file": "cutouts/handle-my-pr-feedback-ingredient-1.webp",
+          "sha256": "4338b9cee6b7a55f169fadfc56558e84abcbd2a7536ef9478a62d809696d9b8c",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            586,
+            93,
+            750,
+            241
+          ]
+        },
+        {
+          "file": "cutouts/handle-my-pr-feedback-ingredient-2.webp",
+          "sha256": "a5e0d8fb0705bd103dfbc5d4494f36cc6f7ceb690020a43b53515f9babf88f7d",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            382,
+            276,
+            561,
+            471
+          ]
+        },
+        {
+          "file": "cutouts/handle-my-pr-feedback-ingredient-3.webp",
+          "sha256": "b143baef4f84319f48d788edaf8c88f0d5af35589c781e3ba9b7e68d78878f9d",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            591,
+            309,
+            745,
+            448
+          ]
+        }
+      ]
+    },
+    "cutout_method": "Crop each sprite at the widest transparent gutters, center and pad on a square canvas."
   }
 ]

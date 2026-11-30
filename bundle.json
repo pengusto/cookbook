@@ -1,7 +1,7 @@
 {
   "name": "cookbook-by-pengusto",
-  "version": "0.8.0",
-  "description": "Twenty-six workflows for coding agents, including situational advice and upstream contributions.",
+  "version": "0.8.1",
+  "description": "Twenty-eight workflows for coding agents, including bug reproduction and upstream pull request feedback.",
   "author": {
     "name": "Pengusto"
   },
@@ -22,6 +22,7 @@
     "you-got-this",
     "are-we-cooking",
     "why-is-it-broken",
+    "reproduce-this-bug",
     "can-we-simplify",
     "review-my-changes",
     "did-i-leak",
@@ -32,6 +33,7 @@
     "here-we-go-again",
     "should-i-contribute",
     "draft-my-pr",
+    "handle-my-pr-feedback",
     "clean-up-after-my-pr"
   ],
   "keywords": [
@@ -46,5 +48,5 @@
     "kitchen"
   ],
   "store_variant": "kitchen",
-  "sidebar_version": "0.8.0"
+  "sidebar_version": "0.8.1"
 }

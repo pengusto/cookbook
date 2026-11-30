@@ -1,0 +1,4 @@
+interface:
+  display_name: "{{TITLE}}"
+  short_description: "Triage PR feedback and verify requested fixes"
+  default_prompt: "Use ${{ID}} to review outstanding feedback and checks on this PR and tell me what needs action."
