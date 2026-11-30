@@ -1,8 +1,8 @@
 # Cookbook by Pengusto
 
-Version 0.9.0 · Codex · plain
+Version 0.10.0 · Codex · plain
 
-27 workflows for planning a project, checking progress, recovering chat context, reviewing exposure and legal questions, preparing a release, drafting change notes and finishing a chat. Open a fresh host session after installation, then invoke a workflow with your request.
+28 workflows for planning a project, checking progress, recovering chat context, reviewing exposure and legal questions, preparing a release, drafting change notes and finishing a chat. Open a fresh host session after installation, then invoke a workflow with your request.
 
 | Workflow | Invocation |
 |---|---|
@@ -33,6 +33,7 @@ Version 0.9.0 · Codex · plain
 | Draft My PR | `$draft-my-pr` |
 | Handle My PR Feedback | `$handle-my-pr-feedback` |
 | Clean Up After My PR | `$clean-up-after-my-pr` |
+| Catch Up With Upstream | `$catch-up-with-upstream` |
 
 Start with a small request: ask the planning workflow for a three-project portfolio plan, or ask the release-readiness workflow to review the current repository without publishing. Reviews report findings and limits; they do not certify security or legal compliance.
 
