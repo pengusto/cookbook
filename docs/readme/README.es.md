@@ -72,37 +72,37 @@ python3 scripts/launch_check.py
 
 ## La carta de recetas
 
-[RECIPES.md](../../RECIPES.md)
+Todos los platos con sus ingredientes están en [RECIPES.md](../../RECIPES.md).
 
-| Plain | Kitchen |
-|---|---|
-| How Would You Handle This? | Ask the Chef |
-| Find Our Work | Find the Recipe |
-| Where Does This Chat Belong? | Find the Kitchen |
-| Sort and Triage | Sort the Ingredients |
-| Catch Me Up | Back to the Kitchen |
-| Where Were We? | What Was I Cooking? |
-| Untangle This Chat | Split the Menu |
-| Help Me Focus | One Dish at a Time |
-| How Do I Start? | Prep the Kitchen |
-| Finish My Prompt | Finish My Order |
-| Which Name Wins? | Name That Dish |
-| You Got This | You’re the Chef |
-| Am I Making Progress? | Are We Cooking? |
-| Why Is It Broken? | Find the Bad Ingredient |
-| Reproduce This Bug | Make It Happen Again |
-| Can We Simplify? | Trim the Recipe |
-| Review My Changes | Taste Before Serving |
-| Did I Leak? | Keep the Recipe Secret |
-| Will They Sue Me? | Can I Serve This? |
-| Am I Ready to Share? | Ready to Serve |
-| What Did We Change? | What’s New on the Menu? |
-| Can We Finish? | Close the Kitchen |
-| Here We Go Again | Why Did It Burn? |
-| Should I Contribute? | Can I Cook This? |
-| Draft My PR | Plate the Dish |
-| Handle My PR Feedback | Touch Up the Dish |
-| Clean Up After My PR | Wash Up After Cooking |
+| Plain | Kitchen | Qué hace | Cuándo ayuda |
+|---|---|---|---|
+| How Would You Handle This? | Ask the Chef | Consejos, skills adecuados e introducción a Cookbook | Al empezar o cuando te atascas |
+| Find Our Work | Find the Recipe | Encontrar el chat, repositorio o archivo anterior correcto | No sabes dónde está el trabajo anterior o qué versión corresponde |
+| Where Does This Chat Belong? | Find the Kitchen | Asignar un chat al proyecto adecuado | Un chat necesita un proyecto |
+| Sort and Triage | Sort the Ingredients | Clasificar correos u otros elementos | Una bandeja o colección necesita orden |
+| Catch Me Up | Back to the Kitchen | Retomar un proyecto tras una pausa larga | Cuando hace falta recordar objetivos, decisiones y estado actual |
+| Where Were We? | What Was I Cooking? | Recuperar objetivos, decisiones y estado | Tras una pausa necesitas el contexto |
+| Untangle This Chat | Split the Menu | Ordena la conversación y detecta temas para otros chats | Una conversación se ha vuelto difícil de seguir |
+| Help Me Focus | One Dish at a Time | Haz las respuestas más fáciles de seguir y utilizar | Se pide un estilo centrado o adaptado al TDAH |
+| How Do I Start? | Prep the Kitchen | De la idea al primer paso verificable | Una idea necesita un comienzo concreto |
+| Finish My Prompt | Finish My Order | Completar un prompt iniciado según el contexto | Cuando falta el autocompletado o una idea queda incompleta |
+| Which Name Wins? | Name That Dish | Encontrar juntos nombres Plain y Kitchen | Cuando un producto o skill necesita nombres adecuados |
+| You Got This | You’re the Chef | Llevar un objetivo hasta un resultado implementado y verificado | Cuando quieras delegar un objetivo del proyecto y su implementación |
+| Am I Making Progress? | Are We Cooking? | Comprobar si el enfoque lleva al objetivo | Quieres saber si el trabajo avanza |
+| Why Is It Broken? | Find the Bad Ingredient | Reproducir un fallo actual y verificar una corrección concreta | Hay un fallo ahora; no es una retrospectiva del trabajo anterior |
+| Reproduce This Bug | Make It Happen Again | Reproducir un fallo | Cuando conoces el síntoma pero faltan pasos fiables |
+| Can We Simplify? | Trim the Recipe | Simplificar un flujo concreto conservando su comportamiento | Complejidad innecesaria en un área, sin reescribir el repositorio |
+| Review My Changes | Taste Before Serving | Revisar un cambio para detectar defectos y regresiones concretos | Revisión técnica del diff sin reparaciones automáticas |
+| Did I Leak? | Keep the Recipe Secret | Revisar contenido sensible antes de compartir | Quieres compartir archivos o un repositorio |
+| Will They Sue Me? | Can I Serve This? | Delimitar cuestiones legales y barreras de uso | Antes de publicar o ante una pregunta concreta |
+| Am I Ready to Share? | Ready to Serve | Preparar un proyecto para su publicación | Otros deben entender y usar tu proyecto |
+| What Did We Change? | What’s New on the Menu? | Redactar cambios a partir de pruebas | Una versión o una etapa ha terminado |
+| Can We Finish? | Close the Kitchen | Cerrar el trabajo o preparar el relevo | Una etapa termina o necesita relevo |
+| Here We Go Again | Why Did It Burn? | Aprender de los intentos anteriores | Cuando se repiten errores o consejos sin aplicar |
+| Should I Contribute? | Can I Cook This? | Evaluar una contribución | Cuando detectas un problema al usar una herramienta |
+| Draft My PR | Plate the Dish | Preparar un borrador local de PR | Cuando quieres que se pueda revisar tu contribución |
+| Handle My PR Feedback | Touch Up the Dish | Resolver comentarios de una PR | Cuando una PR abierta recibe nuevos comentarios |
+| Clean Up After My PR | Wash Up After Cooking | Limpiar tras una PR | Cuando la PR se integra, cierra o sustituye |
 
 Otros modos: `$prep-the-kitchen explain <flujo>` explica el código; `$prep-the-kitchen choose <decisión>` compara opciones; `$ready-to-serve verify-live <destino>` verifica la entrega; `$close-the-kitchen handoff <destino>` prepara el relevo. Plain usa `$how-do-i-start`, `$am-i-ready-to-share` y `$can-we-finish` con los mismos argumentos. Estas solicitudes solas no autorizan cambios; preparar un relevo no completa una transferencia.
 

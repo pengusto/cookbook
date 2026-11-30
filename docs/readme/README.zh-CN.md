@@ -72,37 +72,37 @@ python3 scripts/launch_check.py
 
 ## 配方菜单
 
-[RECIPES.md](../../RECIPES.md)
+所有菜品及其配料见 [RECIPES.md](../../RECIPES.md)。
 
-| Plain | Kitchen |
-|---|---|
-| How Would You Handle This? | Ask the Chef |
-| Find Our Work | Find the Recipe |
-| Where Does This Chat Belong? | Find the Kitchen |
-| Sort and Triage | Sort the Ingredients |
-| Catch Me Up | Back to the Kitchen |
-| Where Were We? | What Was I Cooking? |
-| Untangle This Chat | Split the Menu |
-| Help Me Focus | One Dish at a Time |
-| How Do I Start? | Prep the Kitchen |
-| Finish My Prompt | Finish My Order |
-| Which Name Wins? | Name That Dish |
-| You Got This | You’re the Chef |
-| Am I Making Progress? | Are We Cooking? |
-| Why Is It Broken? | Find the Bad Ingredient |
-| Reproduce This Bug | Make It Happen Again |
-| Can We Simplify? | Trim the Recipe |
-| Review My Changes | Taste Before Serving |
-| Did I Leak? | Keep the Recipe Secret |
-| Will They Sue Me? | Can I Serve This? |
-| Am I Ready to Share? | Ready to Serve |
-| What Did We Change? | What’s New on the Menu? |
-| Can We Finish? | Close the Kitchen |
-| Here We Go Again | Why Did It Burn? |
-| Should I Contribute? | Can I Cook This? |
-| Draft My PR | Plate the Dish |
-| Handle My PR Feedback | Touch Up the Dish |
-| Clean Up After My PR | Wash Up After Cooking |
+| Plain | Kitchen | 作用 | 适用场景 |
+|---|---|---|---|
+| How Would You Handle This? | Ask the Chef | 建议、合适的技能和 Cookbook 介绍 | 刚开始使用或遇到卡点时 |
+| Find Our Work | Find the Recipe | 找到之前正确的聊天、仓库或成果文件 | 不清楚之前工作的所在位置或正确版本 |
+| Where Does This Chat Belong? | Find the Kitchen | 将聊天归入合适的项目 | 聊天需要归属项目时 |
+| Sort and Triage | Sort the Ingredients | 整理邮件或其他待处理事项 | 收件箱或集合需要整理时 |
+| Catch Me Up | Back to the Kitchen | 长时间暂停后重新了解项目 | 需要回顾目标、决定和当前状态时 |
+| Where Were We? | What Was I Cooking? | 找回目标、决定和当前进度 | 暂停后需要恢复上下文 |
+| Untangle This Chat | Split the Menu | 梳理对话并找出适合另开聊天的主题 | 对话变得复杂、难以跟进时 |
+| Help Me Focus | One Dish at a Time | 让回答更容易集中注意力并付诸行动 | 用户要求专注或 ADHD 友好的沟通方式时 |
+| How Do I Start? | Prep the Kitchen | 从想法迈向可验证的第一步 | 想法需要一个具体的起点 |
+| Finish My Prompt | Finish My Order | 根据上下文补全未写完的提示词 | 自动补全缺失或想法尚未完整时 |
+| Which Name Wins? | Name That Dish | 同时构思Plain和Kitchen名称 | 产品或技能需要合适名称时 |
+| You Got This | You’re the Chef | 接手目标，推进到完成实现并验证的成果 | 当你想把项目目标及其实现交给助手时 |
+| Am I Making Progress? | Are We Cooking? | 检查当前方法是否通向目标 | 你想知道工作是否在推进 |
+| Why Is It Broken? | Find the Bad Ingredient | 复现当前故障并验证针对性的修复 | 现在发生的具体故障，而非对过去工作模式的复盘 |
+| Reproduce This Bug | Make It Happen Again | 复现缺陷 | 已知现象但缺少可靠步骤时 |
+| Can We Simplify? | Trim the Recipe | 在保留行为的前提下简化选定流程 | 处理选定范围内的多余复杂性，不重写整个仓库 |
+| Review My Changes | Taste Before Serving | 审查变更中的具体缺陷和回归 | 技术性差异审查，不自动修复 |
+| Did I Leak? | Keep the Recipe Secret | 分享前检查敏感内容 | 你准备分享文件或代码仓库 |
+| Will They Sue Me? | Can I Serve This? | 明确法律问题和使用障碍 | 发布前或有具体问题时 |
+| Am I Ready to Share? | Ready to Serve | 为项目公开发布做准备 | 其他人需要理解和使用项目 |
+| What Did We Change? | What’s New on the Menu? | 根据已核实的变更撰写说明 | 一个版本或工作阶段已经完成 |
+| Can We Finish? | Close the Kitchen | 有意识地结束工作或准备交接 | 一个阶段完成或需要交接 |
+| Here We Go Again | Why Did It Burn? | 从过去的尝试中学习 | 当失败或未落实的建议反复出现时 |
+| Should I Contribute? | Can I Cook This? | 评估上游贡献 | 使用工具时发现问题或改进机会 |
+| Draft My PR | Plate the Dish | 准备本地 PR 草稿 | 准备让他人审阅贡献时 |
+| Handle My PR Feedback | Touch Up the Dish | 处理 PR 反馈 | 进行中的 PR 收到新反馈时 |
+| Clean Up After My PR | Wash Up After Cooking | PR 结束后清理 | PR 被合并、关闭或替代时 |
 
 其他模式：`$prep-the-kitchen explain <flow>` 解释现有代码，`$prep-the-kitchen choose <decision>` 比较方案，`$ready-to-serve verify-live <target>` 验证实际交付，`$close-the-kitchen handoff <destination>` 准备交接。Plain 使用相同参数配合 `$how-do-i-start`、`$am-i-ready-to-share` 和 `$can-we-finish`。这些请求本身不授权修改；准备交接不代表已经完成转移。
 

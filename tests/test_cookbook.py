@@ -407,3 +407,14 @@ class RecipeListContracts(unittest.TestCase):
                 self.assertIn('$' + row['install_ids']['plain'], recipes)
                 self.assertIn(food[row['id']]['dishNames']['en'][1:], recipes)
                 self.assertIn(f"| {row['title']} | {row['cooking_title']} |", readme)
+
+class LocalizedReadmeMenuContracts(unittest.TestCase):
+    def test_localized_readmes_describe_every_skill_like_the_book(self):
+        import json
+        locales = json.loads((app.ROOT / 'ui/locales.json').read_text())
+        for language in ('de', 'fr', 'es', 'pt-BR', 'ja', 'ko', 'zh-CN'):
+            readme = (app.ROOT / f'docs/readme/README.{language}.md').read_text()
+            summaries = locales[language]['summaries'].split('|')
+            for row, summary in zip(app.catalog(), summaries):
+                with self.subTest(language=language, skill=row['id']):
+                    self.assertIn(f"| {row['title']} | {row['cooking_title']} | {summary.strip().rstrip('.。')} |", readme)

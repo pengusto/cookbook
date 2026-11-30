@@ -72,37 +72,37 @@ python3 scripts/launch_check.py
 
 ## レシピメニュー
 
-[RECIPES.md](../../RECIPES.md)
+すべての料理と材料の一覧は [RECIPES.md](../../RECIPES.md) にあります。
 
-| Plain | Kitchen |
-|---|---|
-| How Would You Handle This? | Ask the Chef |
-| Find Our Work | Find the Recipe |
-| Where Does This Chat Belong? | Find the Kitchen |
-| Sort and Triage | Sort the Ingredients |
-| Catch Me Up | Back to the Kitchen |
-| Where Were We? | What Was I Cooking? |
-| Untangle This Chat | Split the Menu |
-| Help Me Focus | One Dish at a Time |
-| How Do I Start? | Prep the Kitchen |
-| Finish My Prompt | Finish My Order |
-| Which Name Wins? | Name That Dish |
-| You Got This | You’re the Chef |
-| Am I Making Progress? | Are We Cooking? |
-| Why Is It Broken? | Find the Bad Ingredient |
-| Reproduce This Bug | Make It Happen Again |
-| Can We Simplify? | Trim the Recipe |
-| Review My Changes | Taste Before Serving |
-| Did I Leak? | Keep the Recipe Secret |
-| Will They Sue Me? | Can I Serve This? |
-| Am I Ready to Share? | Ready to Serve |
-| What Did We Change? | What’s New on the Menu? |
-| Can We Finish? | Close the Kitchen |
-| Here We Go Again | Why Did It Burn? |
-| Should I Contribute? | Can I Cook This? |
-| Draft My PR | Plate the Dish |
-| Handle My PR Feedback | Touch Up the Dish |
-| Clean Up After My PR | Wash Up After Cooking |
+| Plain | Kitchen | 内容 | 役立つ場面 |
+|---|---|---|---|
+| How Would You Handle This? | Ask the Chef | 助言、適したスキル、Cookbook の紹介 | 使い始めるときや行き詰まったとき |
+| Find Our Work | Find the Recipe | 以前の正しいチャット、リポジトリや成果物を探す | 以前の作業の場所や適切な版が分からない |
+| Where Does This Chat Belong? | Find the Kitchen | チャットを適切なプロジェクトに割り当てます | チャットの所属先が必要なとき |
+| Sort and Triage | Sort the Ingredients | メールなどの受信項目を整理します | 受信箱やコレクションを整理するとき |
+| Catch Me Up | Back to the Kitchen | 長い休止後にプロジェクトへ戻る | 目的や決定、現在の状況を思い出したいとき |
+| Where Were We? | What Was I Cooking? | 目標、決定事項、現在地を振り返る | 中断後に背景を取り戻したいとき |
+| Untangle This Chat | Split the Menu | チャットを整理し、別チャットに適した話題を見つける | 会話が複雑で追いにくくなったとき |
+| Help Me Focus | One Dish at a Time | 回答を読みやすく行動しやすくする | 集中しやすい形式やADHDに配慮した形式の依頼時 |
+| How Do I Start? | Prep the Kitchen | アイデアから検証できる最初の一歩へ | アイデアを具体的に始めたいとき |
+| Finish My Prompt | Finish My Order | 文脈に沿って書きかけのプロンプトを補う | 自動補完がないときや考えが途中のとき |
+| Which Name Wins? | Name That Dish | PlainとKitchenの名前を一緒に考える | 製品やスキルに合う名前が必要なとき |
+| You Got This | You’re the Chef | 目標を引き受け、実装と検証を終えた成果まで進める | プロジェクトの目標と、その実現を任せたいとき |
+| Am I Making Progress? | Are We Cooking? | 今の進め方が目標につながるか確認 | 作業が進んでいるか知りたいとき |
+| Why Is It Broken? | Find the Bad Ingredient | 現在の不具合を再現し、対象を絞った修正を検証する | 今発生している具体的な不具合。過去の作業の振り返りとは別 |
+| Reproduce This Bug | Make It Happen Again | バグを再現する | 症状は分かるが手順が不明なとき |
+| Can We Simplify? | Trim the Recipe | 選んだ処理を動作を保って簡素化する | 指定範囲の不要な複雑さが対象。全体の書き直しではない |
+| Review My Changes | Taste Before Serving | 変更から具体的な不具合と回帰を見つける | 自動修正を伴わない技術的な差分レビュー |
+| Did I Leak? | Keep the Recipe Secret | 共有前に機密情報を確認 | ファイルやリポジトリを共有したいとき |
+| Will They Sue Me? | Can I Serve This? | 法律上の疑問と利用上の障壁を整理 | 公開前、または具体的な疑問があるとき |
+| Am I Ready to Share? | Ready to Serve | プロジェクトの公開準備を確認 | 他の人がプロジェクトを使う前に |
+| What Did We Change? | What’s New on the Menu? | 確認できた変更から更新内容を書く | バージョンや作業範囲が完成したとき |
+| Can We Finish? | Close the Kitchen | 作業を締めくくる、または引き継ぐ | 作業を終了、または引き継ぐとき |
+| Here We Go Again | Why Did It Burn? | 過去の試行から学ぶ | 失敗や未実行の提案が繰り返されるとき |
+| Should I Contribute? | Can I Cook This? | 上流への貢献を検討 | ツールの利用中に問題や改善点に気づいたとき |
+| Draft My PR | Plate the Dish | PR の下書きを準備 | 貢献をレビューに備えるとき |
+| Handle My PR Feedback | Touch Up the Dish | PR の指摘に対応する | 進行中の PR に新しい指摘が届いたとき |
+| Clean Up After My PR | Wash Up After Cooking | PR 後の片付け | PR がマージ、終了、または置き換えられたとき |
 
 追加モード：`$prep-the-kitchen explain <flow>` は既存コードを説明し、`$prep-the-kitchen choose <decision>` は選択肢を比較します。`$ready-to-serve verify-live <target>` は実際の配信を確認し、`$close-the-kitchen handoff <destination>` は引き継ぎを準備します。Plain では同じ引数で `$how-do-i-start`、`$am-i-ready-to-share`、`$can-we-finish` を使います。これらの依頼だけでは変更を許可せず、引き継ぎの準備は転送の完了ではありません。
 
