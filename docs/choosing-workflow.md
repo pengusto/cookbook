@@ -11,8 +11,7 @@ verwenden Codex-Syntax; für Claude Code gilt die Syntax im Absatz oben.
 
 | Your question / Deine Frage | Plain | Kitchen | Result / Ergebnis |
 |---|---|---|---|
-| Which workflow fits? / Welcher Ablauf passt? | Explain the Cookbook | Show Me the Kitchen | One recommendation / Eine Empfehlung |
-| What would you do next? / Was würdest du jetzt tun? | How Would You Handle This? | Ask the Chef | Advice, a skill or a short sequence / Rat, ein Skill oder eine kurze Abfolge |
+| Which workflow fits, or what would you do next? / Welcher Ablauf passt, was würdest du jetzt tun? | How Would You Handle This? | Ask the Chef | Advice, a skill or a short sequence / Rat, ein Skill oder eine kurze Abfolge |
 | Where did we start? / Wo hatten wir angefangen? | Find Our Work | Find the Recipe | Verified source match / Bestätigte Originalquelle |
 | Where does this chat belong? / Wohin gehört dieser Chat? | Where Does This Chat Belong? | Find the Kitchen | Project recommendation or requested assignment / Projektempfehlung oder beauftragte Zuordnung |
 | What needs attention? / Was ist zu tun? | Sort and Triage | Sort the Ingredients | Scoped triage and requested organization / Einordnung und beauftragte Sortierung |

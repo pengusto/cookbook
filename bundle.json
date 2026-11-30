@@ -1,13 +1,12 @@
 {
   "name": "cookbook-by-pengusto",
-  "version": "0.8.1",
-  "description": "Twenty-eight workflows for coding agents, including bug reproduction and upstream pull request feedback.",
+  "version": "0.9.0",
+  "description": "Twenty-seven workflows for coding agents, with one advisor entry for orientation and next steps.",
   "author": {
     "name": "Pengusto"
   },
   "license": "MIT",
   "skills": [
-    "explain-the-cookbook",
     "how-would-you-handle-this",
     "find-our-work",
     "find-chat-project",
@@ -48,5 +47,5 @@
     "kitchen"
   ],
   "store_variant": "kitchen",
-  "sidebar_version": "0.8.1"
+  "sidebar_version": "0.9.0"
 }

@@ -297,7 +297,6 @@ class NewWorkflowInstallationContracts(unittest.TestCase):
             'finish-my-prompt': 'finish-my-order',
             'which-name-wins': 'name-that-dish',
             'you-got-this': 'youre-the-chef',
-            'explain-the-cookbook': 'show-me-the-kitchen',
             'why-is-it-broken': 'find-the-bad-ingredient',
             'review-my-changes': 'taste-before-serving',
             'can-we-simplify': 'trim-the-recipe',

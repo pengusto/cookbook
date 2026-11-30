@@ -1,39 +1,11 @@
 [
   {
-    "id": "explain-the-cookbook",
-    "title": "Explain the Cookbook",
-    "cooking_title": "Show Me the Kitchen",
-    "phase": "Einführung",
-    "summary": "Cookbook verstehen, den passenden Skill wählen und richtig aufrufen.",
-    "when": "Beim Einstieg oder wenn unklar ist, welcher Workflow zur Situation passt.",
-    "ingredients": "Aktuelle Skill-Liste, installierte Namenswelt, Frage und gewünschtes Ergebnis.",
-    "steps": "Sammlung einordnen; ähnliche Zwecke unterscheiden; passenden Skill empfehlen; konkreten Aufruf zeigen.",
-    "verify": "Nur tatsächlich verfügbare Aufrufe nennen; Anzeigenamen und installierte IDs unterscheiden.",
-    "result": "Verständliche Orientierung mit einer passenden Empfehlung und einem editierbaren Beispiel.",
-    "limits": "Erklärt und empfiehlt; keine automatische Ausführung, Installation oder Freigabe.",
-    "prompt": "${{ID}} Erkläre mir Cookbook und welchen Skill ich nach einer langen Projektpause nutzen sollte.",
-    "status": "source",
-    "license": "MIT",
-    "revision": null,
-    "repository": null,
-    "files": {
-      "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
-      "SKILL.md": "f392d9f5e1f75f8ccc187b32ce48b487fda865b8524a6bdb608b8cdccbd86862",
-      "agents/openai.yaml": "276fe7b61fe3887bcde70ad8bc40ade7f4420d0b35973f796b48a0e3f88d12b6"
-    },
-    "install_ids": {
-      "plain": "explain-the-cookbook",
-      "kitchen": "show-me-the-kitchen"
-    },
-    "chapter": "orientation"
-  },
-  {
     "id": "how-would-you-handle-this",
     "title": "How Would You Handle This?",
     "cooking_title": "Ask the Chef",
     "phase": "Beratung",
-    "summary": "Eine Einschätzung, einen passenden Skill oder eine sinnvolle Reihenfolge bekommen.",
-    "when": "Wenn du festhängst, zwischen Wegen schwankst oder mitten in der Arbeit Rat brauchst.",
+    "summary": "Rat zur aktuellen Lage, passende Skills und eine kurze Einführung in Cookbook.",
+    "when": "Beim Einstieg, wenn du festhängst oder nicht weißt, welcher Skill passt.",
     "ingredients": "Ziel; Arbeitsstand; offener Punkt; verfügbare Skills.",
     "steps": "Situation erfassen; Rat geben; passende Skills wählen; nächsten Schritt nennen.",
     "verify": "Aufrufe sind im aktiven Host verfügbar und die Reihenfolge berücksichtigt bereits erledigte Arbeit.",
@@ -46,7 +18,7 @@
     "repository": null,
     "files": {
       "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
-      "SKILL.md": "ea41b80752869a96f36bd24fb2cd34fcae183ac2f8661d1c84cbee2798d47994",
+      "SKILL.md": "a578e6f368cd51850c4b3ee36a3b7603a237a28def721210af827ff29fe0da90",
       "agents/openai.yaml": "bfe011ea4ef49b275a14105b000b2e181838bcc4c463d5d744b7a9a8addf9a32"
     },
     "install_ids": {

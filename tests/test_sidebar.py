@@ -54,7 +54,7 @@ class SidebarContracts(unittest.TestCase):
             self.assertIn("let appearance='system'", text)
             for locale in data['locales'].values():
                 for index, row in enumerate(builder.catalog()):
-                    if row['id'] in ('explain-the-cookbook', 'you-got-this', 'why-is-it-broken', 'review-my-changes', 'can-we-simplify', 'find-our-work', 'find-chat-project', 'sort-and-triage'):
+                    if row['id'] in ('how-would-you-handle-this', 'you-got-this', 'why-is-it-broken', 'review-my-changes', 'can-we-simplify', 'find-our-work', 'find-chat-project', 'sort-and-triage'):
                         self.assertEqual(len(locale['stepNotes'+str(index)]), 4)
                 self.assertEqual(len(locale['verifications']), len(builder.catalog()))
                 self.assertEqual(len(locale['ingredientLists']), len(builder.catalog()))
@@ -66,7 +66,7 @@ class SidebarContracts(unittest.TestCase):
             self.assertIn('page-turn-leaf', text)
             self.assertIn('data:image/webp;base64,', text)
             self.assertIn('data:font/woff2;base64,', text)
-            # The self-contained HTML embeds 28 recipes, their artwork and fonts.
+            # The self-contained HTML embeds 27 recipes, their artwork and fonts.
             self.assertLess(len(files['ui/index.html']), 3456 * 1024)
             self.assertIn('licenses/animejs.txt', files)
             self.assertIn('licenses/caveat.txt', files)

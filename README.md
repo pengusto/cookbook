@@ -14,11 +14,11 @@ Project: **Cookbook by Pengusto** · GitHub repository: [`pengusto/cookbook`](ht
 
 **A recipe for the next step in your coding chat.**
 
-Cookbook gives developers using Codex or Claude Code 28 focused workflows: plan a project, check progress, recover context after a break, review before sharing, and close with a useful handoff. Pick a recipe when you need it; your host and model carry out the work.
+Cookbook gives developers using Codex or Claude Code 27 focused workflows: plan a project, check progress, recover context after a break, review before sharing, and close with a useful handoff. Pick a recipe when you need it; your host and model carry out the work.
 
 Choose **Plain questions** or **Kitchen names**. Both are built from the same maintained instructions; install one naming style per host.
 
-**Experimental public beta · 0.8.1.** [Browse the recipes](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**Experimental public beta · 0.9.0.** [Browse the recipes](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## Quickstart: choose one naming style
 
@@ -34,10 +34,10 @@ codex plugin add cookbook-by-pengusto@cookbook-by-pengusto-local
 After installation, start a fresh Codex session and try:
 
 ```text
-$show-me-the-kitchen Explain Cookbook and recommend a workflow for returning to a project after a long break.
+$ask-the-chef Explain Cookbook and recommend a workflow for returning to a project after a long break.
 ```
 
-The guide explains and recommends; it does not execute the recommended workflow. For Plain, use `--ref plain` during installation and `$explain-the-cookbook` in the chat.
+Ask the Chef explains Cookbook, gives advice and recommends workflows. It runs a recommended workflow only when you ask. For Plain, use `--ref plain` during installation and `$how-would-you-handle-this` in the chat.
 
 Claude Code — first run the build and verification commands below:
 
@@ -56,7 +56,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 56 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 54 individual ZIPs + `SHA256SUMS`.
 
 ## Build and verify
 
@@ -74,8 +74,7 @@ Every dish with its ingredients is listed in [RECIPES.md](RECIPES.md).
 
 | Plain | Kitchen | What it does | Why it helps |
 |---|---|---|---|
-| Explain the Cookbook | Show Me the Kitchen | Explains what Cookbook offers and which skill fits your question. | You find the right recipe without reading every skill. |
-| How Would You Handle This? | Ask the Chef | Gives advice on your current situation and, if useful, an order of skills to use. | You get unstuck mid-task with a concrete next step. |
+| How Would You Handle This? | Ask the Chef | Explains Cookbook, gives advice on your current situation and suggests skills in a sensible order. | One place to start, whether you are new or stuck mid-task. |
 | Find Our Work | Find the Recipe | Finds an earlier chat, repository or file when you no longer know where it is. | Lost work turns up with a verified source. |
 | Where Does This Chat Belong? | Find the Kitchen | Suggests which project a chat belongs to and moves it on request. | Your chats stay organized by project. |
 | Sort and Triage | Sort the Ingredients | Sorts a pile of emails, files, tasks or links by relevance and next action. | You see what matters first. |

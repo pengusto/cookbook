@@ -16,11 +16,11 @@
 
 **코딩 대화의 다음 단계를 위한 레시피.**
 
-Cookbook은 Codex 또는 Claude Code를 사용하는 개발자에게 28개의 집중된 워크플로를 제공합니다. 프로젝트 계획, 진행 상황 점검, 휴식 후 맥락 복구, 공유 전 검토, 유용한 인계 정리에 활용하세요. 필요할 때 레시피를 선택하면 호스트와 모델이 작업을 수행합니다.
+Cookbook은 Codex 또는 Claude Code를 사용하는 개발자에게 27개의 집중된 워크플로를 제공합니다. 프로젝트 계획, 진행 상황 점검, 휴식 후 맥락 복구, 공유 전 검토, 유용한 인계 정리에 활용하세요. 필요할 때 레시피를 선택하면 호스트와 모델이 작업을 수행합니다.
 
 **쉬운 질문** 또는 **요리 이름**을 선택하세요. 두 스타일은 같은 관리 지침에서 생성되며, 호스트마다 하나의 이름 체계를 설치합니다.
 
-**실험적 공개 베타 · 0.8.1.** [레시피 둘러보기](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**실험적 공개 베타 · 0.9.0.** [레시피 둘러보기](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## 빠른 시작: 이름 체계 선택
 
@@ -36,10 +36,10 @@ codex plugin add cookbook-by-pengusto@cookbook-by-pengusto-local
 설치 후 새 Codex 세션을 열고 다음을 입력하세요:
 
 ```text
-$show-me-the-kitchen Cookbook을 설명하고 오랜 휴식 후 프로젝트에 복귀할 때 사용할 워크플로를 추천해 주세요.
+$ask-the-chef Cookbook을 설명하고 오랜 휴식 후 프로젝트에 복귀할 때 사용할 워크플로를 추천해 주세요.
 ```
 
-가이드는 설명하고 추천하며 추천한 워크플로를 실행하지 않습니다. Plain은 설치 시 `--ref plain`, 대화에서는 `$explain-the-cookbook`을 사용하세요.
+가이드는 설명하고 추천하며 추천한 워크플로를 실행하지 않습니다. Plain은 설치 시 `--ref plain`, 대화에서는 `$how-would-you-handle-this`을 사용하세요.
 
 Claude Code — 먼저 아래의 빌드 및 검증 명령을 실행하세요:
 
@@ -58,7 +58,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 56 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 54 individual ZIPs + `SHA256SUMS`.
 
 ## 빌드 및 검증
 
@@ -76,7 +76,6 @@ python3 scripts/launch_check.py
 
 | Plain | Kitchen |
 |---|---|
-| Explain the Cookbook | Show Me the Kitchen |
 | How Would You Handle This? | Ask the Chef |
 | Find Our Work | Find the Recipe |
 | Where Does This Chat Belong? | Find the Kitchen |

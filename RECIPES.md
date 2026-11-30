@@ -6,8 +6,7 @@ Every Cookbook skill is a recipe with its own dish illustration and four ingredi
 
 | Skill | What it does | Why it helps | Dish | Ingredients |
 |---|---|---|---|---|
-| **Show Me the Kitchen** `$show-me-the-kitchen`<br>Explain the Cookbook `$explain-the-cookbook` | Explains what Cookbook offers and which skill fits your question. | You find the right recipe without reading every skill. | Ramen | ramen noodles, shiitake mushrooms, soft-boiled egg, baby bok choy |
-| **Ask the Chef** `$ask-the-chef`<br>How Would You Handle This? `$how-would-you-handle-this` | Gives advice on your current situation and, if useful, an order of skills to use. | You get unstuck mid-task with a concrete next step. | Miso Soup | tofu cube, wakame, scallions, miso paste |
+| **Ask the Chef** `$ask-the-chef`<br>How Would You Handle This? `$how-would-you-handle-this` | Explains Cookbook, gives advice on your current situation and suggests skills in a sensible order. | One place to start, whether you are new or stuck mid-task. | Miso Soup | tofu cube, wakame, scallions, miso paste |
 | **Find the Recipe** `$find-the-recipe`<br>Find Our Work `$find-our-work` | Finds an earlier chat, repository or file when you no longer know where it is. | Lost work turns up with a verified source. | Apple galette | apple, butter, flour, cinnamon |
 | **Find the Kitchen** `$find-the-kitchen`<br>Where Does This Chat Belong? `$where-does-this-chat-belong` | Suggests which project a chat belongs to and moves it on request. | Your chats stay organized by project. | Tomato and basil focaccia | tomato, basil, flour, olive oil |
 | **Sort the Ingredients** `$sort-the-ingredients`<br>Sort and Triage `$sort-and-triage` | Sorts a pile of emails, files, tasks or links by relevance and next action. | You see what matters first. | Roasted vegetables and chickpeas | bell pepper, carrot, chickpeas, parsley |

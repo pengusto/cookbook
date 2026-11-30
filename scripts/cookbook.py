@@ -323,8 +323,8 @@ def sidebar_files(variant='plain'):
             raise ValueError(f'Incomplete recipe details: {locale}')
         if any(len(values['steps'+str(i)].split('|')) != 4 for i in range(recipe_count)):
             raise ValueError(f'Incomplete preparation steps: {locale}')
-    accents = ['#795132', '#585d45', '#8a523d', '#8b522d', '#465e70', '#843327', '#326b70', '#705460', '#556f5b', '#69712c', '#936231', '#52623e', '#84602e', '#6e713b', '#58716a', '#735b3c', '#6d405d', '#78602e', '#3f6963', '#9b4f30', '#3f536a', '#774551', '#72523d', '#704f38', '#7b513e', '#6f5230', '#70445c', '#4d6270']
-    dark_accents = ['#ddc19b', '#c7c999', '#e7b49d', '#e1b88d', '#a9c8dc', '#e3a384', '#96d5da', '#d8b3c7', '#b6d5bb', '#cbd58e', '#e9c08a', '#b9cd92', '#e9c481', '#d0d59b', '#aacfc3', '#dfc196', '#d5add0', '#e6ca87', '#9fd1c6', '#ecb08b', '#b5c9e1', '#e5a5b8', '#e6bfa6', '#e2c7a0', '#e8b59e', '#dcc184', '#dc8eb9', '#b0c7d3']
+    accents = ['#585d45', '#8a523d', '#8b522d', '#465e70', '#843327', '#326b70', '#705460', '#556f5b', '#69712c', '#936231', '#52623e', '#84602e', '#6e713b', '#58716a', '#735b3c', '#6d405d', '#78602e', '#3f6963', '#9b4f30', '#3f536a', '#774551', '#72523d', '#704f38', '#7b513e', '#6f5230', '#70445c', '#4d6270']
+    dark_accents = ['#c7c999', '#e7b49d', '#e1b88d', '#a9c8dc', '#e3a384', '#96d5da', '#d8b3c7', '#b6d5bb', '#cbd58e', '#e9c08a', '#b9cd92', '#e9c481', '#d0d59b', '#aacfc3', '#dfc196', '#d5add0', '#e6ca87', '#9fd1c6', '#ecb08b', '#b5c9e1', '#e5a5b8', '#e6bfa6', '#e2c7a0', '#e8b59e', '#dcc184', '#dc8eb9', '#b0c7d3']
     utensil_icons = recipe_icons()
     food = food_art()
     recipes = [{'icon': utensil_icons[row['id']]['id'], 'id': row['install_ids'][variant], 'sourceId': row['id'], 'title': row['title'] if variant == 'plain' else row['cooking_title'],
@@ -479,7 +479,7 @@ def public_book(variant='kitchen', language='de'):
     values.update(LEGAL_PAGE='legal.html' if language=='de' else 'legal-en.html', POLICY_PAGE='privacy.html' if language=='de' else 'privacy-en.html', VERSION=html.escape(config['version']), COUNT=str(len(rows)),
                   VARIANT='Kitchen' if variant == 'kitchen' else 'Plain',
                   INSTALL_FALLBACK=page_name(language, variant),
-                  GUIDE_ID=next(row['install_ids'][variant] for row in rows if row['id'] == 'explain-the-cookbook'),
+                  GUIDE_ID=next(row['install_ids'][variant] for row in rows if row['id'] == 'how-would-you-handle-this'),
                   CODEX_COMMAND=html.escape('codex plugin marketplace add pengusto/cookbook --ref '+variant+'\ncodex plugin add cookbook-by-pengusto@cookbook-by-pengusto-local'),
                   CLAUDE_COMMAND='claude plugin marketplace add . --scope user\nclaude plugin install cookbook-by-pengusto@cookbook-by-pengusto-local --scope user',
                   CODEX_ZIP='downloads/cookbook-by-pengusto-'+variant+'-codex.zip',
