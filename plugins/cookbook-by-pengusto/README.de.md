@@ -1,12 +1,12 @@
 # Cookbook by Pengusto
 
-Version 0.7.5 · Codex · plain
+Version 0.9.0 · Codex · plain
 
-22 Workflows für Projektplanung, Fortschrittschecks, Chat-Rückblicke, Sicherheits- und Rechtsfragen, Release-Vorbereitung, Änderungsnotizen und einen bewussten Chat-Abschluss. Nach der Installation eine neue Host-Sitzung öffnen und einen Workflow zusammen mit dem eigenen Anliegen aufrufen.
+27 Workflows für Projektplanung, Fortschrittschecks, Chat-Rückblicke, Sicherheits- und Rechtsfragen, Release-Vorbereitung, Änderungsnotizen und einen bewussten Chat-Abschluss. Nach der Installation eine neue Host-Sitzung öffnen und einen Workflow zusammen mit dem eigenen Anliegen aufrufen.
 
 | Workflow | Aufruf |
 |---|---|
-| Explain the Cookbook | `$explain-the-cookbook` |
+| How Would You Handle This? | `$how-would-you-handle-this` |
 | Find Our Work | `$find-our-work` |
 | Where Does This Chat Belong? | `$where-does-this-chat-belong` |
 | Sort and Triage | `$sort-and-triage` |
@@ -20,6 +20,7 @@ Version 0.7.5 · Codex · plain
 | You Got This | `$you-got-this` |
 | Am I Making Progress? | `$am-i-making-progress` |
 | Why Is It Broken? | `$why-is-it-broken` |
+| Reproduce This Bug | `$reproduce-this-bug` |
 | Can We Simplify? | `$can-we-simplify` |
 | Review My Changes | `$review-my-changes` |
 | Did I Leak? | `$did-i-leak` |
@@ -28,6 +29,10 @@ Version 0.7.5 · Codex · plain
 | What Did We Change? | `$what-did-we-change` |
 | Can We Finish? | `$can-we-finish` |
 | Here We Go Again | `$here-we-go-again` |
+| Should I Contribute? | `$should-i-contribute` |
+| Draft My PR | `$draft-my-pr` |
+| Handle My PR Feedback | `$handle-my-pr-feedback` |
+| Clean Up After My PR | `$clean-up-after-my-pr` |
 
 Klein anfangen: den Planungsworkflow um einen Portfolio-Plan mit drei Projekten bitten oder den Release-Workflow das aktuelle Repository ohne Veröffentlichung prüfen lassen. Reviews benennen Befunde und Grenzen; sie sind keine Sicherheits- oder Rechtsfreigabe.
 

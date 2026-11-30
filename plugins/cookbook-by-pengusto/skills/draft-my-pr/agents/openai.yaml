@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draft My PR"
+  short_description: "Prepare a verified pull request draft"
+  default_prompt: "Use $draft-my-pr to prepare a local PR draft using the upstream template."

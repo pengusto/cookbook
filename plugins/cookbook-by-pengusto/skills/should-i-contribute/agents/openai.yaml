@@ -1,0 +1,4 @@
+interface:
+  display_name: "Should I Contribute?"
+  short_description: "Evaluate a possible upstream contribution"
+  default_prompt: "Use $should-i-contribute to assess whether my observation is worth an upstream contribution."

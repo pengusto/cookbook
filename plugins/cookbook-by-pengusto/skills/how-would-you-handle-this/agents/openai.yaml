@@ -1,0 +1,4 @@
+interface:
+  display_name: "How Would You Handle This?"
+  short_description: "Get advice or choose your next Cookbook workflow"
+  default_prompt: "Use $how-would-you-handle-this to advise me on what to do next in this situation."

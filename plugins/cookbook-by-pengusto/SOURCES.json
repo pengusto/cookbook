@@ -1,17 +1,17 @@
 {
   "bundle": "cookbook-by-pengusto",
-  "version": "0.7.5",
+  "version": "0.9.0",
   "variant": "plain",
   "skills": [
     {
-      "id": "explain-the-cookbook",
+      "id": "how-would-you-handle-this",
       "license": "MIT",
       "repository": null,
       "revision": null,
       "files": {
         "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
-        "SKILL.md": "f392d9f5e1f75f8ccc187b32ce48b487fda865b8524a6bdb608b8cdccbd86862",
-        "agents/openai.yaml": "276fe7b61fe3887bcde70ad8bc40ade7f4420d0b35973f796b48a0e3f88d12b6"
+        "SKILL.md": "a578e6f368cd51850c4b3ee36a3b7603a237a28def721210af827ff29fe0da90",
+        "agents/openai.yaml": "bfe011ea4ef49b275a14105b000b2e181838bcc4c463d5d744b7a9a8addf9a32"
       }
     },
     {
@@ -164,6 +164,17 @@
       }
     },
     {
+      "id": "reproduce-this-bug",
+      "license": "MIT",
+      "repository": null,
+      "revision": null,
+      "files": {
+        "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
+        "SKILL.md": "6b1328187946490fd864c1dd67071ca358de1efddbde27d9f1400fc2c6986b20",
+        "agents/openai.yaml": "856f0dd5d729227863f2f620204a86e0ea1d5773907abc6946edb4688f37dc45"
+      }
+    },
+    {
       "id": "can-we-simplify",
       "license": "MIT",
       "repository": null,
@@ -257,6 +268,50 @@
         "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
         "SKILL.md": "b65cf786ec018b3f3f3511249515ae79967244a004ddaee6ecbbef12c2dccfba",
         "agents/openai.yaml": "e1543cd0e45357f167536a48679044e57d57731e91a5da57852de7620c720671"
+      }
+    },
+    {
+      "id": "should-i-contribute",
+      "license": "MIT",
+      "repository": null,
+      "revision": null,
+      "files": {
+        "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
+        "SKILL.md": "b9326debe42d98edd846d8b52b8422953f21d4e990fe5c1006c45c7f3f0da568",
+        "agents/openai.yaml": "c9c373ea08f242f61edaa795398c7d8240973ff6523cb3aa149e9cbbb4f9d8f5"
+      }
+    },
+    {
+      "id": "draft-my-pr",
+      "license": "MIT",
+      "repository": null,
+      "revision": null,
+      "files": {
+        "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
+        "SKILL.md": "d1260380d00e457b276a542f56572b58931e71c47b2ceb814c9f46623e745a94",
+        "agents/openai.yaml": "54636b612faff9481f0bd95ddbafe0c67278f75b32af5e39ad5b66820353da8e"
+      }
+    },
+    {
+      "id": "handle-my-pr-feedback",
+      "license": "MIT",
+      "repository": null,
+      "revision": null,
+      "files": {
+        "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
+        "SKILL.md": "5a4ca2c397607c95b66d1e6043b0ef001a204062a8f76ccd5c920aacb7791558",
+        "agents/openai.yaml": "5945a9c8ef0a651b2db94a26b054a3c971e9221b067cb9224b05fda666839f01"
+      }
+    },
+    {
+      "id": "clean-up-after-my-pr",
+      "license": "MIT",
+      "repository": null,
+      "revision": null,
+      "files": {
+        "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
+        "SKILL.md": "15942b07c79f87903dfe9f94670a9529692238e167829cbac25a4d837a345a0e",
+        "agents/openai.yaml": "447bc7f735e02fbe2048b090ce8ab2aa9120f560356eb031526f285d2daf9d3b"
       }
     }
   ]

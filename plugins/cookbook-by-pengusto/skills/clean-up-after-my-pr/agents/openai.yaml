@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clean Up After My PR"
+  short_description: "Verify integration and clean up a contribution"
+  default_prompt: "Use $clean-up-after-my-pr to verify what landed upstream and safely tidy this contribution."

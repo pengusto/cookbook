@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reproduce This Bug"
+  short_description: "Turn a bug report into verified reproduction steps"
+  default_prompt: "Use $reproduce-this-bug to reproduce the issue in this report and write down what still needs testing."
