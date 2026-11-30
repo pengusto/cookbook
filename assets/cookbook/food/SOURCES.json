@@ -4258,144 +4258,144 @@
   {
     "id": "catch-up-with-upstream",
     "file": "catch-up-with-upstream.webp",
-    "dish": "a generous Japanese ramen bowl with noodles, soft egg and vegetables",
+    "dish": "Summer rolls",
     "ingredients": [
-      "a nest of ramen noodles",
-      "shiitake mushrooms",
-      "a halved soft-boiled egg",
-      "baby bok choy"
+      "Rice paper",
+      "Mint",
+      "Mango",
+      "Red cabbage"
     ],
     "generator": "built-in image_gen",
-    "generated": "2026-10-24",
-    "source_sha256": "66869a9fbd831acf2c44f29fafe489f19ed1591adf06ae26d357fff5baac6875",
-    "sha256": "e0af54a8368a9d8c8c92944c95d95fc1cbf9f2e50f896b3ed3cf20256d6b5c4a",
-    "prompt": "Use case: stylized-concept. ONE production transparent cookbook food sprite sheet, exactly landscape 3:2. Left two-thirds is ONE large appetizing a generous Japanese ramen bowl with noodles, soft egg and vegetables, overhead three-quarter perspective. Right third is four separate raw ingredient illustrations in a 2 by 2 grid: top left a nest of ramen noodles, top right shiitake mushrooms, bottom left a halved soft-boiled egg, bottom right baby bok choy. Dish entirely within x=0..66.6%, ingredients in x=66.6..83.3% and 83.3..100%, y=0..50% and 50..100%. Give every zone generous transparent padding; do not overlap zones. Elegant hand-painted cookbook watercolor and gouache, richly textured recognizable real food, delicate brush edges, wine red and sage accents, warm cream ceramics, natural ingredient colors. True transparent alpha background and clear transparent gaps, no backdrop or glow wash, no page, no scene, no typography or labels, no icons, no people. Keep the plate rim and each ingredient complete inside its own zone.",
+    "generated": "2026-11-30",
+    "source_sha256": "e71c36a6f08f8bca9bbe50f742d3d674a7eff5d0da46e604ab182e46f192fd98",
+    "sha256": "3db5c95bc0e02c69fbd57b4954d573ef8928d56b40d41b8a0788139231304f2e",
+    "prompt": "Transparent watercolor cookbook sprite with Vietnamese summer rolls and cutouts of rice paper, mint, mango and red cabbage.",
     "dishNames": {
-      "de": "Ramen",
-      "en": "Ramen"
+      "de": "Sommerrollen",
+      "en": "Summer rolls"
     },
     "ingredientNames": {
       "de": [
-        "Ramennudeln",
-        "Shiitake",
-        "Ei",
-        "Pak Choi"
+        "Reispapier",
+        "Minze",
+        "Mango",
+        "Rotkohl"
       ],
       "en": [
-        "a nest of ramen noodles",
-        "shiitake mushrooms",
-        "a halved soft-boiled egg",
-        "baby bok choy"
+        "Rice paper",
+        "Mint",
+        "Mango",
+        "Red cabbage"
       ]
     },
     "regions": {
       "dish": [
         0,
         0,
-        465,
+        347,
         512
       ],
       "ingredients": [
         [
-          465,
+          347,
           0,
-          160,
-          260
+          221,
+          243
         ],
         [
-          625,
+          569,
           0,
-          143,
-          260
+          199,
+          243
         ],
         [
-          465,
-          260,
-          160,
-          252
+          347,
+          243,
+          221,
+          268
         ],
         [
-          625,
-          260,
-          143,
-          252
+          569,
+          243,
+          199,
+          268
         ]
       ]
     },
     "cutouts": {
       "dish": {
         "file": "cutouts/catch-up-with-upstream-dish.webp",
-        "sha256": "d4a4ff349d83bff4b5bb0719ebacc33926cad28c25c21a02488ed4dda14946b6",
+        "sha256": "0dd88f6d56fabbb4a2f93040c2bc79acf7ea55211e81703a22a056c4d40f1b5e",
         "size": [
-          480,
-          480
+          290,
+          290
         ],
         "source_bounds": [
-          0,
-          25,
-          467,
-          466
+          1,
+          75,
+          347,
+          454
         ]
       },
       "ingredients": [
         {
           "file": "cutouts/catch-up-with-upstream-ingredient-0.webp",
-          "sha256": "082e1152d8058d359fc656298370a6d9a7301b4ec0f127493f64bf72fff6803e",
+          "sha256": "966b3985b0be38afe142a2804c71442dec72624c530de9a1e535e08d5193012e",
           "size": [
-            192,
-            192
+            105,
+            105
           ],
           "source_bounds": [
-            464,
-            71,
-            621,
-            250
+            347,
+            59,
+            569,
+            243
           ]
         },
         {
           "file": "cutouts/catch-up-with-upstream-ingredient-1.webp",
-          "sha256": "acb6b80471753c0c2e87f1de586292eecd65ceaed0ea6f95e350a1304d6dcef7",
+          "sha256": "f7a3d95cf1a4f9da11984cb77afc0b1087c0a89c1f26e9ac572a8fd07430ce39",
           "size": [
-            192,
-            192
+            105,
+            105
           ],
           "source_bounds": [
-            631,
-            76,
-            754,
-            250
+            580,
+            65,
+            758,
+            228
           ]
         },
         {
           "file": "cutouts/catch-up-with-upstream-ingredient-2.webp",
-          "sha256": "2bab9b4b302417b49a8963b61364f6c71eef4b5bb67ea756ea577f21da8935b1",
+          "sha256": "54c35c284547644cdef06480128bc3b64f445d03aa7da5ffad41fbe060942f39",
           "size": [
-            192,
-            192
+            105,
+            105
           ],
           "source_bounds": [
-            471,
-            291,
-            617,
-            451
+            372,
+            264,
+            546,
+            449
           ]
         },
         {
           "file": "cutouts/catch-up-with-upstream-ingredient-3.webp",
-          "sha256": "de9b1a00d4bee2870dcb2b22ef4a75d9dc600a1fb792495fddd2e27903e05a10",
+          "sha256": "d7de169e3b97fff64ac67943b87e66fd90cfa3f76a774bee59bf783071eb16b2",
           "size": [
-            192,
-            192
+            105,
+            105
           ],
           "source_bounds": [
-            613,
-            255,
-            760,
-            457
+            569,
+            266,
+            752,
+            449
           ]
         }
       ]
     },
-    "cutout_method": "Alpha-connected silhouettes, translucent fringe and detached crumbs assigned to nearest silhouette; centered with 5% transparent padding on square canvas."
+    "cutout_method": "Crop each sprite at the widest transparent gutters, center and pad on a square canvas."
   }
 ]
