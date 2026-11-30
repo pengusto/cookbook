@@ -768,5 +768,33 @@
       "kitchen": "wash-up-after-cooking"
     },
     "chapter": "contributions"
+  },
+  {
+    "id": "catch-up-with-upstream",
+    "title": "Catch Up With Upstream",
+    "cooking_title": "Keep the Recipe Fresh",
+    "phase": "Upstream-Abgleich",
+    "summary": "Eigene Arbeit nach einem Upstream-Update prüfen und anpassen.",
+    "when": "Wenn sich ein Projekt ändert, auf dem deine Patches, dein Fork, Plugin oder deine Übersetzung aufbauen.",
+    "ingredients": "Upstream-Projekt; letzter geprüfter Stand; neue Version; eigene Änderungen.",
+    "steps": "Versionen bestimmen; Änderungen lesen; Eigenes einordnen; Betroffenes testen.",
+    "verify": "Jede eigene Änderung ist eingeordnet; getestete und ungetestete Punkte sind getrennt.",
+    "result": "Tabelle mit Übernommen, Weiter nötig, Anzupassen und Kaputt sowie geprüfte Anpassungen auf Auftrag.",
+    "limits": "Releases, Upstream-PRs und das Löschen von Forks brauchen eine eigene Freigabe.",
+    "prompt": "Use ${{ID}} to check what changed upstream since my last version and what that means for my changes.",
+    "status": "source",
+    "license": "MIT",
+    "revision": null,
+    "repository": null,
+    "files": {
+      "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
+      "SKILL.md": "9f49a5979fcb1c7d47b4a76815c014b4f0af22f0b795d7a189efcd731a509563",
+      "agents/openai.yaml": "e3e6fedb3d0098b38a30a853f880d5e7c1cb7c882fa8544c76f91fde106c8bc5"
+    },
+    "install_ids": {
+      "plain": "catch-up-with-upstream",
+      "kitchen": "keep-the-recipe-fresh"
+    },
+    "chapter": "contributions"
   }
 ]
