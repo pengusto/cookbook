@@ -93,7 +93,7 @@ exact remaining step instead of calling the work ready on another computer.
 
 Compare the outcome with the finish line and run checks relevant to the selected slice, reusing valid results when the relevant state has not changed. Distinguish local files, commits, pushes and deployments; attempted checks and confirmed results; complete, deferred and blocked work. Identify any shared acceptance still pending, its covered flows and environments, and the consequences of missing it. State important coverage limits.
 
-Lead the closing guide and final handoff with a plain recommendation: ready to close, finish the specified remaining work first, or pause intentionally with the objective still open. Make the decision and its reason easy to scan. In the user's language, use concise labeled lines or bullets as relevant:
+Lead the closing guide and final handoff with a plain recommendation: ready to close, finish the specified remaining work first, or pause intentionally with the objective still open. Make the decision and its reason easy to scan. In the user's language, use the following labels for every applicable category. Keep the emoji at the start of each label in both the closing guide and the final handoff. Before sending, check that every included label has its listed emoji:
 
 - ✅ Done: agreed work that is actually complete, with brief verification evidence.
 - 🔴 Still needed or blocked: unfinished commitments, failed checks or the specific decision or action required; do not label optional work as required.
