@@ -1,8 +1,8 @@
 # Cookbook by Pengusto
 
-Version 0.10.0 · Codex · plain
+Version 0.11.0 · Codex · plain
 
-28 Workflows für Projektplanung, Fortschrittschecks, Chat-Rückblicke, Sicherheits- und Rechtsfragen, Release-Vorbereitung, Änderungsnotizen und einen bewussten Chat-Abschluss. Nach der Installation eine neue Host-Sitzung öffnen und einen Workflow zusammen mit dem eigenen Anliegen aufrufen.
+29 Workflows für Projektplanung, Fortschrittschecks, Chat-Rückblicke, Sicherheits- und Rechtsfragen, Release-Vorbereitung, Änderungsnotizen und einen bewussten Chat-Abschluss. Nach der Installation eine neue Host-Sitzung öffnen und einen Workflow zusammen mit dem eigenen Anliegen aufrufen.
 
 | Workflow | Aufruf |
 |---|---|
@@ -17,6 +17,7 @@ Version 0.10.0 · Codex · plain
 | How Do I Start? | `$how-do-i-start` |
 | Finish My Prompt | `$finish-my-prompt` |
 | Which Name Wins? | `$which-name-wins` |
+| Which One Wins? | `$which-one-wins` |
 | You Got This | `$you-got-this` |
 | Am I Making Progress? | `$am-i-making-progress` |
 | Why Is It Broken? | `$why-is-it-broken` |

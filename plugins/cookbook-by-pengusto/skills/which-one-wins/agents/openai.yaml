@@ -1,0 +1,4 @@
+interface:
+  display_name: "Which One Wins?"
+  short_description: "Compare options with school grades per criterion and an overall grade"
+  default_prompt: "Use $which-one-wins to compare these options with school grades per criterion and an overall grade."

@@ -1,6 +1,6 @@
 {
   "bundle": "cookbook-by-pengusto",
-  "version": "0.10.0",
+  "version": "0.11.0",
   "variant": "plain",
   "skills": [
     {
@@ -127,6 +127,17 @@
         "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
         "SKILL.md": "825954780e912ece60ea7fc48b036dd537b4813334e788993e9dcdb073dddb90",
         "agents/openai.yaml": "fbddc0ad937a4607c6075ad41ba8d0b729d420059d3d0a1165a030fd7973d051"
+      }
+    },
+    {
+      "id": "which-one-wins",
+      "license": "MIT",
+      "repository": null,
+      "revision": null,
+      "files": {
+        "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
+        "SKILL.md": "436322486c39e30a7830a8da07f649a803d598a1abff2f7f0140de7087f1ffc1",
+        "agents/openai.yaml": "c9efcd77cd1fa68c96c507faec3c55c763c7c05b1024caf406a4b4d79155d0fa"
       }
     },
     {
