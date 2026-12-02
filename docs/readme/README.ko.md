@@ -16,11 +16,11 @@
 
 **코딩 대화의 다음 단계를 위한 레시피.**
 
-Cookbook은 Codex 또는 Claude Code를 사용하는 개발자에게 28개의 집중된 워크플로를 제공합니다. 프로젝트 계획, 진행 상황 점검, 휴식 후 맥락 복구, 공유 전 검토, 유용한 인계 정리에 활용하세요. 필요할 때 레시피를 선택하면 호스트와 모델이 작업을 수행합니다.
+Cookbook은 Codex 또는 Claude Code를 사용하는 개발자에게 30개의 집중된 워크플로를 제공합니다. 프로젝트 계획, 진행 상황 점검, 휴식 후 맥락 복구, 공유 전 검토, 유용한 인계 정리에 활용하세요. 필요할 때 레시피를 선택하면 호스트와 모델이 작업을 수행합니다.
 
 **쉬운 질문** 또는 **요리 이름**을 선택하세요. 두 스타일은 같은 관리 지침에서 생성되며, 호스트마다 하나의 이름 체계를 설치합니다.
 
-**실험적 공개 베타 · 0.11.0.** [레시피 둘러보기](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**실험적 공개 베타 · 0.12.0.** [레시피 둘러보기](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## 빠른 시작: 이름 체계 선택
 
@@ -58,7 +58,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 58 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 60 individual ZIPs + `SHA256SUMS`.
 
 ## 빌드 및 검증
 
@@ -105,6 +105,7 @@ python3 scripts/launch_check.py
 | Handle My PR Feedback | Touch Up the Dish | PR 피드백 처리 | 열린 PR에 새 피드백이 도착했을 때 |
 | Clean Up After My PR | Wash Up After Cooking | PR 이후 정리 | PR이 병합되거나 닫히거나 대체됐을 때 |
 | Catch Up With Upstream | Keep the Recipe Fresh | 업스트림 변경 후 내 작업 갱신 | 내 작업의 기반 프로젝트가 바뀌었을 때 |
+| Rotate the Stack | Check the Fridge | 설치된 도구를 점검하고 업데이트하거나 교체할 대상을 정합니다 | 도구가 오래되었거나 중복되었거나 교체할 수 있을 때 |
 
 추가 모드: `$prep-the-kitchen explain <flow>`는 기존 코드를 설명하고 `$prep-the-kitchen choose <decision>`은 대안을 비교합니다. `$ready-to-serve verify-live <target>`은 실제 배포를 확인하고 `$close-the-kitchen handoff <destination>`은 인계를 준비합니다. Plain은 같은 인수로 `$how-do-i-start`, `$am-i-ready-to-share`, `$can-we-finish`를 사용합니다. 이 요청만으로 변경이 허용되지 않으며 인계 준비가 전송 완료를 뜻하지 않습니다.
 

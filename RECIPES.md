@@ -66,6 +66,12 @@ Every Cookbook skill is a recipe with its own dish illustration and four ingredi
 | **Wash Up After Cooking** `$wash-up-after-cooking`<br>Clean Up After My PR `$clean-up-after-my-pr` | Checks what landed upstream and removes leftover branches, builds and, with approval, the fork. | Your machine and GitHub stay tidy after a contribution. | Rice Pudding | rice, milk, cinnamon sticks, vanilla pod |
 | **Keep the Recipe Fresh** `$keep-the-recipe-fresh`<br>Catch Up With Upstream `$catch-up-with-upstream` | Checks what changed in a project your work builds on and sorts your own changes into upstreamed, still needed, needs adapting or broken. | Patches, forks, plugins and translations keep working after upstream updates. | Summer rolls | rice paper, mint, mango, red cabbage |
 
+## Upkeep
+
+| Skill | What it does | Why it helps | Dish | Ingredients |
+|---|---|---|---|---|
+| **Check the Fridge** `$check-the-fridge`<br>Rotate the Stack `$rotate-the-stack` | Reviews installed tools, checks maintenance and alternatives, and recommends what to update, replace or remove. | Your tool setup stays current, secure and easy for agents to work with. | Fridge-clearout frittata | eggs, feta, red bell pepper, chives |
+
 ## Pages without a skill
 
 | Page | Dish | Ingredients |

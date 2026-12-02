@@ -1,7 +1,7 @@
 {
   "name": "cookbook-by-pengusto",
-  "version": "0.11.0",
-  "description": "Twenty-nine workflows for coding agents, with one advisor entry, option comparison and upstream contribution and maintenance workflows.",
+  "version": "0.12.0",
+  "description": "Thirty workflows for coding agents, with one advisor entry, option comparison and upstream contribution and maintenance workflows.",
   "author": {
     "name": "Pengusto"
   },
@@ -35,7 +35,8 @@
     "draft-my-pr",
     "handle-my-pr-feedback",
     "clean-up-after-my-pr",
-    "catch-up-with-upstream"
+    "catch-up-with-upstream",
+    "rotate-the-stack"
   ],
   "keywords": [
     "developer-tools",
@@ -49,5 +50,5 @@
     "kitchen"
   ],
   "store_variant": "kitchen",
-  "sidebar_version": "0.11.0"
+  "sidebar_version": "0.12.0"
 }

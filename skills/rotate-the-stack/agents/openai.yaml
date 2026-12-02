@@ -1,0 +1,4 @@
+interface:
+  display_name: "{{TITLE}}"
+  short_description: "Review installed tools and decide what to update or replace"
+  default_prompt: "Use ${{ID}} to inventory my installed tools, check their status and alternatives, and recommend what to keep, update, replace or remove."

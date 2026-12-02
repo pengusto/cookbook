@@ -32,7 +32,7 @@ claude plugin marketplace add ./dist/kitchen/claude --scope user
 claude plugin install cookbook-by-pengusto@cookbook-by-pengusto-local --scope user
 ```
 
-Danach neue Host-Sitzung starten bzw. die App neu laden und die 29 Workflows aus Version 0.11.0 in der gewählten Namenswelt prüfen. In Claude heißen Aufrufe z. B. `/cookbook-by-pengusto:close-the-kitchen`, in Codex `$close-the-kitchen`. Die optionale Sidebar ist separat; sie ist für die Skills nicht notwendig.
+Danach neue Host-Sitzung starten bzw. die App neu laden und die 30 Workflows aus Version 0.12.0 in der gewählten Namenswelt prüfen. In Claude heißen Aufrufe z. B. `/cookbook-by-pengusto:close-the-kitchen`, in Codex `$close-the-kitchen`. Die optionale Sidebar ist separat; sie ist für die Skills nicht notwendig.
 
 ## Spätere Updates
 

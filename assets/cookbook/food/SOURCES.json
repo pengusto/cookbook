@@ -4540,5 +4540,148 @@
       ]
     },
     "cutout_method": "Crop each sprite at the widest transparent gutters, center and pad on a square canvas."
+  },
+  {
+    "id": "rotate-the-stack",
+    "file": "rotate-the-stack.webp",
+    "dish": "Fridge-clearout frittata",
+    "ingredients": [
+      "Eggs",
+      "Feta",
+      "Red bell pepper",
+      "Chives"
+    ],
+    "generator": "built-in image_gen",
+    "generated": "2026-12-02",
+    "source_sha256": "e3c4a69bc34c72a4814b12528709ea78ef666ddd29c1c10242fef47c00c1bd33",
+    "sha256": "429686902424342e3d0bbdb3b9a1a7f277397d075d0724b941c82ce17e9db75d",
+    "prompt": "Transparent watercolor cookbook sprite with a fridge-clearout vegetable frittata and cutouts of eggs, feta, red bell pepper and chives.",
+    "dishNames": {
+      "de": "Resteverwertungs-Frittata",
+      "en": "Fridge-clearout frittata"
+    },
+    "ingredientNames": {
+      "de": [
+        "Eier",
+        "Feta",
+        "Rote Paprika",
+        "Schnittlauch"
+      ],
+      "en": [
+        "Eggs",
+        "Feta",
+        "Red bell pepper",
+        "Chives"
+      ]
+    },
+    "regions": {
+      "dish": [
+        0,
+        0,
+        455,
+        512
+      ],
+      "ingredients": [
+        [
+          455,
+          0,
+          144,
+          245
+        ],
+        [
+          599,
+          0,
+          169,
+          245
+        ],
+        [
+          455,
+          245,
+          144,
+          267
+        ],
+        [
+          599,
+          245,
+          169,
+          267
+        ]
+      ]
+    },
+    "cutouts": {
+      "dish": {
+        "file": "cutouts/rotate-the-stack-dish.webp",
+        "sha256": "dcca42dd3458f6fdeb052d58920280e0528a7de782cba6ec1b9ce8b0dd1a7ae0",
+        "size": [
+          290,
+          290
+        ],
+        "source_bounds": [
+          11,
+          53,
+          461,
+          455
+        ]
+      },
+      "ingredients": [
+        {
+          "file": "cutouts/rotate-the-stack-ingredient-0.webp",
+          "sha256": "27d20dc17e02ecf0dd32cf3894c5a659a7cb04ddaa9ea49c8a3cc8c5a192c8f9",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            465,
+            75,
+            603,
+            233
+          ]
+        },
+        {
+          "file": "cutouts/rotate-the-stack-ingredient-1.webp",
+          "sha256": "b0a7c0ba3a4db772da382e8846ba7539902a905a78c5d3d22d604ffc1bc51040",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            618,
+            77,
+            756,
+            227
+          ]
+        },
+        {
+          "file": "cutouts/rotate-the-stack-ingredient-2.webp",
+          "sha256": "43053a8aacf00fb16ba6d86ce30bfa4e158f8b9fc0d529877cbe050d1b2278d9",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            450,
+            269,
+            598,
+            433
+          ]
+        },
+        {
+          "file": "cutouts/rotate-the-stack-ingredient-3.webp",
+          "sha256": "0b4e6f95c12a172b3962afe5a0d838d032d3c0de2391485a7851e91e22d8b837",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            596,
+            257,
+            758,
+            442
+          ]
+        }
+      ]
+    },
+    "cutout_method": "Alpha-connected silhouettes with detached crumbs assigned to the nearest silhouette; centered with 5% transparent padding on a square canvas."
   }
 ]
