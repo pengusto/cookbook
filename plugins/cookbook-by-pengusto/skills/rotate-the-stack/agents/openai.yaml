@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rotate the Stack"
+  short_description: "Review installed tools and decide what to update or replace"
+  default_prompt: "Use $rotate-the-stack to inventory my installed tools, check their status and alternatives, and recommend what to keep, update, replace or remove."

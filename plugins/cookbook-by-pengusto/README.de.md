@@ -1,8 +1,8 @@
 # Cookbook by Pengusto
 
-Version 0.11.0 · Codex · plain
+Version 0.12.0 · Codex · plain
 
-29 Workflows für Projektplanung, Fortschrittschecks, Chat-Rückblicke, Sicherheits- und Rechtsfragen, Release-Vorbereitung, Änderungsnotizen und einen bewussten Chat-Abschluss. Nach der Installation eine neue Host-Sitzung öffnen und einen Workflow zusammen mit dem eigenen Anliegen aufrufen.
+30 Workflows für Projektplanung, Fortschrittschecks, Chat-Rückblicke, Sicherheits- und Rechtsfragen, Release-Vorbereitung, Änderungsnotizen und einen bewussten Chat-Abschluss. Nach der Installation eine neue Host-Sitzung öffnen und einen Workflow zusammen mit dem eigenen Anliegen aufrufen.
 
 | Workflow | Aufruf |
 |---|---|
@@ -35,6 +35,7 @@ Version 0.11.0 · Codex · plain
 | Handle My PR Feedback | `$handle-my-pr-feedback` |
 | Clean Up After My PR | `$clean-up-after-my-pr` |
 | Catch Up With Upstream | `$catch-up-with-upstream` |
+| Rotate the Stack | `$rotate-the-stack` |
 
 Klein anfangen: den Planungsworkflow um einen Portfolio-Plan mit drei Projekten bitten oder den Release-Workflow das aktuelle Repository ohne Veröffentlichung prüfen lassen. Reviews benennen Befunde und Grenzen; sie sind keine Sicherheits- oder Rechtsfreigabe.
 
