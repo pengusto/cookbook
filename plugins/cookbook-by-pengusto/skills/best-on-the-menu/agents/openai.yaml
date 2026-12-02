@@ -1,0 +1,4 @@
+interface:
+  display_name: "Best on the Menu"
+  short_description: "Compare options with school grades per criterion and an overall grade"
+  default_prompt: "Use $best-on-the-menu to compare these options with school grades per criterion and an overall grade."
