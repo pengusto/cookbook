@@ -22,6 +22,7 @@ verwenden Codex-Syntax; für Claude Code gilt die Syntax im Absatz oben.
 | Where do I start? / Wie fange ich an? | How Do I Start? | Prep the Kitchen | Small next step / Kleiner nächster Schritt |
 | Finish my request. / Formuliere meinen Auftrag fertig. | Finish My Prompt | Finish My Order | Draft only / Nur Prompt-Entwurf |
 | What should I call it? / Wie soll es heißen? | Which Name Wins? | Name That Dish | Ranked name options / Namensvorschläge |
+| Which option is best? / Welche Option ist die beste? | Which One Wins? | Best on the Menu | School grades per criterion and an overall grade / Schulnoten pro Kriterium und Gesamtnote |
 | Does this journey work? / Funktioniert dieser Nutzerablauf? | You Got This `usertest` | You’re the Chef `usertest` | Observed journey findings / Befunde aus tatsächlichen Aktionen |
 | How much work is left? / Wie viel Arbeit steht noch an? | You Got This `plan` | You’re the Chef `plan` | Scoped work plan / Eingegrenzter Arbeitsplan |
 | Build this for me. / Setze das um. | You Got This | You’re the Chef | Verified implementation / Geprüfte Umsetzung |

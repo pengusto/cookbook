@@ -16,11 +16,11 @@ Projet : **Cookbook by Pengusto** · Dépôt GitHub : [`pengusto/cookbook`](http
 
 **Une recette pour la prochaine étape de votre conversation de code.**
 
-Cookbook propose aux développeurs utilisant Codex ou Claude Code 28 processus ciblés : planifier un projet, vérifier les progrès, reprendre après une pause, vérifier avant de partager et préparer une transmission utile. Choisissez une recette au besoin ; votre environnement et votre modèle effectuent le travail.
+Cookbook propose aux développeurs utilisant Codex ou Claude Code 29 processus ciblés : planifier un projet, vérifier les progrès, reprendre après une pause, vérifier avant de partager et préparer une transmission utile. Choisissez une recette au besoin ; votre environnement et votre modèle effectuent le travail.
 
 Choisissez les **questions simples** ou les **noms de cuisine**. Les deux styles proviennent des mêmes instructions maintenues ; installez un seul style par environnement.
 
-**Bêta publique expérimentale · 0.10.0.** [Parcourir les recettes](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**Bêta publique expérimentale · 0.11.0.** [Parcourir les recettes](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## Démarrage rapide : choisir un style
 
@@ -58,7 +58,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 56 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 58 individual ZIPs + `SHA256SUMS`.
 
 ## Construire et vérifier
 
@@ -87,6 +87,7 @@ Tous les plats et leurs ingrédients figurent dans [RECIPES.md](../../RECIPES.md
 | How Do I Start? | Prep the Kitchen | De l’idée au premier pas vérifiable | Une idée a besoin d’un début concret |
 | Finish My Prompt | Finish My Order | Compléter un début de prompt selon le contexte | Quand la saisie automatique manque ou une idée reste inachevée |
 | Which Name Wins? | Name That Dish | Trouver ensemble les noms Plain et Kitchen | Quand un produit ou skill a besoin de noms adaptés |
+| Which One Wins? | Best on the Menu | Comparer des options avec des notes et une note globale | Quand plusieurs produits, outils ou voies sont en jeu |
 | You Got This | You’re the Chef | Mener un objectif jusqu’à un résultat réalisé et vérifié | Quand vous souhaitez déléguer un objectif de projet et sa réalisation |
 | Am I Making Progress? | Are We Cooking? | Vérifier si la démarche mène au but | Vous voulez évaluer la progression |
 | Why Is It Broken? | Find the Bad Ingredient | Reproduire une panne actuelle et vérifier une correction ciblée | Une panne survient maintenant ; pas une rétrospective du travail passé |

@@ -20,7 +20,7 @@ Cookbook은 Codex 또는 Claude Code를 사용하는 개발자에게 28개의 �
 
 **쉬운 질문** 또는 **요리 이름**을 선택하세요. 두 스타일은 같은 관리 지침에서 생성되며, 호스트마다 하나의 이름 체계를 설치합니다.
 
-**실험적 공개 베타 · 0.10.0.** [레시피 둘러보기](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**실험적 공개 베타 · 0.11.0.** [레시피 둘러보기](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## 빠른 시작: 이름 체계 선택
 
@@ -58,7 +58,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 56 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 58 individual ZIPs + `SHA256SUMS`.
 
 ## 빌드 및 검증
 
@@ -87,6 +87,7 @@ python3 scripts/launch_check.py
 | How Do I Start? | Prep the Kitchen | 아이디어에서 검증 가능한 첫걸음으로 | 아이디어에 구체적인 시작이 필요할 때 |
 | Finish My Prompt | Finish My Order | 문맥에 맞게 작성 중인 프롬프트를 완성합니다 | 자동 완성이 없거나 생각이 미완성일 때 |
 | Which Name Wins? | Name That Dish | Plain과 Kitchen 이름을 함께 찾습니다 | 제품이나 스킬에 어울리는 이름이 필요할 때 |
+| Which One Wins? | Best on the Menu | 기준별 점수와 종합 점수로 선택지를 비교합니다 | 여러 제품, 도구, 방법 중에서 골라야 할 때 |
 | You Got This | You’re the Chef | 목표를 맡아 구현과 검증을 마친 결과까지 완성하기 | 프로젝트 목표와 구현을 맡기고 싶을 때 |
 | Am I Making Progress? | Are We Cooking? | 현재 방식이 목표로 향하는지 확인 | 작업이 진전되는지 알고 싶을 때 |
 | Why Is It Broken? | Find the Bad Ingredient | 현재 오류를 재현하고 필요한 수정을 검증합니다 | 지금 발생하는 구체적인 오류이며 과거 작업 회고와는 다릅니다 |

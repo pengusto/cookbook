@@ -138,5 +138,10 @@
     "id": "herb-pot",
     "meaning": "A potted herb kept fresh for the next batch",
     "body": "<path d=\"M8 18h16l-2 11H10zM6 18h20M16 18V9m0 4c-3-1-5-4-5-7 3 0 5 3 5 7zm0 2c3-1 5-4 5-7-3 0-5 3-5 7z\"/>"
+  },
+  "which-one-wins": {
+    "id": "score-card",
+    "meaning": "Bewertungskarte: Gerichte mit Noten vergleichen",
+    "body": "<rect x=\"6\" y=\"4\" width=\"20\" height=\"24\" rx=\"2\"/><path d=\"M10 10h8m-8 6h8m-8 6h8M21 10h1m-1 6h1m-1 6h1\"/>"
   }
 }

@@ -313,6 +313,34 @@
     "chapter": "planning"
   },
   {
+    "id": "which-one-wins",
+    "title": "Which One Wins?",
+    "cooking_title": "Best on the Menu",
+    "phase": "Entscheidung",
+    "summary": "Optionen mit Schulnoten pro Kriterium und gewichteter Gesamtnote vergleichen.",
+    "when": "Mehrere Produkte, Tools, Angebote oder Wege stehen zur Wahl.",
+    "ingredients": "Optionen; Zweck; Kriterien; Gewichtung und K.-o.-Kriterien.",
+    "steps": "Kriterien und Gewichte festlegen; aktuelle Fakten sammeln; pro Kriterium benoten; Gesamtnote berechnen und Ergebnis zeigen.",
+    "verify": "Jede Note hat einen Beleg, die Gesamtnote ist nachgerechnet und Annahmen sind markiert.",
+    "result": "Eine Tabelle mit Noten pro Kriterium, Gesamtnote und kurzer Begründung je Option.",
+    "limits": "Bewertet nach belegbaren Fakten; Kaufen, Buchen oder Bestellen nur auf Auftrag.",
+    "prompt": "${{ID}} Vergleiche diese drei Optionen in Schulnoten mit Gesamtnote.",
+    "status": "source",
+    "license": "MIT",
+    "revision": null,
+    "repository": null,
+    "files": {
+      "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
+      "SKILL.md": "436322486c39e30a7830a8da07f649a803d598a1abff2f7f0140de7087f1ffc1",
+      "agents/openai.yaml": "c9efcd77cd1fa68c96c507faec3c55c763c7c05b1024caf406a4b4d79155d0fa"
+    },
+    "install_ids": {
+      "plain": "which-one-wins",
+      "kitchen": "best-on-the-menu"
+    },
+    "chapter": "planning"
+  },
+  {
     "id": "you-got-this",
     "title": "You Got This",
     "cooking_title": "You’re the Chef",

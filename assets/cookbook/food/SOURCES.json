@@ -1716,6 +1716,149 @@
     "cutout_method": "Alpha-connected silhouettes, translucent fringe and detached crumbs assigned to nearest silhouette; centered with 5% transparent padding on square canvas."
   },
   {
+    "id": "which-one-wins",
+    "file": "which-one-wins.webp",
+    "dish": "Mezze platter",
+    "ingredients": [
+      "Chickpeas",
+      "Olives",
+      "Cucumber",
+      "Pita bread"
+    ],
+    "generator": "built-in image_gen",
+    "generated": "2026-12-02",
+    "source_sha256": "32df488d455139e9c872f9b9fea78810f801f0f705f4d5b9cf047d5bae48a68f",
+    "sha256": "62451c093313a9de4c991935071f05b5137e760f8dfcd046b49c92cae57dd8e0",
+    "prompt": "Transparent watercolor cookbook sprite with a Levantine mezze platter and cutouts of chickpeas, olives, cucumber and pita bread.",
+    "dishNames": {
+      "de": "Mezze-Platte",
+      "en": "Mezze platter"
+    },
+    "ingredientNames": {
+      "de": [
+        "Kichererbsen",
+        "Oliven",
+        "Gurke",
+        "Fladenbrot"
+      ],
+      "en": [
+        "Chickpeas",
+        "Olives",
+        "Cucumber",
+        "Pita bread"
+      ]
+    },
+    "regions": {
+      "dish": [
+        0,
+        0,
+        347,
+        512
+      ],
+      "ingredients": [
+        [
+          347,
+          0,
+          210,
+          256
+        ],
+        [
+          557,
+          0,
+          211,
+          256
+        ],
+        [
+          347,
+          256,
+          210,
+          256
+        ],
+        [
+          557,
+          256,
+          211,
+          256
+        ]
+      ]
+    },
+    "cutouts": {
+      "dish": {
+        "file": "cutouts/which-one-wins-dish.webp",
+        "sha256": "da57b8f42bb79f77e7570057d64d92f0d5c5d23451eeb8258cfe42bfa2dcb69f",
+        "size": [
+          290,
+          290
+        ],
+        "source_bounds": [
+          3,
+          73,
+          342,
+          440
+        ]
+      },
+      "ingredients": [
+        {
+          "file": "cutouts/which-one-wins-ingredient-0.webp",
+          "sha256": "15765cd950f15dcf42455b07f603d6ac78736d8cb65527751edfa2ce4a8ae71d",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            356,
+            95,
+            557,
+            224
+          ]
+        },
+        {
+          "file": "cutouts/which-one-wins-ingredient-1.webp",
+          "sha256": "797eb8a0be2a9de8bd8ef37fd31d5adfe118806f415ceb59fdf132daf592b0ee",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            557,
+            62,
+            743,
+            237
+          ]
+        },
+        {
+          "file": "cutouts/which-one-wins-ingredient-2.webp",
+          "sha256": "7a7cc71732b2c8a84e30927ab7f4fe8f1395e49e9f27a0e0be19e5f1dca3605f",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            351,
+            286,
+            557,
+            434
+          ]
+        },
+        {
+          "file": "cutouts/which-one-wins-ingredient-3.webp",
+          "sha256": "b9d811ff6461008dd677ed389df8456b2cce0883388b3c5e886f3da979b9158f",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            557,
+            273,
+            758,
+            437
+          ]
+        }
+      ]
+    },
+    "cutout_method": "Crop each sprite at the widest transparent gutters, center and pad on a square canvas."
+  },
+  {
     "id": "welcome",
     "file": "welcome.webp",
     "dish": "an inviting Mediterranean mezze platter on a large cream oval ceramic plate",
