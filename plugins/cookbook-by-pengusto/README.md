@@ -1,8 +1,8 @@
 # Cookbook by Pengusto
 
-Version 0.11.0 · Codex · kitchen
+Version 0.12.0 · Codex · kitchen
 
-29 workflows for planning a project, checking progress, recovering chat context, reviewing exposure and legal questions, preparing a release, drafting change notes and finishing a chat. Open a fresh host session after installation, then invoke a workflow with your request.
+30 workflows for planning a project, checking progress, recovering chat context, reviewing exposure and legal questions, preparing a release, drafting change notes and finishing a chat. Open a fresh host session after installation, then invoke a workflow with your request.
 
 | Workflow | Invocation |
 |---|---|
@@ -35,6 +35,7 @@ Version 0.11.0 · Codex · kitchen
 | Touch Up the Dish | `$touch-up-the-dish` |
 | Wash Up After Cooking | `$wash-up-after-cooking` |
 | Keep the Recipe Fresh | `$keep-the-recipe-fresh` |
+| Check the Fridge | `$check-the-fridge` |
 
 Start with a small request: ask the planning workflow for a three-project portfolio plan, or ask the release-readiness workflow to review the current repository without publishing. Reviews report findings and limits; they do not certify security or legal compliance.
 

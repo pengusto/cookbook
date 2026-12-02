@@ -1,6 +1,6 @@
 {
   "bundle": "cookbook-by-pengusto",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "variant": "kitchen",
   "skills": [
     {
@@ -334,6 +334,17 @@
         "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
         "SKILL.md": "9f49a5979fcb1c7d47b4a76815c014b4f0af22f0b795d7a189efcd731a509563",
         "agents/openai.yaml": "e3e6fedb3d0098b38a30a853f880d5e7c1cb7c882fa8544c76f91fde106c8bc5"
+      }
+    },
+    {
+      "id": "rotate-the-stack",
+      "license": "MIT",
+      "repository": null,
+      "revision": null,
+      "files": {
+        "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
+        "SKILL.md": "e6e619cbcb80d217ef8798a87d85d64f7e7a870890b0277c7b7c0d5bd410c5f4",
+        "agents/openai.yaml": "0705cfff715e071deccfc819bc3cd25c19549ed59449e5970ae2bde2d4feab6b"
       }
     }
   ]

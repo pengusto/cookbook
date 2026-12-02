@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check the Fridge"
+  short_description: "Review installed tools and decide what to update or replace"
+  default_prompt: "Use $check-the-fridge to inventory my installed tools, check their status and alternatives, and recommend what to keep, update, replace or remove."
