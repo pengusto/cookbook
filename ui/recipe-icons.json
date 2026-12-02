@@ -143,5 +143,10 @@
     "id": "score-card",
     "meaning": "Bewertungskarte: Gerichte mit Noten vergleichen",
     "body": "<rect x=\"6\" y=\"4\" width=\"20\" height=\"24\" rx=\"2\"/><path d=\"M10 10h8m-8 6h8m-8 6h8M21 10h1m-1 6h1m-1 6h1\"/>"
+  },
+  "rotate-the-stack": {
+    "id": "refrigerator",
+    "meaning": "A refrigerator checked for what to keep and what to rotate out",
+    "body": "<path d=\"M9 3h14v26H9zM9 13h14M12 7v3M12 17v6\"/>"
   }
 }

@@ -45,6 +45,7 @@ verwenden Codex-Syntax; für Claude Code gilt die Syntax im Absatz oben.
 | What should I address in this review? / Was steht aus dem Review an? | Handle My PR Feedback | Touch Up the Dish | Current threads and CI, verified fixes on request / Aktuelle Threads und CI, geprüfte Fixes auf Auftrag |
 | What can I clean up after the PR? / Was kann nach dem PR weg? | Clean Up After My PR | Wash Up After Cooking | Integration check, local cleanup and fork assessment / Übernahmeprüfung, lokales Aufräumen und Fork-Bewertung |
 | Upstream changed. Does my work still fit? / Upstream hat sich geändert. Passt meine Arbeit noch? | Catch Up With Upstream | Keep the Recipe Fresh | Each own change classified and retested / Jede eigene Änderung eingeordnet und neu getestet |
+| Are my installed tools still current and the best choice? / Sind meine installierten Tools noch aktuell und die beste Wahl? | Rotate the Stack | Check the Fridge | Inventory, status and alternatives per tool, updates after backup / Bestand, Status und Alternativen je Tool, Updates nach Backup |
 | How can I reproduce it? / Wie kann ich den Fehler reproduzieren? | Reproduce This Bug | Make It Happen Again | Minimal steps or a concrete test handoff / Minimale Schritte oder konkreter Testauftrag |
 
 A skill invocation and `gauntlet` do not schedule future turns. For longer

@@ -824,5 +824,33 @@
       "kitchen": "keep-the-recipe-fresh"
     },
     "chapter": "contributions"
+  },
+  {
+    "id": "rotate-the-stack",
+    "title": "Rotate the Stack",
+    "cooking_title": "Check the Fridge",
+    "phase": "Werkzeugpflege",
+    "summary": "Installierte Tools prüfen, aktualisieren und Alternativen bewerten.",
+    "when": "Wenn du den Tool-Bestand eines Rechners oder Projekts auffrischen willst oder wissen möchtest, was veraltet, doppelt oder ersetzbar ist.",
+    "ingredients": "Zielrechner oder Projekt; Bewertungskriterien; vorhandene Setup-Notizen.",
+    "steps": "Bestand erfassen; Status und Alternativen belegen; Empfehlung einordnen; Reversibles nach Backup aktualisieren.",
+    "verify": "Jeder Eintrag hat Status, Quelle und Empfehlung; geänderte Tools und Dienste sind geprüft; Ungeprüftes ist benannt.",
+    "result": "Tabelle mit Behalten, Aktualisieren, Ersetzen und Entfernen sowie geprüfte Updates auf Auftrag.",
+    "limits": "Ersetzen, Entfernen, Dienststopps sowie Daten und Zugangsdaten brauchen eine eigene Bestätigung.",
+    "prompt": "Use ${{ID}} to inventory my installed tools, check their status and alternatives, and recommend what to keep, update, replace or remove.",
+    "status": "source",
+    "license": "MIT",
+    "revision": null,
+    "repository": null,
+    "files": {
+      "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
+      "SKILL.md": "e6e619cbcb80d217ef8798a87d85d64f7e7a870890b0277c7b7c0d5bd410c5f4",
+      "agents/openai.yaml": "0705cfff715e071deccfc819bc3cd25c19549ed59449e5970ae2bde2d4feab6b"
+    },
+    "install_ids": {
+      "plain": "rotate-the-stack",
+      "kitchen": "check-the-fridge"
+    },
+    "chapter": "upkeep"
   }
 ]
