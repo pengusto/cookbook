@@ -66,7 +66,7 @@ class SidebarContracts(unittest.TestCase):
             self.assertIn('page-turn-leaf', text)
             self.assertIn('data:image/webp;base64,', text)
             self.assertIn('data:font/woff2;base64,', text)
-            # The self-contained HTML embeds 28 recipes, their artwork and fonts.
+            # The self-contained HTML embeds 29 recipes, their artwork and fonts.
             self.assertLess(len(files['ui/index.html']), 3456 * 1024)
             self.assertIn('licenses/animejs.txt', files)
             self.assertIn('licenses/caveat.txt', files)

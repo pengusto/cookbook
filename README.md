@@ -14,11 +14,11 @@ Project: **Cookbook by Pengusto** · GitHub repository: [`pengusto/cookbook`](ht
 
 **A recipe for the next step in your coding chat.**
 
-Cookbook gives developers using Codex or Claude Code 28 focused workflows: plan a project, check progress, recover context after a break, review before sharing, and close with a useful handoff. Pick a recipe when you need it; your host and model carry out the work.
+Cookbook gives developers using Codex or Claude Code 29 focused workflows: plan a project, check progress, recover context after a break, review before sharing, and close with a useful handoff. Pick a recipe when you need it; your host and model carry out the work.
 
 Choose **Plain questions** or **Kitchen names**. Both are built from the same maintained instructions; install one naming style per host.
 
-**Experimental public beta · 0.10.0.** [Browse the recipes](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**Experimental public beta · 0.11.0.** [Browse the recipes](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## Quickstart: choose one naming style
 
@@ -56,7 +56,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 56 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 58 individual ZIPs + `SHA256SUMS`.
 
 ## Build and verify
 
@@ -85,6 +85,7 @@ Every dish with its ingredients is listed in [RECIPES.md](RECIPES.md).
 | How Do I Start? | Prep the Kitchen | Turns an idea into a small first plan, explains existing code or compares options. | Projects start with a clear, small first step. |
 | Finish My Prompt | Finish My Order | Completes a half-written prompt as an editable draft. | You get a well-formed request without writing it all yourself. |
 | Which Name Wins? | Name That Dish | Suggests names for a product, project or skill, including paired Cookbook names. | You get comparable name options with reasons. |
+| Which One Wins? | Best on the Menu | Grades options such as products, tools or offers per criterion with German school grades and a weighted overall grade. | You see at a glance which option wins and why. |
 | You Got This | You’re the Chef | Carries out a project goal on its own and checks the actual result. | You can hand over a bigger goal and get a verified outcome. |
 | Am I Making Progress? | Are We Cooking? | Checks whether the current task is really moving forward. | Stalled work and side quests get noticed early. |
 | Why Is It Broken? | Find the Bad Ingredient | Diagnoses a current bug or failing check and fixes it when asked. | You find the cause instead of guessing. |

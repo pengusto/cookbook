@@ -22,6 +22,7 @@ Every Cookbook skill is a recipe with its own dish illustration and four ingredi
 | **Prep the Kitchen** `$prep-the-kitchen`<br>How Do I Start? `$how-do-i-start` | Turns an idea into a small first plan, explains existing code or compares options. | Projects start with a clear, small first step. | Shakshuka | tomatoes, eggs, red bell pepper, parsley |
 | **Finish My Order** `$finish-my-order`<br>Finish My Prompt `$finish-my-prompt` | Completes a half-written prompt as an editable draft. | You get a well-formed request without writing it all yourself. | Gnocchi with sage butter | potatoes, flour, egg, sage |
 | **Name That Dish** `$name-that-dish`<br>Which Name Wins? `$which-name-wins` | Suggests names for a product, project or skill, including paired Cookbook names. | You get comparable name options with reasons. | Bruschetta trio | tomatoes, basil, sourdough bread, mozzarella |
+| **Best on the Menu** `$best-on-the-menu`<br>Which One Wins? `$which-one-wins` | Grades options such as products, tools or offers per criterion with German school grades and a weighted overall grade. | You see at a glance which option wins and why. | Mezze platter | chickpeas, olives, cucumber, pita bread |
 
 ## Building and debugging
 

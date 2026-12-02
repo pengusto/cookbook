@@ -16,11 +16,11 @@
 
 **コーディングの会話で、次の一歩に合うレシピを。**
 
-Cookbook は Codex や Claude Code を使う開発者向けに、28 のワークフローを提供します。プロジェクトの計画、進捗確認、休止後の状況把握、共有前のレビュー、引き継ぎの整理に使えます。必要なときにレシピを選び、ホストとモデルが作業を行います。
+Cookbook は Codex や Claude Code を使う開発者向けに、29 のワークフローを提供します。プロジェクトの計画、進捗確認、休止後の状況把握、共有前のレビュー、引き継ぎの整理に使えます。必要なときにレシピを選び、ホストとモデルが作業を行います。
 
 **わかりやすい質問**か**料理の名前**を選んでください。両方とも同じ管理された指示から生成されます。ホストごとに一方の命名スタイルをインストールします。
 
-**実験的な公開ベータ · 0.10.0.** [レシピを見る](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**実験的な公開ベータ · 0.11.0.** [レシピを見る](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## クイックスタート：命名スタイルを選ぶ
 
@@ -58,7 +58,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 56 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 58 individual ZIPs + `SHA256SUMS`.
 
 ## ビルドと検証
 
@@ -87,6 +87,7 @@ python3 scripts/launch_check.py
 | How Do I Start? | Prep the Kitchen | アイデアから検証できる最初の一歩へ | アイデアを具体的に始めたいとき |
 | Finish My Prompt | Finish My Order | 文脈に沿って書きかけのプロンプトを補う | 自動補完がないときや考えが途中のとき |
 | Which Name Wins? | Name That Dish | PlainとKitchenの名前を一緒に考える | 製品やスキルに合う名前が必要なとき |
+| Which One Wins? | Best on the Menu | 基準ごとの評点と総合評価で選択肢を比べる | 複数の製品・ツール・方法から選ぶとき |
 | You Got This | You’re the Chef | 目標を引き受け、実装と検証を終えた成果まで進める | プロジェクトの目標と、その実現を任せたいとき |
 | Am I Making Progress? | Are We Cooking? | 今の進め方が目標につながるか確認 | 作業が進んでいるか知りたいとき |
 | Why Is It Broken? | Find the Bad Ingredient | 現在の不具合を再現し、対象を絞った修正を検証する | 今発生している具体的な不具合。過去の作業の振り返りとは別 |

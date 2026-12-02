@@ -16,11 +16,11 @@
 
 **为编程对话的下一步选一道配方。**
 
-Cookbook 为使用 Codex 或 Claude Code 的开发者提供 28 个专注的工作流：规划项目、检查进展、在休息后找回上下文、分享前审查，以及整理有用的交接。按需选择配方，由宿主和模型执行工作。
+Cookbook 为使用 Codex 或 Claude Code 的开发者提供 29 个专注的工作流：规划项目、检查进展、在休息后找回上下文、分享前审查，以及整理有用的交接。按需选择配方，由宿主和模型执行工作。
 
 选择**直白问题**或**厨房名称**。两种风格由同一份维护中的指令生成；每个宿主安装一种命名风格。
 
-**实验性公开 Beta · 0.10.0.** [浏览配方](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**实验性公开 Beta · 0.11.0.** [浏览配方](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## 快速开始：选择一种命名风格
 
@@ -58,7 +58,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 56 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 58 individual ZIPs + `SHA256SUMS`.
 
 ## 构建与验证
 
@@ -87,6 +87,7 @@ python3 scripts/launch_check.py
 | How Do I Start? | Prep the Kitchen | 从想法迈向可验证的第一步 | 想法需要一个具体的起点 |
 | Finish My Prompt | Finish My Order | 根据上下文补全未写完的提示词 | 自动补全缺失或想法尚未完整时 |
 | Which Name Wins? | Name That Dish | 同时构思Plain和Kitchen名称 | 产品或技能需要合适名称时 |
+| Which One Wins? | Best on the Menu | 按标准打分并给出总评来比较选项 | 需要在多个产品、工具或方案之间选择时 |
 | You Got This | You’re the Chef | 接手目标，推进到完成实现并验证的成果 | 当你想把项目目标及其实现交给助手时 |
 | Am I Making Progress? | Are We Cooking? | 检查当前方法是否通向目标 | 你想知道工作是否在推进 |
 | Why Is It Broken? | Find the Bad Ingredient | 复现当前故障并验证针对性的修复 | 现在发生的具体故障，而非对过去工作模式的复盘 |
