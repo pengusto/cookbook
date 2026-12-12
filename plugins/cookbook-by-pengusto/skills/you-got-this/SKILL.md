@@ -319,6 +319,8 @@ for them; keep needed screenshots or logs under an ignored `.scratch/`. Never
 claim browser, runtime, external integration, deployment, or human approval
 without direct evidence. Reuse checks whose relevant state is unchanged, and
 distinguish local, committed, pushed, deployed, and pending acceptance states.
+Once the result is in place, point the user to `$review-my-changes` for an
+independent review of the diff.
 
 ## Fit within Cookbook
 

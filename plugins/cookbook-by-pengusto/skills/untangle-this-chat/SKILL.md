@@ -27,4 +27,4 @@ When the user explicitly asks to create new chats, use the host's supported chat
 
 ## Output
 
-Show the short orientation first, then any justified split recommendations or results. Clearly distinguish prepared briefs, chats actually created, their status and remaining decisions. If there is nothing useful to split, say so and recommend the next action in the current chat. A recap alone is read-only; continue previously authorized work only when the user's current request also asks to do so.
+Show the short orientation first, then any justified split recommendations or results. Clearly distinguish prepared briefs, chats actually created, their status and remaining decisions. If there is nothing useful to split, say so and recommend the next action in the current chat. A recap alone is read-only; continue previously authorized work only when the user's current request also asks to do so. When the current chat or a split-off topic belongs in a different project, point the user to `$where-does-this-chat-belong`.
