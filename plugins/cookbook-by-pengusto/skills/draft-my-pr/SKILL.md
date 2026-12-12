@@ -15,4 +15,4 @@ For visible changes, capture the same flow before and after with comparable view
 
 Before any authorized external action, inspect the exact outgoing diff, commit range and messages, binary or generated files, PR text, logs and images. Look for credentials, private links or paths, identifiers, account or device details and image metadata. Keep sensitive values out of output. Recheck any corrected artifact and match the reviewed head to the one being shared. A tree-only scan cannot cover commit messages or media contents.
 
-Return the local title and template-filled body with actual evidence and open checks. Keep push, fork creation, uploads and opening a GitHub draft within the user's explicit authorization. A GitHub draft is visible to people with repository access.
+Return the local title and template-filled body with actual evidence and open checks. Keep push, fork creation, uploads and opening a GitHub draft within the user's explicit authorization. A GitHub draft is visible to people with repository access. Once the PR is open and reviews or CI results arrive, point the user to `$handle-my-pr-feedback` for follow-up.
