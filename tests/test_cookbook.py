@@ -337,6 +337,19 @@ class NewWorkflowInstallationContracts(unittest.TestCase):
             ('should-i-contribute', 'draft-my-pr'),
             ('draft-my-pr', 'handle-my-pr-feedback'),
             ('handle-my-pr-feedback', 'clean-up-after-my-pr'),
+            ('reproduce-this-bug', 'why-is-it-broken'),
+            ('reproduce-this-bug', 'should-i-contribute'),
+            ('why-is-it-broken', 'review-my-changes'),
+            ('why-is-it-broken', 'draft-my-pr'),
+            ('start-it-right', 'you-got-this'),
+            ('you-got-this', 'review-my-changes'),
+            ('review-my-changes', 'draft-my-pr'),
+            ('review-my-changes', 'let-them-see-it'),
+            ('catch-up-with-upstream', 'review-my-changes'),
+            ('untangle-this-chat', 'find-chat-project'),
+            ('let-them-see-it', 'did-i-leak'),
+            ('let-them-see-it', 'will-they-sue-me'),
+            ('did-i-leak', 'will-they-sue-me'),
         )
         for variant in app.VARIANTS:
             other_variant = 'kitchen' if variant == 'plain' else 'plain'
