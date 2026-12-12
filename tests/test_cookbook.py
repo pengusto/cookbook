@@ -207,9 +207,11 @@ class PackagingContracts(unittest.TestCase):
                 app.plugin_files('codex')
 
     def test_variants_share_workflows_but_never_display_both_names(self):
-        for row in app.catalog():
+        rows = app.catalog()
+        for row in rows:
             outputs = {}
             for variant in app.VARIANTS:
+                other_variant = 'kitchen' if variant == 'plain' else 'plain'
                 slug, files = app.rendered_files(row, variant)
                 title = row['title'] if variant == 'plain' else row['cooking_title']
                 other = row['cooking_title'] if variant == 'plain' else row['title']
@@ -218,12 +220,17 @@ class PackagingContracts(unittest.TestCase):
                 self.assertIn(('display_name: "'+title+'"').encode(), files['agents/openai.yaml'])
                 self.assertNotIn(other.encode(), files['agents/openai.yaml'])
                 self.assertNotIn(b'{{', files['SKILL.md'])
-                import re
                 normalized = {}
                 for name, content in files.items():
                     if name in ('SKILL.md', 'agents/openai.yaml', 'examples.md'):
                         content = content.replace(('name: '+slug+'\n').encode(), b'name: ID\n')
                         content = content.replace(('$'+slug).encode(), b'$ID')
+                        for entry in rows:
+                            entry_slug = entry['install_ids'][variant]
+                            entry_other = entry['install_ids'][other_variant]
+                            if entry_other != entry_slug:
+                                self.assertNotIn(('$'+entry_other).encode(), content)
+                            content = content.replace(('$'+entry_slug).encode(), ('$REF:'+entry['id']).encode())
                         if name == 'SKILL.md':
                             content = content.replace(('# '+title+'\n').encode(), b'# TITLE\n')
                             content = content.replace(('description: '+title).encode(), b'description: TITLE')
@@ -323,6 +330,37 @@ class NewWorkflowInstallationContracts(unittest.TestCase):
                     self.assertNotIn('/Users/', guide)
                     self.assertNotIn('Enis Uysal', guide)
                     self.assertNotIn(f'skills/{rows[source_id]["install_ids"]["plain" if variant == "kitchen" else "kitchen"]}/SKILL.md', files)
+
+    def test_pr_workflow_next_step_hints_match_installed_variant(self):
+        rows = {row['id']: row for row in app.catalog()}
+        chain = (
+            ('should-i-contribute', 'draft-my-pr'),
+            ('draft-my-pr', 'handle-my-pr-feedback'),
+            ('handle-my-pr-feedback', 'clean-up-after-my-pr'),
+        )
+        for variant in app.VARIANTS:
+            other_variant = 'kitchen' if variant == 'plain' else 'plain'
+            for current_id, next_id in chain:
+                with self.subTest(variant=variant, current=current_id, next=next_id):
+                    _, files = app.rendered_files(rows[current_id], variant)
+                    guide = files['SKILL.md'].decode()
+                    self.assertIn(f'`${rows[next_id]["install_ids"][variant]}`', guide)
+                    self.assertNotIn(f'${rows[next_id]["install_ids"][other_variant]}', guide)
+                    self.assertNotIn('{{', guide)
+
+        original_read_bytes = Path.read_bytes
+        target_path = app.ROOT / 'skills/should-i-contribute/SKILL.md'
+
+        def read_with_unknown_ref(path, *args, **kwargs):
+            data = original_read_bytes(path, *args, **kwargs)
+            if path == target_path:
+                return data + b'\nSee ${{ID:no-such-skill}}.\n'
+            return data
+
+        with mock.patch.object(app, 'package_files', return_value=(app.ROOT / 'skills/should-i-contribute', rows['should-i-contribute']['files'])), \
+                mock.patch.object(Path, 'read_bytes', read_with_unknown_ref):
+            with self.assertRaisesRegex(ValueError, 'Unknown skill reference'):
+                app.rendered_files(rows['should-i-contribute'], 'kitchen')
 
 class WorkloadPlanningContracts(unittest.TestCase):
     def test_workload_mode_is_bundled_in_each_variant(self):

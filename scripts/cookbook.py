@@ -87,9 +87,25 @@ def rendered_files(row, variant):
     folder, files = package_files(row)
     slug = row['install_ids'][variant]
     title = row['title'] if variant == 'plain' else row['cooking_title']
+    rows_by_id = None
+
+    def resolve_ref(match):
+        nonlocal rows_by_id
+        kind, target_id = match.group(1), match.group(2)
+        if rows_by_id is None:
+            rows_by_id = {entry['id']: entry for entry in catalog()}
+        target = rows_by_id.get(target_id)
+        if not target:
+            raise ValueError(f'Unknown skill reference: {target_id}')
+        if kind == 'ID':
+            return target['install_ids'][variant]
+        return target['title'] if variant == 'plain' else target['cooking_title']
+
     result = {name: (folder / name).read_bytes() for name in files}
     for name in ('SKILL.md', 'agents/openai.yaml', *(['examples.md'] if 'examples.md' in result else [])):
         text = result[name].decode().replace('{{TITLE}}', title).replace('{{ID}}', slug)
+        if '{{' in text:
+            text = re.sub(r'\{\{(ID|TITLE):([a-z0-9]+(?:-[a-z0-9]+)*)\}\}', resolve_ref, text)
         if name == 'SKILL.md':
             text = re.sub(r'(?m)^name: .+$', 'name: ' + slug, text, count=1)
         if '{{' in text:
