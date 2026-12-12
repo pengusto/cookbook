@@ -122,6 +122,8 @@ Run the smallest relevant checks. Report changed files, checks, assumptions,
 unverified external gates, and the next recommended action briefly in the chat;
 do not write evidence JSONs or check reports as files unless the user asks. For a skill, run
 the bundled quick validator and inspect the examples before release.
+When the user wants the project carried further autonomously, point them to
+`$youre-the-chef`.
 
 ## Fallbacks
 

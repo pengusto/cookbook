@@ -41,7 +41,7 @@ incomplete Git history read must not advance the trusted cache.
 
 Gitleaks can receive a native `git --log-opts` commit delta. TruffleHog supports `--since-commit`/`--branch` for one changed local branch; use a conservative full Git scan for mixed refs, new tags, detached history, or ambiguous coverage. Both scanners still inspect the current filesystem, and the cache stores only validated redacted metadata—not scanner payloads or credential values.
 
-The unreadable-file field is a count, not a filename inventory: do not claim `--json` identifies the affected path. Investigate file access separately without printing contents. Do not infer why a read failed. A GO is a scan verdict within stated coverage, never publication permission or a guarantee of safety.
+The unreadable-file field is a count, not a filename inventory: do not claim `--json` identifies the affected path. Investigate file access separately without printing contents. Do not infer why a read failed. A GO is a scan verdict within stated coverage, never publication permission or a guarantee of safety. After a clean scan of an app or site meant for others, point the user to `$can-i-serve-this` for a privacy, consumer-rights, accessibility and licensing review.
 
 ## Safety boundary
 

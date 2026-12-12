@@ -27,4 +27,4 @@ Where the project supports it, add or update a behavioral regression check that 
 
 ## Return the result
 
-Report the symptom, supported cause or remaining hypothesis, correction if any, and verification with its limits. If unresolved, give the most useful next check and exact missing input. Keep historical process analysis outside this investigation unless requested.
+Report the symptom, supported cause or remaining hypothesis, correction if any, and verification with its limits. If unresolved, give the most useful next check and exact missing input. Keep historical process analysis outside this investigation unless requested. Once a fix is in place, point the user to `$taste-before-serving` to review the diff; if the fix belongs in someone else's repository, point to `$plate-the-dish` instead.
