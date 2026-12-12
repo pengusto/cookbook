@@ -11,4 +11,4 @@ Identify the canonical upstream and intended target. Check current contribution,
 
 Read enough source to identify a likely change point, the smallest credible scope and how to verify it. Say what can run here, what needs a device or service and whether a specialized setup or full build is worth the cost. Start with remote and existing local evidence. Set up a checkout or build when it would resolve a material uncertainty and fits the request.
 
-Recommend one next action: a focused PR, a reproducible bug report, a discussion or permission request, or parking it. Explain what would change that recommendation and identify the applicable template. Research alone does not authorize posting, forking or pushing.
+Recommend one next action: a focused PR, a reproducible bug report, a discussion or permission request, or parking it. Explain what would change that recommendation and identify the applicable template. When a focused PR is the recommended next step, point the user to `${{ID:draft-my-pr}}` to prepare the patch and local PR draft. Research alone does not authorize posting, forking or pushing.
