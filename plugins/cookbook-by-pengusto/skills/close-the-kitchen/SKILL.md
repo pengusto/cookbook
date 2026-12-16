@@ -64,10 +64,16 @@ Present a short keep/remove/needs-check recommendation so the user can decide to
 For repository work, check delivery readiness before closing: inspect the working
 tree, current branch and upstream, then identify relevant unpushed commits and
 unmerged work from this chat. Refresh the remote before comparing branches.
-Prefer one coherent, reviewed change on the intended shared branch over leaving
-necessary work scattered across local branches. Use existing commit, push,
-integration and deployment authorization to complete that delivery; do not ask
-again for settled permissions. Closing alone grants none of those permissions.
+Determine the shared target from project guidance and the actual PR base.
+Use the default branch (usually `main`) unless the project integrates through
+`dev`, `develop` or another documented branch. Use existing authorization for
+each delivery step without asking again. Closing alone grants no permission.
+
+Treat a pushed feature branch as a checkpoint. Unless the user explicitly
+chose a narrower deliverable, keep integration open until the shared target
+contains the intended changes. If permission is missing, ask for the specific
+action and destination before closing. For a requested pause or guide, simply
+report the remaining gate and the exact local or remote state.
 Do not squash unrelated work, rewrite shared history or delete branches to make
 the repository look tidy. Preserve and identify unrelated or uncertain files.
 
@@ -81,6 +87,12 @@ normal workflow. Verify the resulting commit and remote or PR state, and check
 CI and deployment separately where applicable. If a check, required review or
 permission prevents delivery, report the precise gate and retain the work.
 Never infer permission to merge, push or publish from a request merely to close.
+
+For each repository, compare the remote branch SHA with the delivered commit.
+After integration, fetch again and verify the target content and merge evidence,
+including squash or rebase equivalents. Check the working tree for leftover
+task files. Before authorized branch cleanup, confirm no unique work, open PR
+or active worktree needs the branch. Verify local and remote cleanup separately.
 
 Make resumption on another computer possible with the fewest moving parts:
 use the existing remote, a pushed branch or commit, the project's setup commands
