@@ -415,6 +415,12 @@ class AutonomousWorkflowContracts(unittest.TestCase):
                 _, files = app.rendered_files(row, variant)
                 guide = files['SKILL.md'].decode()
                 self.assertIn('source and target branches', guide)
+                text = ' '.join(guide.split())
+                for requirement in ('shared target', 'pushed feature branch as a checkpoint',
+                                    'remote branch SHA', 'verify the target content',
+                                    'squash or rebase equivalents', 'open PR or active worktree',
+                                    'Verify local and remote cleanup separately'):
+                    self.assertIn(requirement, text)
                 self.assertIn('check\nCI and deployment separately', guide)
                 self.assertIn('Never infer permission to merge, push or publish', guide)
                 self.assertIn('A cleanup review does not authorize deletion.', guide)
