@@ -108,9 +108,20 @@ Compare the outcome with the finish line and run checks relevant to the selected
 Lead the closing guide and final handoff with a plain recommendation: ready to close, finish the specified remaining work first, or pause intentionally with the objective still open. Make the decision and its reason easy to scan. In the user's language, use the following labels for every applicable category. Keep the emoji at the start of each label in both the closing guide and the final handoff. Before sending, check that every included label has its listed emoji:
 
 - ✅ Done: agreed work that is actually complete, with brief verification evidence.
-- 🔴 Still needed or blocked: unfinished commitments, failed checks or the specific decision or action required; do not label optional work as required.
+- 🌿 Git: for each repo changed, always show a compact delivery line. Give the source → intended integration branch, commit/push state, linked PR number and status (or no PR, or unknown), whether the change reached that target, and relevant CI on the target after integration. Flag a different actual PR base explicitly. Never infer integration from a PR badge or target CI from PR checks.
+- 🔴 Finish here (DE “Hier noch erledigen”): name concrete remaining commitments in order, including delivery gaps. For blockers, name who can unblock what. Keep small, authorized checks and fixes in this chat.
 - 🟡 Optional or deferred: useful but nonessential work or an explicitly postponed item; distinguish these from each other when it matters.
+- 📦 Handoff: proactively recommend what to hand off when another host, person or fresh chat would materially help. Say why and give a copyable restart line with destination, goal, verified starting point or artifact, first action and expected result. Preserve limits. Distinguish “Suggested” (DE “Übergabe empfohlen”), “Prepared for …” (DE “Vorbereitet für …”) and verified “Handed off to …” (DE “Übergeben an …”). Report uncertain transfers as unconfirmed. Never silently defer integration or other commitments.
+- ✖️ Not recommended (DE “Nicht empfohlen”): name a concrete option already under discussion and give one short reason. Use only when the advice still affects a decision.
 - ➡️ Next step: the smallest concrete action, especially for a pause or blocker.
+
+Prefer one short line per item. Use each point once. If the opening recommendation already covers an item, put its emoji there and skip the duplicate below. For example:
+
+**Noch nicht schließen.** Der PR zielt auf den falschen Branch.
+🌿 **Git** – fix/export → develop · gepusht · PR #42 offen gegen main · in develop fehlt der Fix.
+🔴 **Hier noch erledigen** – Nach der Freigabe den PR auf develop umstellen und die Checks prüfen.
+📦 **Übergabe empfohlen** – Nur der Mac mini hat den Testdrucker. „Auf dem Mac mini den Export aus PR #42 öffnen und eine Testseite drucken. Der rechte Rand muss vollständig sichtbar sein.“
+➡️ **Nächster Schritt** – Darf ich das Ziel von PR #42 auf develop ändern?
 
 Omit empty categories and avoid inventing optional improvements. A task is ready to close only if the agreed outcome and applicable checks are complete; if evidence is missing, say so. Preserve the distinction between a closed task and a safe stopping point for an unfinished task. Include paths, refs or active job identifiers only when useful for resuming. Do not add fresh improvement ideas after reaching the stopping point.
 
