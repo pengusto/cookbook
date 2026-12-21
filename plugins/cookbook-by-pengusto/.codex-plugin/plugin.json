@@ -1,6 +1,6 @@
 {
   "name": "cookbook-by-pengusto",
-  "version": "0.12.1",
+  "version": "0.12.2",
   "description": "Thirty workflows for coding agents, with one advisor entry, option comparison and upstream contribution and maintenance workflows.",
   "author": {
     "name": "Pengusto"
