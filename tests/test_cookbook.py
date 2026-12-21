@@ -307,6 +307,7 @@ class NewWorkflowInstallationContracts(unittest.TestCase):
             'which-name-wins': 'name-that-dish',
             'which-one-wins': 'best-on-the-menu',
             'you-got-this': 'youre-the-chef',
+            'set-up-ai-dev': 'open-the-test-kitchen',
             'why-is-it-broken': 'find-the-bad-ingredient',
             'review-my-changes': 'taste-before-serving',
             'can-we-simplify': 'trim-the-recipe',

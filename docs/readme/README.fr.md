@@ -16,11 +16,11 @@ Projet : **Cookbook by Pengusto** · Dépôt GitHub : [`pengusto/cookbook`](http
 
 **Une recette pour la prochaine étape de votre conversation de code.**
 
-Cookbook propose aux développeurs utilisant Codex ou Claude Code 30 processus ciblés : planifier un projet, vérifier les progrès, reprendre après une pause, vérifier avant de partager et préparer une transmission utile. Choisissez une recette au besoin ; votre environnement et votre modèle effectuent le travail.
+Cookbook propose aux développeurs utilisant Codex ou Claude Code 31 processus ciblés : planifier un projet, vérifier les progrès, reprendre après une pause, vérifier avant de partager et préparer une transmission utile. Choisissez une recette au besoin ; votre environnement et votre modèle effectuent le travail.
 
 Choisissez les **questions simples** ou les **noms de cuisine**. Les deux styles proviennent des mêmes instructions maintenues ; installez un seul style par environnement.
 
-**Bêta publique expérimentale · 0.12.2.** [Parcourir les recettes](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**Bêta publique expérimentale · 0.13.0.** [Parcourir les recettes](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## Démarrage rapide : choisir un style
 
@@ -58,7 +58,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 60 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 62 individual ZIPs + `SHA256SUMS`.
 
 ## Construire et vérifier
 
@@ -89,6 +89,7 @@ Tous les plats et leurs ingrédients figurent dans [RECIPES.md](../../RECIPES.md
 | Which Name Wins? | Name That Dish | Trouver ensemble les noms Plain et Kitchen | Quand un produit ou skill a besoin de noms adaptés |
 | Which One Wins? | Best on the Menu | Comparer des options avec des notes et une note globale | Quand plusieurs produits, outils ou voies sont en jeu |
 | You Got This | You’re the Chef | Mener un objectif jusqu’à un résultat réalisé et vérifié | Quand vous souhaitez déléguer un objectif de projet et sa réalisation |
+| Set Up ai-dev | Open the Test Kitchen | Préparer un dépôt pour le travail autonome sur ai-dev avec tests, build de test et une PR vers main après votre feu vert | Quand un projet doit être préparé une fois pour le travail autonome sur ai-dev ; check vérifie l’existant sans rien modifier |
 | Am I Making Progress? | Are We Cooking? | Vérifier si la démarche mène au but | Vous voulez évaluer la progression |
 | Why Is It Broken? | Find the Bad Ingredient | Reproduire une panne actuelle et vérifier une correction ciblée | Une panne survient maintenant ; pas une rétrospective du travail passé |
 | Reproduce This Bug | Make It Happen Again | Reproduire un bug | Quand le symptôme est connu mais que les étapes manquent |
@@ -107,7 +108,7 @@ Tous les plats et leurs ingrédients figurent dans [RECIPES.md](../../RECIPES.md
 | Catch Up With Upstream | Keep the Recipe Fresh | Mettre ton travail à jour après un changement en amont | Quand le projet sur lequel tu t’appuies évolue |
 | Rotate the Stack | Check the Fridge | Passer en revue les outils installés et décider quoi mettre à jour ou remplacer | Quand vos outils sont peut-être obsolètes, en double ou remplaçables |
 
-Autres modes : `$prep-the-kitchen explain <parcours>` explique le code ; `$prep-the-kitchen choose <décision>` compare les options ; `$ready-to-serve verify-live <cible>` vérifie la livraison ; `$close-the-kitchen handoff <destination>` prépare la transmission. Plain utilise `$how-do-i-start`, `$am-i-ready-to-share` et `$can-we-finish` avec les mêmes arguments. Ces demandes seules ne permettent pas de modifier ; une transmission préparée n’est pas un transfert effectué.
+Autres modes : `$prep-the-kitchen explain <parcours>` explique le code ; `$prep-the-kitchen choose <décision>` compare les options ; `$open-the-test-kitchen check` vérifie une configuration `ai-dev` existante sans modification ; `$ready-to-serve verify-live <cible>` vérifie la livraison ; `$close-the-kitchen handoff <destination>` prépare la transmission. Plain utilise `$how-do-i-start`, `$set-up-ai-dev`, `$am-i-ready-to-share` et `$can-we-finish` avec les mêmes arguments. Ces demandes seules ne permettent pas de modifier ; une transmission préparée n’est pas un transfert effectué.
 
 Choisir selon la situation : [guide](../choosing-workflow.md). Pour une panne actuelle : `$find-the-bad-ingredient` (Kitchen) ou `$why-is-it-broken` (Plain). Pour tester un parcours réel : `$youre-the-chef usertest <parcours>` ou `$you-got-this usertest <parcours>`. Le mode rapporte les résultats sans réparation automatique ; ce n’est pas une étude avec des participants humains.
 

@@ -14,11 +14,11 @@ Project: **Cookbook by Pengusto** · GitHub repository: [`pengusto/cookbook`](ht
 
 **A recipe for the next step in your coding chat.**
 
-Cookbook gives developers using Codex or Claude Code 30 focused workflows: plan a project, check progress, recover context after a break, review before sharing, and close with a useful handoff. Pick a recipe when you need it; your host and model carry out the work.
+Cookbook gives developers using Codex or Claude Code 31 focused workflows: plan a project, check progress, recover context after a break, review before sharing, and close with a useful handoff. Pick a recipe when you need it; your host and model carry out the work.
 
 Choose **Plain questions** or **Kitchen names**. Both are built from the same maintained instructions; install one naming style per host.
 
-**Experimental public beta · 0.12.2.** [Browse the recipes](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**Experimental public beta · 0.13.0.** [Browse the recipes](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## Quickstart: choose one naming style
 
@@ -56,7 +56,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 60 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 62 individual ZIPs + `SHA256SUMS`.
 
 ## Build and verify
 
@@ -87,6 +87,7 @@ Every dish with its ingredients is listed in [RECIPES.md](RECIPES.md).
 | Which Name Wins? | Name That Dish | Suggests names for a product, project or skill, including paired Cookbook names. | You get comparable name options with reasons. |
 | Which One Wins? | Best on the Menu | Grades options such as products, tools or offers per criterion with German school grades and a weighted overall grade. | You see at a glance which option wins and why. |
 | You Got This | You’re the Chef | Carries out a project goal on its own and checks the actual result. | You can hand over a bigger goal and get a verified outcome. |
+| Set Up ai-dev | Open the Test Kitchen | Makes a repository ready for autonomous agent work on a shared ai-dev branch with tests, a test build and one PR to main after your Go. | Later requests to work on ai-dev run safely without repeating the setup rules. |
 | Am I Making Progress? | Are We Cooking? | Checks whether the current task is really moving forward. | Stalled work and side quests get noticed early. |
 | Why Is It Broken? | Find the Bad Ingredient | Diagnoses a current bug or failing check and fixes it when asked. | You find the cause instead of guessing. |
 | Reproduce This Bug | Make It Happen Again | Turns a vague bug report into minimal, verified reproduction steps or a test handoff. | A bug becomes something others can check and fix. |
@@ -105,7 +106,7 @@ Every dish with its ingredients is listed in [RECIPES.md](RECIPES.md).
 | Catch Up With Upstream | Keep the Recipe Fresh | Checks what changed in a project your work builds on and sorts your own changes into upstreamed, still needed, needs adapting or broken. | Patches, forks, plugins and translations keep working after upstream updates. |
 | Rotate the Stack | Check the Fridge | Reviews installed tools, checks maintenance and alternatives, and recommends what to update, replace or remove. | Your tool setup stays current, secure and easy for agents to work with. |
 
-Additional modes: `$prep-the-kitchen explain <flow>` explains existing code; `$prep-the-kitchen choose <decision>` compares suitable options; `$ready-to-serve verify-live <target>` checks actual delivery; `$close-the-kitchen handoff <destination>` prepares a targeted handoff. Plain uses `$how-do-i-start`, `$am-i-ready-to-share` and `$can-we-finish` with the same arguments. Explanation, comparison and verification alone do not authorize changes; a prepared handoff is not a completed transfer.
+Additional modes: `$prep-the-kitchen explain <flow>` explains existing code; `$prep-the-kitchen choose <decision>` compares suitable options; `$open-the-test-kitchen check` inspects an existing `ai-dev` setup without changing anything; `$ready-to-serve verify-live <target>` checks actual delivery; `$close-the-kitchen handoff <destination>` prepares a targeted handoff. Plain uses `$how-do-i-start`, `$set-up-ai-dev`, `$am-i-ready-to-share` and `$can-we-finish` with the same arguments. Explanation, comparison, inspection and verification alone do not authorize changes; a prepared handoff is not a completed transfer.
 
 Ask for a second opinion with `$ask-the-chef` (Kitchen) or `$how-would-you-handle-this` (Plain). It offers advice, an available skill or a short sequence based on where you are. For upstream work, use **Can I Cook This?** to assess a contribution, **Plate the Dish** to prepare a local draft using the project template, then **Wash Up After Cooking** to verify what landed and assess what can be removed.
 

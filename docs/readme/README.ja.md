@@ -16,11 +16,11 @@
 
 **コーディングの会話で、次の一歩に合うレシピを。**
 
-Cookbook は Codex や Claude Code を使う開発者向けに、30 のワークフローを提供します。プロジェクトの計画、進捗確認、休止後の状況把握、共有前のレビュー、引き継ぎの整理に使えます。必要なときにレシピを選び、ホストとモデルが作業を行います。
+Cookbook は Codex や Claude Code を使う開発者向けに、31 のワークフローを提供します。プロジェクトの計画、進捗確認、休止後の状況把握、共有前のレビュー、引き継ぎの整理に使えます。必要なときにレシピを選び、ホストとモデルが作業を行います。
 
 **わかりやすい質問**か**料理の名前**を選んでください。両方とも同じ管理された指示から生成されます。ホストごとに一方の命名スタイルをインストールします。
 
-**実験的な公開ベータ · 0.12.2.** [レシピを見る](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**実験的な公開ベータ · 0.13.0.** [レシピを見る](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## クイックスタート：命名スタイルを選ぶ
 
@@ -58,7 +58,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 60 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 62 individual ZIPs + `SHA256SUMS`.
 
 ## ビルドと検証
 
@@ -89,6 +89,7 @@ python3 scripts/launch_check.py
 | Which Name Wins? | Name That Dish | PlainとKitchenの名前を一緒に考える | 製品やスキルに合う名前が必要なとき |
 | Which One Wins? | Best on the Menu | 基準ごとの評点と総合評価で選択肢を比べる | 複数の製品・ツール・方法から選ぶとき |
 | You Got This | You’re the Chef | 目標を引き受け、実装と検証を終えた成果まで進める | プロジェクトの目標と、その実現を任せたいとき |
+| Set Up ai-dev | Open the Test Kitchen | テスト、テストビルド、承認後の main 向け PR 1 件を備え、ai-dev で自律作業できるようリポジトリを整える | ai-dev での自律作業向けにプロジェクトを一度整えたいとき。check は既存設定を検査するだけで変更しない |
 | Am I Making Progress? | Are We Cooking? | 今の進め方が目標につながるか確認 | 作業が進んでいるか知りたいとき |
 | Why Is It Broken? | Find the Bad Ingredient | 現在の不具合を再現し、対象を絞った修正を検証する | 今発生している具体的な不具合。過去の作業の振り返りとは別 |
 | Reproduce This Bug | Make It Happen Again | バグを再現する | 症状は分かるが手順が不明なとき |
@@ -107,7 +108,7 @@ python3 scripts/launch_check.py
 | Catch Up With Upstream | Keep the Recipe Fresh | 上流の変更に合わせて自分の作業を更新する | 自分の作業の土台となるプロジェクトが変わったとき |
 | Rotate the Stack | Check the Fridge | インストール済みツールを見直し、更新や置き換えを判断します | ツールが古い、重複している、または置き換えられるかもしれないとき |
 
-追加モード：`$prep-the-kitchen explain <flow>` は既存コードを説明し、`$prep-the-kitchen choose <decision>` は選択肢を比較します。`$ready-to-serve verify-live <target>` は実際の配信を確認し、`$close-the-kitchen handoff <destination>` は引き継ぎを準備します。Plain では同じ引数で `$how-do-i-start`、`$am-i-ready-to-share`、`$can-we-finish` を使います。これらの依頼だけでは変更を許可せず、引き継ぎの準備は転送の完了ではありません。
+追加モード：`$prep-the-kitchen explain <flow>` は既存コードを説明し、`$prep-the-kitchen choose <decision>` は選択肢を比較します。`$open-the-test-kitchen check` は既存の `ai-dev` 設定を変更せずに検査し、`$ready-to-serve verify-live <target>` は実際の配信を確認し、`$close-the-kitchen handoff <destination>` は引き継ぎを準備します。Plain では同じ引数で `$how-do-i-start`、`$set-up-ai-dev`、`$am-i-ready-to-share`、`$can-we-finish` を使います。これらの依頼だけでは変更を許可せず、引き継ぎの準備は転送の完了ではありません。
 
 状況に応じた[選び方](../choosing-workflow.md)。現在の不具合には `$find-the-bad-ingredient`（Kitchen）または `$why-is-it-broken`（Plain）。実際の操作経路は `$youre-the-chef usertest <flow>` または `$you-got-this usertest <flow>` で確認します。自動修正は行わず、人間の参加者による調査ではありません。
 

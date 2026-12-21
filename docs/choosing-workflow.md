@@ -26,6 +26,7 @@ verwenden Codex-Syntax; für Claude Code gilt die Syntax im Absatz oben.
 | Does this journey work? / Funktioniert dieser Nutzerablauf? | You Got This `usertest` | You’re the Chef `usertest` | Observed journey findings / Befunde aus tatsächlichen Aktionen |
 | How much work is left? / Wie viel Arbeit steht noch an? | You Got This `plan` | You’re the Chef `plan` | Scoped work plan / Eingegrenzter Arbeitsplan |
 | Build this for me. / Setze das um. | You Got This | You’re the Chef | Verified implementation / Geprüfte Umsetzung |
+| Make this repo ready for autonomous work on ai-dev. / Dieses Repo für selbstständige Arbeit auf ai-dev einrichten. | Set Up ai-dev | Open the Test Kitchen | `ai-dev` branch, `AGENTS.md` rules, CI and test build (`check` inspects only) / Branch `ai-dev`, Regeln in `AGENTS.md`, CI und Testbuild (`check` prüft nur) |
 | Are we getting anywhere? / Kommen wir voran? | Am I Making Progress? | Are We Cooking? | Course check / Kursprüfung |
 | This fails now. / Das schlägt gerade fehl. | Why Is It Broken? | Find the Bad Ingredient | Reproduction, cause, requested fix / Reproduktion, Ursache, beauftragter Fix |
 | Can it be simpler? / Geht das einfacher? | Can We Simplify? | Trim the Recipe | Behavior-preserving reduction / Vereinfachung mit gleichem Verhalten |
