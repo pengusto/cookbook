@@ -1,6 +1,6 @@
 {
   "bundle": "cookbook-by-pengusto",
-  "version": "0.12.2",
+  "version": "0.13.0",
   "variant": "kitchen",
   "skills": [
     {
@@ -150,6 +150,18 @@
         "SKILL.md": "a4f6d7c9cc27e31cc01e858b84e94e8d3c33127f593740d6d062fd9feddb20d9",
         "agents/openai.yaml": "653155bf6dc1bba854d8087cff023592efe19b27425e376b884498473ac8fec5",
         "examples.md": "48088b24722530b5fb86a14c2a173fe925b05a7298ee6196d69508e6f89e57b0"
+      }
+    },
+    {
+      "id": "set-up-ai-dev",
+      "license": "MIT",
+      "repository": null,
+      "revision": null,
+      "files": {
+        "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
+        "SKILL.md": "0b5bab707ffaf3cc2499ab4495fca7000a293df96271eb296ba1908612877bff",
+        "agents/openai.yaml": "96eb4f4a941ec0cf405132837c3d118948d69d554343fc5bd099fc02a2152143",
+        "references/ai-dev-section.md": "248aca93035e2ba2e8614188cc023b7da0d256036e073c44341a7160ed795dfd"
       }
     },
     {

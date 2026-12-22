@@ -1,8 +1,8 @@
 # Cookbook by Pengusto
 
-Version 0.12.2 · Codex · kitchen
+Version 0.13.0 · Codex · kitchen
 
-30 workflows for planning a project, checking progress, recovering chat context, reviewing exposure and legal questions, preparing a release, drafting change notes and finishing a chat. Open a fresh host session after installation, then invoke a workflow with your request.
+31 workflows for planning a project, checking progress, recovering chat context, reviewing exposure and legal questions, preparing a release, drafting change notes and finishing a chat. Open a fresh host session after installation, then invoke a workflow with your request.
 
 | Workflow | Invocation |
 |---|---|
@@ -19,6 +19,7 @@ Version 0.12.2 · Codex · kitchen
 | Name That Dish | `$name-that-dish` |
 | Best on the Menu | `$best-on-the-menu` |
 | You’re the Chef | `$youre-the-chef` |
+| Open the Test Kitchen | `$open-the-test-kitchen` |
 | Are We Cooking? | `$are-we-cooking` |
 | Find the Bad Ingredient | `$find-the-bad-ingredient` |
 | Make It Happen Again | `$make-it-happen-again` |

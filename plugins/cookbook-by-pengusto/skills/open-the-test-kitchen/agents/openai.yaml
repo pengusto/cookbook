@@ -1,0 +1,4 @@
+interface:
+  display_name: "Open the Test Kitchen"
+  short_description: "Prepare a repository for autonomous work on ai-dev"
+  default_prompt: "Use $open-the-test-kitchen to set up this repository for autonomous agent work on an ai-dev branch with tests, a test build and one reviewed PR to main."
