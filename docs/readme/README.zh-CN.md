@@ -16,11 +16,11 @@
 
 **为编程对话的下一步选一道配方。**
 
-Cookbook 为使用 Codex 或 Claude Code 的开发者提供 30 个专注的工作流：规划项目、检查进展、在休息后找回上下文、分享前审查，以及整理有用的交接。按需选择配方，由宿主和模型执行工作。
+Cookbook 为使用 Codex 或 Claude Code 的开发者提供 31 个专注的工作流：规划项目、检查进展、在休息后找回上下文、分享前审查，以及整理有用的交接。按需选择配方，由宿主和模型执行工作。
 
 选择**直白问题**或**厨房名称**。两种风格由同一份维护中的指令生成；每个宿主安装一种命名风格。
 
-**实验性公开 Beta · 0.12.2.** [浏览配方](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**实验性公开 Beta · 0.13.0.** [浏览配方](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## 快速开始：选择一种命名风格
 
@@ -58,7 +58,7 @@ python3 scripts/cookbook.py install kill-the-todos --variant kitchen --dest /emp
 
 Codex: `$close-the-kitchen` · Claude Code: `/cookbook-by-pengusto:close-the-kitchen`
 
-`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 60 individual ZIPs + `SHA256SUMS`.
+`skills/<stable-id>/` → `catalog.json` → `dist/{plain,kitchen}/{codex,claude}` · `site/downloads/`: 4 plugin ZIPs + 62 individual ZIPs + `SHA256SUMS`.
 
 ## 构建与验证
 
@@ -89,6 +89,7 @@ python3 scripts/launch_check.py
 | Which Name Wins? | Name That Dish | 同时构思Plain和Kitchen名称 | 产品或技能需要合适名称时 |
 | Which One Wins? | Best on the Menu | 按标准打分并给出总评来比较选项 | 需要在多个产品、工具或方案之间选择时 |
 | You Got This | You’re the Chef | 接手目标，推进到完成实现并验证的成果 | 当你想把项目目标及其实现交给助手时 |
+| Set Up ai-dev | Open the Test Kitchen | 为 ai-dev 分支的自主开发做好仓库准备：配置测试、测试构建，以及经确认后提交到 main 的单个 PR | 当你想一次性把项目配置好以便在 ai-dev 上自主开发时；check 仅检查现有配置，不做修改 |
 | Am I Making Progress? | Are We Cooking? | 检查当前方法是否通向目标 | 你想知道工作是否在推进 |
 | Why Is It Broken? | Find the Bad Ingredient | 复现当前故障并验证针对性的修复 | 现在发生的具体故障，而非对过去工作模式的复盘 |
 | Reproduce This Bug | Make It Happen Again | 复现缺陷 | 已知现象但缺少可靠步骤时 |
@@ -107,7 +108,7 @@ python3 scripts/launch_check.py
 | Catch Up With Upstream | Keep the Recipe Fresh | 上游变化后更新你的工作 | 当你的工作所依赖的项目发生变化时 |
 | Rotate the Stack | Check the Fridge | 检查已安装的工具，决定更新还是替换 | 当工具可能已过时、重复或可被替换时 |
 
-其他模式：`$prep-the-kitchen explain <flow>` 解释现有代码，`$prep-the-kitchen choose <decision>` 比较方案，`$ready-to-serve verify-live <target>` 验证实际交付，`$close-the-kitchen handoff <destination>` 准备交接。Plain 使用相同参数配合 `$how-do-i-start`、`$am-i-ready-to-share` 和 `$can-we-finish`。这些请求本身不授权修改；准备交接不代表已经完成转移。
+其他模式：`$prep-the-kitchen explain <flow>` 解释现有代码，`$prep-the-kitchen choose <decision>` 比较方案，`$open-the-test-kitchen check` 仅检查现有 `ai-dev` 配置而不做修改，`$ready-to-serve verify-live <target>` 验证实际交付，`$close-the-kitchen handoff <destination>` 准备交接。Plain 使用相同参数配合 `$how-do-i-start`、`$set-up-ai-dev`、`$am-i-ready-to-share` 和 `$can-we-finish`。这些请求本身不授权修改；准备交接不代表已经完成转移。
 
 按情况选择：[使用指南](../choosing-workflow.md)。当前故障使用 `$find-the-bad-ingredient`（Kitchen）或 `$why-is-it-broken`（Plain）。真实操作流程使用 `$youre-the-chef usertest <flow>` 或 `$you-got-this usertest <flow>`。该模式只报告发现，不自动修复，也不是由真人参与的用户研究。
 

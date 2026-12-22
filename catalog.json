@@ -370,6 +370,35 @@
     "chapter": "build"
   },
   {
+    "id": "set-up-ai-dev",
+    "title": "Set Up ai-dev",
+    "cooking_title": "Open the Test Kitchen",
+    "phase": "Einrichtung",
+    "summary": "Ein Repo für selbstständige Arbeit auf ai-dev einrichten: Tests, Testbuild und ein PR nach main erst nach Go.",
+    "when": "Wenn ein Projekt einmalig für selbstständige Arbeit auf einem gemeinsamen ai-dev-Branch mit Tests, Testbuild und klaren Freigabegrenzen eingerichtet oder mit check geprüft werden soll.",
+    "ingredients": "Repository mit stabilem main; Test- und Build-Befehle; Testbuild-Ziel; offene Punkte und Freigabegrenzen.",
+    "steps": "Ausgangslage sichern und ai-dev anlegen; Projektwerte ermitteln; Regeln in AGENTS.md festhalten; CI und Testbuild prüfen.",
+    "verify": "ai-dev zweigt sauber von main ab, CI auf ai-dev läuft grün, der Testbuild-Link lädt und offene Punkte sind benannt.",
+    "result": "Eingerichteter Branch ai-dev, Abschnitt in AGENTS.md, laufende Checks, Testbuild-Link und Übergabe; check prüft nur Lücken.",
+    "limits": "Keine laufende oder fremde Arbeit überschreiben; Live-Ziel, Secrets, bezahlte Pläne und Branch-Protection nur nach eigener Freigabe ändern.",
+    "prompt": "Use ${{ID}} to set up this repository for autonomous agent work on an ai-dev branch with tests, a test build and one reviewed PR to main.",
+    "status": "source",
+    "license": "MIT",
+    "revision": null,
+    "repository": null,
+    "files": {
+      "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
+      "SKILL.md": "0b5bab707ffaf3cc2499ab4495fca7000a293df96271eb296ba1908612877bff",
+      "agents/openai.yaml": "96eb4f4a941ec0cf405132837c3d118948d69d554343fc5bd099fc02a2152143",
+      "references/ai-dev-section.md": "248aca93035e2ba2e8614188cc023b7da0d256036e073c44341a7160ed795dfd"
+    },
+    "install_ids": {
+      "plain": "set-up-ai-dev",
+      "kitchen": "open-the-test-kitchen"
+    },
+    "chapter": "build"
+  },
+  {
     "id": "are-we-cooking",
     "title": "Am I Making Progress?",
     "phase": "Unterwegs",

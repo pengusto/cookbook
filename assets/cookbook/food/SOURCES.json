@@ -4683,5 +4683,148 @@
       ]
     },
     "cutout_method": "Alpha-connected silhouettes with detached crumbs assigned to the nearest silhouette; centered with 5% transparent padding on a square canvas."
+  },
+  {
+    "id": "set-up-ai-dev",
+    "file": "set-up-ai-dev.webp",
+    "dish": "Test kitchen tasting board",
+    "ingredients": [
+      "Brioche toast",
+      "Herb butter",
+      "Cherry tomatoes",
+      "Microgreens"
+    ],
+    "generator": "built-in image_gen",
+    "generated": "2026-12-21",
+    "source_sha256": "e1602188e8122085e0c58cdf8badc5e7da086311f259699945d297c7adfe2324",
+    "sha256": "61708503b5701573aa6a60b590e3903c50f37ceffaeb535c34245e830d241b5c",
+    "prompt": "Transparent watercolor cookbook sprite with a test-kitchen tasting board of brioche toasts and cutouts of brioche, herb butter, cherry tomatoes and microgreens.",
+    "dishNames": {
+      "de": "Testküchen-Probierbrett",
+      "en": "Test kitchen tasting board"
+    },
+    "ingredientNames": {
+      "de": [
+        "Brioche-Toast",
+        "Kräuterbutter",
+        "Kirschtomaten",
+        "Microgreens"
+      ],
+      "en": [
+        "Brioche toast",
+        "Herb butter",
+        "Cherry tomatoes",
+        "Microgreens"
+      ]
+    },
+    "regions": {
+      "dish": [
+        0,
+        0,
+        392,
+        512
+      ],
+      "ingredients": [
+        [
+          392,
+          0,
+          200,
+          270
+        ],
+        [
+          592,
+          0,
+          176,
+          270
+        ],
+        [
+          392,
+          270,
+          200,
+          242
+        ],
+        [
+          592,
+          270,
+          176,
+          242
+        ]
+      ]
+    },
+    "cutouts": {
+      "dish": {
+        "file": "cutouts/set-up-ai-dev-dish.webp",
+        "sha256": "8a87371aff85b6bd8c31505a6d381b412a3da6124b9215ebe522710369ef7666",
+        "size": [
+          290,
+          290
+        ],
+        "source_bounds": [
+          3,
+          13,
+          388,
+          499
+        ]
+      },
+      "ingredients": [
+        {
+          "file": "cutouts/set-up-ai-dev-ingredient-0.webp",
+          "sha256": "ebce318d086fbb439e9901f990d9abf58c290ec82f660baef81e3a0fb7b550fe",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            396,
+            112,
+            564,
+            257
+          ]
+        },
+        {
+          "file": "cutouts/set-up-ai-dev-ingredient-1.webp",
+          "sha256": "602c942532173bc85a7561d2254aa55094ed8a454474f84d284949b7f57ff860",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            596,
+            104,
+            749,
+            248
+          ]
+        },
+        {
+          "file": "cutouts/set-up-ai-dev-ingredient-2.webp",
+          "sha256": "2ee54003efd75c95187e7b80d43dec76943a229facf952f8764b2fbded5357a9",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            405,
+            307,
+            592,
+            456
+          ]
+        },
+        {
+          "file": "cutouts/set-up-ai-dev-ingredient-3.webp",
+          "sha256": "9f81ae944bdb5d5fdee0e302499bfa4bb8cdcfb85d23d51c90be71dd51da0a2a",
+          "size": [
+            105,
+            105
+          ],
+          "source_bounds": [
+            592,
+            302,
+            757,
+            459
+          ]
+        }
+      ]
+    },
+    "cutout_method": "Alpha threshold removes the soft glow; each region is cropped to its bounds and centered with transparent padding on a square canvas."
   }
 ]

@@ -148,5 +148,10 @@
     "id": "refrigerator",
     "meaning": "A refrigerator checked for what to keep and what to rotate out",
     "body": "<path d=\"M9 3h14v26H9zM9 13h14M12 7v3M12 17v6\"/>"
+  },
+  "set-up-ai-dev": {
+    "id": "stove-burner",
+    "meaning": "A test-kitchen stove burner ready for trying dishes before they go on the menu",
+    "body": "<rect x=\"4\" y=\"4\" width=\"24\" height=\"24\" rx=\"3\"/><circle cx=\"16\" cy=\"14\" r=\"6\"/><circle cx=\"16\" cy=\"14\" r=\"2\"/><path d=\"M16 6v3m0 10v3M8 14h3m10 0h3M9 24h4m6 0h4\"/>"
   }
 }
