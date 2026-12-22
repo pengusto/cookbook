@@ -1,8 +1,8 @@
 # Cookbook by Pengusto
 
-Version 0.12.2 · Codex · plain
+Version 0.13.0 · Codex · plain
 
-30 workflows for planning a project, checking progress, recovering chat context, reviewing exposure and legal questions, preparing a release, drafting change notes and finishing a chat. Open a fresh host session after installation, then invoke a workflow with your request.
+31 workflows for planning a project, checking progress, recovering chat context, reviewing exposure and legal questions, preparing a release, drafting change notes and finishing a chat. Open a fresh host session after installation, then invoke a workflow with your request.
 
 | Workflow | Invocation |
 |---|---|
@@ -19,6 +19,7 @@ Version 0.12.2 · Codex · plain
 | Which Name Wins? | `$which-name-wins` |
 | Which One Wins? | `$which-one-wins` |
 | You Got This | `$you-got-this` |
+| Set Up ai-dev | `$set-up-ai-dev` |
 | Am I Making Progress? | `$am-i-making-progress` |
 | Why Is It Broken? | `$why-is-it-broken` |
 | Reproduce This Bug | `$reproduce-this-bug` |
