@@ -20,7 +20,7 @@ Cookbook bietet Entwicklerinnen und Entwicklern mit Codex oder Claude Code 31 ge
 
 Wähle **einfache Fragen** oder **Koch-Namen**. Beide entstehen aus denselben gepflegten Anleitungen; installiere pro Host eine Namenswelt.
 
-**Experimentelle öffentliche Beta · 0.13.0.** [Rezepte ansehen](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**Experimentelle öffentliche Beta · 0.13.1.** [Rezepte ansehen](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## Schnellstart: eine Namenswelt wählen
 
