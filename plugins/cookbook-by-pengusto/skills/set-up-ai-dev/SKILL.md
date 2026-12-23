@@ -11,7 +11,7 @@ Prepare a project once so that later requests such as "work on ai-dev on your ow
 
 Fetch the remote and inspect the current branch, working tree, unpushed commits, open pull requests and worktrees. Determine the stable base from project guidance and the remote, normally `origin/main` with green checks or the latest release tag. Never stash, reset, discard or include uncommitted or foreign work. When the checkout is dirty or used by another chat, do the setup in a separate worktree and name the foreign changes in the report.
 
-If `ai-dev` already exists locally or remotely, keep it and its commits. Otherwise create it from the stable base. Pushing the new branch is part of this setup when the user asked for it; creating a remote repository, changing visibility or branch protection needs its own confirmation.
+If `ai-dev` already exists locally or remotely, keep it and its commits. Otherwise create it from the stable base. Check whether the repository deletes merged branches automatically (`gh repo view --json deleteBranchOnMerge`); if it does, record that `ai-dev` must be recreated from `main` and pushed after every merge, and leave the repository setting unchanged unless asked. Pushing the new branch is part of this setup when the user asked for it; creating a remote repository, changing visibility or branch protection needs its own confirmation.
 
 ## Learn the project
 

@@ -23,5 +23,5 @@ Working on ai-dev:
 4. Ask only when stuck, when a step is hard to undo, or when the "always ask" items are affected. Keep working on independent points meanwhile.
 5. Update the test build from `ai-dev` and check that it loads.
 6. Deliver one bundled review: per point Before → After → How to test (link, starting state, expected result), screenshots where useful, own decisions, and what is open.
-7. After the user's explicit Go, open one PR from `ai-dev` to `main`, merge it when checks are green and the content matches the accepted state, then confirm the runs on `main`.
+7. After the user's explicit Go, open one PR from `ai-dev` to `main`, merge it when checks are green and the content matches the accepted state, then confirm the runs on `main`. If merged branches are deleted automatically, recreate `ai-dev` from `main` and push it.
 ```
