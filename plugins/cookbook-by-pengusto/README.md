@@ -1,6 +1,6 @@
 # Cookbook by Pengusto
 
-Version 0.13.0 · Codex · kitchen
+Version 0.13.1 · Codex · kitchen
 
 31 workflows for planning a project, checking progress, recovering chat context, reviewing exposure and legal questions, preparing a release, drafting change notes and finishing a chat. Open a fresh host session after installation, then invoke a workflow with your request.
 
