@@ -388,9 +388,9 @@
     "repository": null,
     "files": {
       "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
-      "SKILL.md": "0b5bab707ffaf3cc2499ab4495fca7000a293df96271eb296ba1908612877bff",
+      "SKILL.md": "113a39ea63b077b9f560a75fc938a622664a2a0d62cf74b3f87d3c8e43888278",
       "agents/openai.yaml": "96eb4f4a941ec0cf405132837c3d118948d69d554343fc5bd099fc02a2152143",
-      "references/ai-dev-section.md": "248aca93035e2ba2e8614188cc023b7da0d256036e073c44341a7160ed795dfd"
+      "references/ai-dev-section.md": "f24eca2b6baffae45a7e36ae93b6ae51481e7364e4f3b01a519fda576b522080"
     },
     "install_ids": {
       "plain": "set-up-ai-dev",
