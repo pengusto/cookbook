@@ -20,7 +20,7 @@ Cookbook 为使用 Codex 或 Claude Code 的开发者提供 31 个专注的工�
 
 选择**直白问题**或**厨房名称**。两种风格由同一份维护中的指令生成；每个宿主安装一种命名风格。
 
-**实验性公开 Beta · 0.13.1.** [浏览配方](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**实验性公开 Beta · 0.14.0.** [浏览配方](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## 快速开始：选择一种命名风格
 
@@ -107,6 +107,8 @@ python3 scripts/launch_check.py
 | Clean Up After My PR | Wash Up After Cooking | PR 结束后清理 | PR 被合并、关闭或替代时 |
 | Catch Up With Upstream | Keep the Recipe Fresh | 上游变化后更新你的工作 | 当你的工作所依赖的项目发生变化时 |
 | Rotate the Stack | Check the Fridge | 检查已安装的工具，决定更新还是替换 | 当工具可能已过时、重复或可被替换时 |
+
+[macOS 配置文件](../../skills/rotate-the-stack/macos.md)
 
 其他模式：`$prep-the-kitchen explain <flow>` 解释现有代码，`$prep-the-kitchen choose <decision>` 比较方案，`$open-the-test-kitchen check` 仅检查现有 `ai-dev` 配置而不做修改，`$ready-to-serve verify-live <target>` 验证实际交付，`$close-the-kitchen handoff <destination>` 准备交接。Plain 使用相同参数配合 `$how-do-i-start`、`$set-up-ai-dev`、`$am-i-ready-to-share` 和 `$can-we-finish`。这些请求本身不授权修改；准备交接不代表已经完成转移。
 

@@ -20,7 +20,7 @@ Cookbook ofrece a quienes desarrollan con Codex o Claude Code 31 flujos concreto
 
 Elige **preguntas sencillas** o **nombres de cocina**. Ambos estilos se generan desde las mismas instrucciones mantenidas; instala un estilo por entorno.
 
-**Beta pública experimental · 0.13.1.** [Explorar las recetas](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**Beta pública experimental · 0.14.0.** [Explorar las recetas](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## Inicio rápido: elige un estilo
 
@@ -107,6 +107,8 @@ Todos los platos con sus ingredientes están en [RECIPES.md](../../RECIPES.md).
 | Clean Up After My PR | Wash Up After Cooking | Limpiar tras una PR | Cuando la PR se integra, cierra o sustituye |
 | Catch Up With Upstream | Keep the Recipe Fresh | Actualizar tu trabajo tras cambios en el proyecto original | Cuando cambia el proyecto en el que se basa tu trabajo |
 | Rotate the Stack | Check the Fridge | Revisar las herramientas instaladas y decidir qué actualizar o reemplazar | Cuando tus herramientas pueden estar obsoletas, duplicadas o ser reemplazables |
+
+[Perfiles de macOS](../../skills/rotate-the-stack/macos.md)
 
 Otros modos: `$prep-the-kitchen explain <flujo>` explica el código; `$prep-the-kitchen choose <decisión>` compara opciones; `$open-the-test-kitchen check` revisa la configuración existente de `ai-dev` sin cambios; `$ready-to-serve verify-live <destino>` verifica la entrega; `$close-the-kitchen handoff <destino>` prepara el relevo. Plain usa `$how-do-i-start`, `$set-up-ai-dev`, `$am-i-ready-to-share` y `$can-we-finish` con los mismos argumentos. Estas solicitudes solas no autorizan cambios; preparar un relevo no completa una transferencia.
 
