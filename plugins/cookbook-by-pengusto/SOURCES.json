@@ -1,6 +1,6 @@
 {
   "bundle": "cookbook-by-pengusto",
-  "version": "0.14.0",
+  "version": "0.14.1",
   "variant": "plain",
   "skills": [
     {
@@ -182,7 +182,7 @@
       "revision": null,
       "files": {
         "LICENSE": "9131b11f9a1af740b404b4dfb8208db9ead2822aac31c8342081ce7246679da6",
-        "SKILL.md": "e4e36d186869ce39b17b3f3331c36329149f8495b22cbccb019efd20dcf9d527",
+        "SKILL.md": "ab55caf1484c923fd4e024e1c3e6182ecbeecfbaf45e15966b8fb3376b143c20",
         "agents/openai.yaml": "f7ac4a17f2f1c25d9cd664b1444b5323907f9e089af7bf5e150c382311952430"
       }
     },
@@ -277,7 +277,7 @@
       "revision": null,
       "files": {
         "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
-        "SKILL.md": "4f25f12e52e7db4f8ff0b4bff306226e51568d9aa1197c658156c3c59435733c",
+        "SKILL.md": "203fef82bb5d39f65797bff3eddfe69030b55db43e6bebbab11869c895160e72",
         "agents/openai.yaml": "ffd32d863dc091b3f7c2e6e0fb5e3c0f90350d6e0606be90d75270990d181623",
         "references/handoff.md": "59a6124c75d399d631cc8c4aa24805375981a0c29bf61ac0234fbf9600e543d4"
       }
@@ -289,7 +289,7 @@
       "revision": null,
       "files": {
         "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
-        "SKILL.md": "b65cf786ec018b3f3f3511249515ae79967244a004ddaee6ecbbef12c2dccfba",
+        "SKILL.md": "b7c7890decd4a1ceeb6a59cdad5c69e928e5709ee4a0d36fd717522ff755501a",
         "agents/openai.yaml": "e1543cd0e45357f167536a48679044e57d57731e91a5da57852de7620c720671"
       }
     },
@@ -322,7 +322,7 @@
       "revision": null,
       "files": {
         "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
-        "SKILL.md": "9d551368fa560947327d1ac5fedb24c13a7c0ce15dd387fe2c07bd2a9c37ba40",
+        "SKILL.md": "c9db7390ecbfb0505be2313a0c3b34b8e8b1afc687803385c97cab89eb6c4551",
         "agents/openai.yaml": "5945a9c8ef0a651b2db94a26b054a3c971e9221b067cb9224b05fda666839f01"
       }
     },

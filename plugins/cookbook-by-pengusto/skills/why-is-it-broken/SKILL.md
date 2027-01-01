@@ -17,7 +17,7 @@ Reproduce with the smallest representative input and a bounded check. Prefer iso
 
 Trace the affected flow across its actual boundaries: input, state, transformation, persistence and output. Compare a working case when available. State the leading hypothesis and choose a check that could disprove it. Change one relevant variable at a time; record what each meaningful result rules in or out. Distinguish application defects from test fixtures, environment, credentials, infrastructure and stale generated output.
 
-Avoid speculative patch stacks, unrelated refactoring, disabled validation or repeated deployment retries without a changed hypothesis. After repeated failed hypotheses, reassess the reproduction and evidence; stop when further investigation cannot distinguish causes without missing input. Explain the next discriminating check instead of retrying indefinitely.
+Before repeating a failed attempt, identify what the next result could rule out. For intermittent failures, bound the trials and count hits. If attempts stop yielding evidence, check platform constraints and isolate the failing transition with a known starting state. Test it before repeating the full journey. Avoid speculative patch stacks, unrelated refactoring and disabled validation. If no available check can distinguish the causes, report the missing input and the check it would enable.
 
 ## Fix and verify
 

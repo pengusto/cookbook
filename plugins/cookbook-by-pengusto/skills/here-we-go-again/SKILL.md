@@ -21,6 +21,8 @@ Reconstruct enough chronology to connect a decision, attempt, result and subsequ
 
 ## Find what would have helped
 
+Group work by the outcome pursued in each turn. Split mixed chats and reconcile handoffs across chats so the same work counts once. For repeated runs, check what changed in the code, environment or requirements and what uncertainty each run resolved. Flag avoidable repetition only when earlier evidence still covered the decision.
+
 Inspect patterns supported by the evidence, such as:
 
 - Debugging through deployments when a faithful local reproduction could have shortened the loop; missing sandbox setup or deterministic, representative seed data.
