@@ -1,6 +1,6 @@
 {
   "bundle": "cookbook-by-pengusto",
-  "version": "0.13.1",
+  "version": "0.14.0",
   "variant": "plain",
   "skills": [
     {
@@ -355,8 +355,10 @@
       "revision": null,
       "files": {
         "LICENSE": "3d52bad2f817aec0a0d07e6d5a233485945b6c949f169a94dae500d61850c7d3",
-        "SKILL.md": "e6e619cbcb80d217ef8798a87d85d64f7e7a870890b0277c7b7c0d5bd410c5f4",
-        "agents/openai.yaml": "0705cfff715e071deccfc819bc3cd25c19549ed59449e5970ae2bde2d4feab6b"
+        "SKILL.md": "9e92edbf83185d24a579508d3271a117483bd5af3053cfab67e62930e7906e34",
+        "agents/openai.yaml": "0705cfff715e071deccfc819bc3cd25c19549ed59449e5970ae2bde2d4feab6b",
+        "macos.md": "fbf6f62d40a1affe1f1c37d79ef40f4359bf6cdfcb6a848a04ad2fb1b11b0546",
+        "scripts/macos.py": "59344ffd03c006b063c3b6ed101105a4ff804bcac55b21ab121c7da1a215cdc7"
       }
     }
   ]
