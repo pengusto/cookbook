@@ -5,6 +5,10 @@ description: Review and refresh the tools installed on a machine or in a project
 
 # {{TITLE}}
 
+On macOS, a bare invocation automatically discovers the controller's private device profiles and previews updates for all configured Macs. A device name limits the preview to that device. Never apply an unseen plan.
+
+For macOS updates, device profiles, watchlist edits or a read-only update check, follow [the macOS procedure](macos.md) first. Use the packaged inventory helper. Keep private profiles outside the skill. For an update-only request skip the alternatives survey unless an install source is unusable. Always check first and show the proposed versions per device. Wait for explicit approval of the displayed plan before applying updates.
+
 Identify the target first: this machine, another host reached through a remote session, or one project. Determine the operating system, user and package managers from the system itself. Read existing notes on that setup, such as setup documents, handoff files or a record from an earlier review of another machine, so decisions stay consistent across machines.
 
 Inventory what is installed with read-only commands: system and language package managers and their global packages, installed apps, agent plugins, skills and MCP servers with their configuration, and background services, scheduled jobs and container stacks. Note which services hold data or must stay available.

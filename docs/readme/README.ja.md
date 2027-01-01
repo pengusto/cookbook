@@ -20,7 +20,7 @@ Cookbook は Codex や Claude Code を使う開発者向けに、31 のワーク
 
 **わかりやすい質問**か**料理の名前**を選んでください。両方とも同じ管理された指示から生成されます。ホストごとに一方の命名スタイルをインストールします。
 
-**実験的な公開ベータ · 0.13.1.** [レシピを見る](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
+**実験的な公開ベータ · 0.14.0.** [レシピを見る](https://pengusto.github.io/cookbook/cookbook.html) · [Plain](https://pengusto.github.io/cookbook/cookbook-plain.html)
 
 ## クイックスタート：命名スタイルを選ぶ
 
@@ -107,6 +107,8 @@ python3 scripts/launch_check.py
 | Clean Up After My PR | Wash Up After Cooking | PR 後の片付け | PR がマージ、終了、または置き換えられたとき |
 | Catch Up With Upstream | Keep the Recipe Fresh | 上流の変更に合わせて自分の作業を更新する | 自分の作業の土台となるプロジェクトが変わったとき |
 | Rotate the Stack | Check the Fridge | インストール済みツールを見直し、更新や置き換えを判断します | ツールが古い、重複している、または置き換えられるかもしれないとき |
+
+[macOS プロファイル](../../skills/rotate-the-stack/macos.md)
 
 追加モード：`$prep-the-kitchen explain <flow>` は既存コードを説明し、`$prep-the-kitchen choose <decision>` は選択肢を比較します。`$open-the-test-kitchen check` は既存の `ai-dev` 設定を変更せずに検査し、`$ready-to-serve verify-live <target>` は実際の配信を確認し、`$close-the-kitchen handoff <destination>` は引き継ぎを準備します。Plain では同じ引数で `$how-do-i-start`、`$set-up-ai-dev`、`$am-i-ready-to-share`、`$can-we-finish` を使います。これらの依頼だけでは変更を許可せず、引き継ぎの準備は転送の完了ではありません。
 
