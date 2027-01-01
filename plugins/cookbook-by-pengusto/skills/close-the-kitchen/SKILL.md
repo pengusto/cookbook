@@ -15,6 +15,8 @@ does not itself authorize a host transfer or a message to another chat.
 
 Reconstruct the agreed outcome, accepted decisions and remaining commitments from the available conversation and actual artifacts. Resolve material factual uncertainty with relevant tools. Reuse observed results from this chat when the relevant state has not changed; do not rerun checks just to produce a closing message. Ask for missing context only when it materially affects scope; do not invent prior agreements.
 
+On a repeat close, start from the last verified handoff. Reconcile changes, open commitments and live gates such as integration and CI. Reopen a completed item only if new evidence affects it. A newly discovered issue blocks closure only when it affects an agreed outcome. Offer a separate brief for independent follow-ups.
+
 Separate work that is verified complete, actionable now, needs a decision or human action, or has been deferred or cancelled. Do not revive rejected ideas or promote optional suggestions into commitments. Stay within this chat; do not sweep unrelated projects or create tasks, goals or automations unless requested.
 
 When reconciling earlier recommendations, identify what was merely proposed,
