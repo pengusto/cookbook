@@ -1,6 +1,6 @@
 # Cookbook by Pengusto — kitchen
 
-Generated installation branch for version 0.14.1. Source and issues: https://github.com/pengusto/cookbook
+Generated installation branch for version 0.14.2. Source and issues: https://github.com/pengusto/cookbook
 
 ```sh
 codex plugin marketplace add pengusto/cookbook --ref kitchen
