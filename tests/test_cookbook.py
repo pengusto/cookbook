@@ -416,6 +416,10 @@ class AutonomousWorkflowContracts(unittest.TestCase):
                 _, files = app.rendered_files(row, variant)
                 guide = files['SKILL.md'].decode()
                 self.assertIn('source and target branches', guide)
+                self.assertIn('✅ Done', guide)
+                self.assertIn('Bereits erledigt', guide)
+                self.assertIn('🆕 Since the last handoff', guide)
+                self.assertIn('Seit dem letzten Abschluss', guide)
                 text = ' '.join(guide.split())
                 for requirement in ('shared target', 'pushed feature branch as a checkpoint',
                                     'remote branch SHA', 'verify the target content',
